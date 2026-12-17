@@ -18,8 +18,8 @@ DEFAULT_ROOTS = [
     "~/projects",
     "~/code",
     "~/Code",
-    "~/Documents/GitHub",
-    "~/Desktop/projects",
+    "~/Documents",
+    "~/Desktop",
 ]
 
 # Folders we never walk into. They are either huge (dependencies, build
