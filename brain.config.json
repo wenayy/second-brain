@@ -1,0 +1,14 @@
+{
+  "roots": [
+    "~/Developer",
+    "~/Projects",
+    "~/projects",
+    "~/code",
+    "~/Documents/GitHub",
+    "~/Desktop/projects"
+  ],
+  "vault": "vault",
+  "max_depth": 3,
+  "model": "claude-haiku-5-5",
+  "use_ai": true
+}

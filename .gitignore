@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.brain-refresh.log
+scripts/com.secondbrain.refresh.plist
+.DS_Store
+.env
