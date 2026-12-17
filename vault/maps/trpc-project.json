@@ -1,0 +1,80 @@
+{
+"file_count": 8,
+"raw_tokens": 927,
+"files": [
+{
+"path": "server/routers/index.ts",
+"lang": "typescript",
+"lines": 11,
+"summary": "",
+"symbols": [
+"AppRouter"
+],
+"imports": [
+"server/trpc/trpc.ts",
+"server/routers/create.ts",
+"server/routers/signup.ts"
+]
+},
+{
+"path": "client/index.ts",
+"lang": "typescript",
+"lines": 34,
+"summary": "",
+"symbols": []
+},
+{
+"path": "server/server.ts",
+"lang": "typescript",
+"lines": 35,
+"summary": "",
+"symbols": [],
+"imports": [
+"server/trpc/trpc.ts",
+"server/routers/create.ts",
+"server/routers/index.ts"
+]
+},
+{
+"path": "tsconfig.json",
+"lang": "config",
+"lines": 23,
+"summary": "",
+"symbols": []
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 22,
+"summary": "",
+"symbols": []
+},
+{
+"path": "server/trpc/trpc.ts",
+"lang": "typescript",
+"lines": 7,
+"summary": "",
+"symbols": []
+},
+{
+"path": "server/routers/create.ts",
+"lang": "typescript",
+"lines": 22,
+"summary": "",
+"symbols": [],
+"imports": [
+"server/trpc/trpc.ts"
+]
+},
+{
+"path": "server/routers/signup.ts",
+"lang": "typescript",
+"lines": 19,
+"summary": "",
+"symbols": [],
+"imports": [
+"server/trpc/trpc.ts"
+]
+}
+]
+}

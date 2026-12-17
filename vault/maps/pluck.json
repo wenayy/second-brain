@@ -1,0 +1,607 @@
+{
+"file_count": 45,
+"raw_tokens": 92992,
+"files": [
+{
+"path": "src/content/main.js",
+"lang": "javascript",
+"lines": 573,
+"summary": "Pluck content script entry point.",
+"symbols": [
+"alive",
+"retire",
+"loadSettings",
+"ingest",
+"flushQueue",
+"scanEmbeddedJson",
+"completePost",
+"resolve",
+"describe",
+"download",
+"onPointer",
+"update",
+"keepPinned",
+"getResolved"
+]
+},
+{
+"path": "src/popup/popup.js",
+"lang": "javascript",
+"lines": 209,
+"summary": "",
+"symbols": [
+"el",
+"summary",
+"setStatus",
+"openTool",
+"renderSite",
+"renderRecent",
+"checkSiteAccess",
+"$",
+"isCurrent"
+]
+},
+{
+"path": "src/shared/util.js",
+"lang": "javascript",
+"lines": 254,
+"summary": "Pluck shared helpers.",
+"symbols": [
+"parseJsonLoose",
+"walk",
+"pickLargest",
+"extFromUrl",
+"assetKey",
+"sanitizeSegment",
+"pad2",
+"formatDate",
+"buildFilename",
+"shortcodeToId",
+"makePost",
+"compactNumber",
+"pageFetch",
+"hasPending"
+]
+},
+{
+"path": "src/popup/popup.css",
+"lang": "css",
+"lines": 93,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/popup/popup.html",
+"lang": "html",
+"lines": 112,
+"summary": "",
+"symbols": []
+},
+{
+"path": "manifest.json",
+"lang": "config",
+"lines": 116,
+"summary": "",
+"symbols": []
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 18,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/content/panel.js",
+"lang": "javascript",
+"lines": 989,
+"summary": "Bulk tools panel: \"Download everything\" and \"Delete my content\".",
+"symbols": [
+"open",
+"build",
+"close",
+"renderDownload",
+"onBatchProgress",
+"renderDelete",
+"scanMatches",
+"renderPreview",
+"startDelete",
+"h",
+"$",
+"num",
+"kind",
+"filters"
+]
+},
+{
+"path": "src/content/bulk/delete.js",
+"lang": "javascript",
+"lines": 772,
+"summary": "Bulk delete for the signed-in user's OWN content.",
+"symbols": [
+"xMe",
+"xArticles",
+"xInfo",
+"siteSaysSlowDown",
+"igMe",
+"igGridLinks",
+"igTilePinned",
+"igTileViews",
+"igOpenMenuAndDelete",
+"inDateRange",
+"parseKeepList",
+"statsFor",
+"igHeaders",
+"igApi"
+]
+},
+{
+"path": "docs/index.html",
+"lang": "html",
+"lines": 172,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/shared/parsers/meta.js",
+"lang": "javascript",
+"lines": 203,
+"summary": "Parser for Instagram and Threads media objects.",
+"symbols": [
+"bestImage",
+"bestVideo",
+"itemFromNode",
+"childrenOf",
+"captionOf",
+"authorOf",
+"looksLikeMedia",
+"postFromNode",
+"extractPosts",
+"parseEmbedHtml",
+"extractReels",
+"num"
+],
+"imports": [
+"src/shared/util.js"
+]
+},
+{
+"path": "src/shared/parsers/x.js",
+"lang": "javascript",
+"lines": 191,
+"summary": "Parser for X (Twitter) tweets.",
+"symbols": [
+"originalPhotoUrl",
+"bestVariant",
+"itemFromMedia",
+"screenNameOf",
+"tweetView",
+"postFromGraphql",
+"postFromSyndication",
+"extractPosts",
+"extractTweetMeta",
+"syndicationToken",
+"num"
+],
+"imports": [
+"src/shared/util.js"
+]
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 127,
+"summary": "Pluck – Instagram Reels & Twitter Video Downloader",
+"symbols": []
+},
+{
+"path": "STORE_LISTING.md",
+"lang": "doc",
+"lines": 112,
+"summary": "Chrome Web Store listing (copy and paste)",
+"symbols": []
+},
+{
+"path": "src/shared/parsers/linkedin.js",
+"lang": "javascript",
+"lines": 96,
+"summary": "Parser for LinkedIn video data.",
+"symbols": [
+"assetIdFromUrl",
+"streamsFrom",
+"thumbFrom",
+"extractPosts",
+"parseDataSources"
+],
+"imports": [
+"src/shared/util.js"
+]
+},
+{
+"path": "src/content/ui.js",
+"lang": "javascript",
+"lines": 246,
+"summary": "The floating download button, its menu and the small toast messages.",
+"symbols": [
+"ensure",
+"setRate",
+"showAt",
+"setLabel",
+"setState",
+"hide",
+"isVisible",
+"containsPoint",
+"showMenu",
+"hideMenu",
+"toast",
+"speedStep"
+]
+},
+{
+"path": "src/background/downloads.js",
+"lang": "javascript",
+"lines": 269,
+"summary": "Download manager for the background worker.",
+"symbols": [
+"loadTracked",
+"persistTracked",
+"addHistory",
+"isAllowedMediaUrl",
+"filenameFor",
+"makeEntry",
+"shortPath",
+"notifyTab",
+"isInFlight",
+"start",
+"downloadNow",
+"reportJob",
+"activeJobDownloads",
+"pump"
+]
+},
+{
+"path": "src/page/hook.js",
+"lang": "javascript",
+"lines": 198,
+"summary": "Runs in the page's own JavaScript world at document_start.",
+"symbols": [
+"fiberOf",
+"collect",
+"isRelevantUrl",
+"hasMarker",
+"emit"
+]
+},
+{
+"path": "src/content/bulk/collect.js",
+"lang": "javascript",
+"lines": 160,
+"summary": "Bulk download: find everything on a profile, story or highlight.",
+"symbols": [
+"detect",
+"select",
+"matching",
+"walkStories",
+"collect",
+"lc",
+"report"
+]
+},
+{
+"path": "src/options/options.js",
+"lang": "javascript",
+"lines": 176,
+"summary": "",
+"symbols": [
+"flashSaved",
+"preview",
+"loadSettings",
+"formatBytes",
+"renderHistory",
+"loadHistory",
+"loadDeleteLog",
+"$"
+]
+},
+{
+"path": "src/content/sites/common.js",
+"lang": "javascript",
+"lines": 175,
+"summary": "Helpers shared by the site adapters.",
+"symbols": [
+"findIdNear",
+"bestImgSrc",
+"directVideoSrc",
+"isOpaque",
+"openDialog",
+"mediaAtPoint",
+"probe",
+"bestProbedVideo",
+"cookie",
+"inDialog",
+"finish",
+"onResult"
+]
+},
+{
+"path": "src/welcome/welcome.css",
+"lang": "css",
+"lines": 72,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/content/bulk/automation.js",
+"lang": "javascript",
+"lines": 172,
+"summary": "Small, careful page-automation helpers used by the bulk tools.",
+"symbols": [
+"waitFor",
+"realClick",
+"pointerClick",
+"buttonByText",
+"pressEscape",
+"autoScroll",
+"createSignal",
+"sleep",
+"jitter",
+"finish",
+"check",
+"textOf"
+]
+},
+{
+"path": "src/content/sites/linkedin.js",
+"lang": "javascript",
+"lines": 150,
+"summary": "LinkedIn adapter: feed videos and images.",
+"symbols": [
+"postContainer",
+"urnOf",
+"authorOf",
+"pageUrn",
+"contextFor",
+"pageContext",
+"fromStore",
+"fallback",
+"videoItem",
+"domPost",
+"isPostImage",
+"accepts",
+"L",
+"isVideoCover"
+]
+},
+{
+"path": "src/options/options.html",
+"lang": "html",
+"lines": 107,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/options/options.css",
+"lang": "css",
+"lines": 69,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/content/sites/instagram.js",
+"lang": "javascript",
+"lines": 153,
+"summary": "Instagram adapter: posts, reels, carousels, stories and highlights.",
+"symbols": [
+"storyFromUrl",
+"postIdFromUrl",
+"authorNear",
+"contextFor",
+"pageContext",
+"igApi",
+"fetchPost",
+"fallback",
+"domPost",
+"accepts"
+]
+},
+{
+"path": "src/welcome/welcome.html",
+"lang": "html",
+"lines": 93,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/content/store.js",
+"lang": "javascript",
+"lines": 146,
+"summary": "In-page memory of every post Pluck has seen on this tab.",
+"symbols": [
+"keyOf",
+"indexAssets",
+"better",
+"add",
+"get",
+"findByUrl",
+"all",
+"addReel",
+"getReels",
+"setMeta",
+"countLoaded",
+"onAdd",
+"getMeta"
+]
+},
+{
+"path": "src/content/sites/x.js",
+"lang": "javascript",
+"lines": 124,
+"summary": "X (Twitter) adapter: photos at original size, videos and GIFs at the best bitrate.",
+"symbols": [
+"tweetIdOf",
+"pageTweet",
+"contextFor",
+"pageContext",
+"fallback",
+"domPost",
+"accepts"
+]
+},
+{
+"path": "src/background/sw.js",
+"lang": "javascript",
+"lines": 121,
+"summary": "Pluck background service worker.",
+"symbols": [
+"getSettings",
+"xSyndication",
+"sendToActiveTab"
+]
+},
+{
+"path": "src/content/sites/threads.js",
+"lang": "javascript",
+"lines": 98,
+"summary": "Threads adapter (threads.com, formerly threads.net).",
+"symbols": [
+"authorNear",
+"contextFor",
+"pageId",
+"pageContext",
+"fallback",
+"domPost",
+"accepts"
+]
+},
+{
+"path": "scripts/package.mjs",
+"lang": "javascript",
+"lines": 59,
+"summary": "Builds the store packages from one codebase:",
+"symbols": [
+"firefoxManifest"
+]
+},
+{
+"path": "src/shared/theme.css",
+"lang": "css",
+"lines": 51,
+"summary": "",
+"symbols": []
+},
+{
+"path": "scripts/build-live-bundle.mjs",
+"lang": "javascript",
+"lines": 37,
+"summary": "Builds one script that can be pasted into a live page (DevTools console)",
+"symbols": [
+"strip"
+]
+},
+{
+"path": "scripts/check.mjs",
+"lang": "javascript",
+"lines": 30,
+"summary": "Quick static checks: every file the manifest names exists, and every",
+"symbols": [
+"walk"
+]
+},
+{
+"path": "src/welcome/welcome.js",
+"lang": "javascript",
+"lines": 7,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/popup/support.js",
+"lang": "javascript",
+"lines": 3,
+"summary": "Where \"Report a bug\" emails go.",
+"symbols": []
+},
+{
+"path": "tests/e2e/run_e2e.py",
+"lang": "python",
+"lines": 845,
+"summary": "End-to-end test: loads the real unpacked extension into Chrome and drives it",
+"symbols": [
+"embed_page",
+"respond",
+"ig_pk",
+"ig_reset",
+"ig_pk_known",
+"ig_api",
+"log_message",
+"start_server",
+"wait",
+"downloads",
+"button_box",
+"check",
+"hover_at",
+"Handler"
+]
+},
+{
+"path": "docs/privacy.html",
+"lang": "html",
+"lines": 39,
+"summary": "",
+"symbols": []
+},
+{
+"path": "docs/llms.txt",
+"lang": "doc",
+"lines": 17,
+"summary": "Pluck – Instagram Reels & Twitter Video Downloader",
+"symbols": []
+},
+{
+"path": "docs/robots.txt",
+"lang": "doc",
+"lines": 5,
+"summary": "",
+"symbols": []
+},
+{
+"path": "tests/unit/parsers.test.js",
+"lang": "javascript",
+"lines": 193,
+"summary": "",
+"symbols": [
+"fixture"
+],
+"imports": [
+"src/shared/util.js",
+"src/shared/parsers/meta.js",
+"src/shared/parsers/x.js",
+"src/shared/parsers/linkedin.js"
+]
+},
+{
+"path": "tests/unit/bulk.test.js",
+"lang": "javascript",
+"lines": 96,
+"summary": "",
+"symbols": [
+"fixture"
+],
+"imports": [
+"src/shared/util.js",
+"src/shared/parsers/meta.js",
+"src/shared/parsers/x.js"
+]
+},
+{
+"path": "tests/unit/util.test.js",
+"lang": "javascript",
+"lines": 61,
+"summary": "",
+"symbols": [],
+"imports": [
+"src/shared/util.js"
+]
+}
+]
+}

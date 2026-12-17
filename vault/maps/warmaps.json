@@ -1,0 +1,211 @@
+{
+"file_count": 19,
+"raw_tokens": 13932,
+"files": [
+{
+"path": "package.json",
+"lang": "config",
+"lines": 33,
+"summary": "",
+"symbols": []
+},
+{
+"path": "tsconfig.json",
+"lang": "config",
+"lines": 21,
+"summary": "",
+"symbols": []
+},
+{
+"path": "next.config.mjs",
+"lang": "javascript",
+"lines": 7,
+"summary": "@type {import('next').NextConfig}",
+"symbols": []
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 132,
+"summary": "MapWars 🗺️⚔️",
+"symbols": []
+},
+{
+"path": "components/WorldMap.tsx",
+"lang": "typescript",
+"lines": 374,
+"summary": "",
+"symbols": [
+"loadStates",
+"clamp",
+"WorldMap",
+"drillInto",
+"backToWorld",
+"toggleView",
+"zoomBy",
+"onPointerDown",
+"onPointerMove",
+"onPointerUp",
+"onWheel",
+"colorFor",
+"strokeFor",
+"tipEnter"
+]
+},
+{
+"path": "schema.sql",
+"lang": "sql",
+"lines": 35,
+"summary": "Territories: one row per claimed piece of the map (country or state).",
+"symbols": []
+},
+{
+"path": "app/globals.css",
+"lang": "css",
+"lines": 351,
+"summary": "",
+"symbols": []
+},
+{
+"path": "lib/db.ts",
+"lang": "typescript",
+"lines": 34,
+"summary": "",
+"symbols": [
+"getSql",
+"Territory"
+]
+},
+{
+"path": "lib/store.ts",
+"lang": "typescript",
+"lines": 250,
+"summary": "The app has two interchangeable backends:",
+"symbols": [
+"isDemo",
+"usePostgres",
+"readFile",
+"writeFile",
+"currentAmount",
+"applyClaim",
+"getFeed",
+"ensureSchema",
+"ClaimInput",
+"Feed",
+"FileBid",
+"FileShape"
+],
+"imports": [
+"lib/db.ts"
+]
+},
+{
+"path": "components/BidPanel.tsx",
+"lang": "typescript",
+"lines": 231,
+"summary": "",
+"symbols": [
+"BidPanel",
+"submit"
+],
+"imports": [
+"components/WorldMap.tsx"
+]
+},
+{
+"path": "components/Leaderboard.tsx",
+"lang": "typescript",
+"lines": 157,
+"summary": "",
+"symbols": [
+"timeAgo",
+"host",
+"Label",
+"Leaderboard",
+"TopTerritory",
+"TopSpender",
+"Recent"
+]
+},
+{
+"path": "app/api/checkout/route.ts",
+"lang": "typescript",
+"lines": 131,
+"summary": "",
+"symbols": [
+"clampStr",
+"normalizeWebsite",
+"POST"
+]
+},
+{
+"path": "app/page.tsx",
+"lang": "typescript",
+"lines": 69,
+"summary": "",
+"symbols": [
+"Home",
+"fetcher",
+"Feed"
+]
+},
+{
+"path": "app/api/webhook/route.ts",
+"lang": "typescript",
+"lines": 56,
+"summary": "",
+"symbols": [
+"POST"
+]
+},
+{
+"path": "lib/geo.ts",
+"lang": "typescript",
+"lines": 49,
+"summary": "Shared geo constants + helpers used by both client and server.",
+"symbols": [
+"countryId",
+"stateId",
+"centsToDisplay",
+"normalizeCountryName"
+]
+},
+{
+"path": "app/api/territories/route.ts",
+"lang": "typescript",
+"lines": 27,
+"summary": "",
+"symbols": [
+"GET"
+]
+},
+{
+"path": "app/api/init/route.ts",
+"lang": "typescript",
+"lines": 16,
+"summary": "",
+"symbols": [
+"GET"
+]
+},
+{
+"path": "app/layout.tsx",
+"lang": "typescript",
+"lines": 21,
+"summary": "",
+"symbols": [
+"RootLayout"
+],
+"imports": [
+"app/globals.css"
+]
+},
+{
+"path": "lib/dodo.ts",
+"lang": "typescript",
+"lines": 8,
+"summary": "",
+"symbols": []
+}
+]
+}

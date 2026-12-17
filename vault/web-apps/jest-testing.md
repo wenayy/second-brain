@@ -10,7 +10,8 @@ remote: "https://github.com/wenayy/jest-testing"
 last_commit: "2025-08-30"
 fingerprint: "5bde8779996f0f88"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:42"
+indexed_at: "2026-12-17T23:16:16"
+tags: ["project", "type/web-app", "status/paused", "stack/jest", "stack/typescript", "stack/javascript"]
 ---
 
 # jest-testing
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:42"
 > jest-testing (typescript, javascript project).
 
 **Type:** Web apps · **Status:** paused · **Repo:** https://github.com/wenayy/jest-testing · **Last commit:** 2025-08-30
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Web apps]] · [[Tech - jest]] · [[Tech - typescript]] · [[Tech - javascript]] · code map: [[code/jest-testing|jest-testing code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

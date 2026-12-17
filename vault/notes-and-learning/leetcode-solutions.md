@@ -9,7 +9,8 @@ remote: "https://github.com/wenayy/leetcode-solutions"
 last_commit: "2026-09-14"
 fingerprint: "253375021ff88d96"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:42"
+indexed_at: "2026-12-17T23:16:16"
+tags: ["project", "type/notes", "status/learning", "stack/c++", "stack/sql"]
 ---
 
 # leetcode-solutions
@@ -17,6 +18,10 @@ indexed_at: "2026-12-17T23:04:42"
 > leetcode-solutions (c++, sql project).
 
 **Type:** Notes, study and practice · **Status:** learning · **Repo:** https://github.com/wenayy/leetcode-solutions · **Last commit:** 2026-09-14
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Notes- study and practice]] · [[Tech - c++]] · [[Tech - sql]] · code map: [[code/leetcode-solutions|leetcode-solutions code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

@@ -1,0 +1,101 @@
+{
+"file_count": 11,
+"raw_tokens": 1565,
+"files": [
+{
+"path": "index.html",
+"lang": "html",
+"lines": 14,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/index.css",
+"lang": "css",
+"lines": 69,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/App.jsx",
+"lang": "javascript",
+"lines": 46,
+"summary": "import useFetch from './hooks/useFetch';",
+"symbols": [
+"useVinay",
+"increase",
+"App"
+],
+"imports": [
+"src/hooks/usePrev.js",
+"src/App.css",
+"src/hooks/useFetch.js"
+]
+},
+{
+"path": "src/App.css",
+"lang": "css",
+"lines": 43,
+"summary": "",
+"symbols": []
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 28,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/main.jsx",
+"lang": "javascript",
+"lines": 11,
+"summary": "",
+"symbols": [],
+"imports": [
+"src/index.css",
+"src/App.jsx"
+]
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 13,
+"summary": "React + Vite",
+"symbols": []
+},
+{
+"path": "eslint.config.js",
+"lang": "javascript",
+"lines": 30,
+"summary": "",
+"symbols": []
+},
+{
+"path": "vite.config.js",
+"lang": "javascript",
+"lines": 8,
+"summary": "https://vite.dev/config/",
+"symbols": []
+},
+{
+"path": "src/hooks/useFetch.js",
+"lang": "javascript",
+"lines": 23,
+"summary": "",
+"symbols": [
+"useFetch",
+"getposts"
+]
+},
+{
+"path": "src/hooks/usePrev.js",
+"lang": "javascript",
+"lines": 15,
+"summary": "",
+"symbols": [
+"usePrev"
+]
+}
+]
+}

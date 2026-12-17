@@ -1,0 +1,204 @@
+{
+"file_count": 23,
+"raw_tokens": 7236,
+"files": [
+{
+"path": "convex/_generated/server.js",
+"lang": "javascript",
+"lines": 90,
+"summary": "Generated utilities for implementing server-side Convex query and mutation functions.",
+"symbols": []
+},
+{
+"path": "convex/_generated/api.js",
+"lang": "javascript",
+"lines": 23,
+"summary": "Generated `api` utility.",
+"symbols": []
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 36,
+"summary": "",
+"symbols": []
+},
+{
+"path": "tsconfig.json",
+"lang": "config",
+"lines": 27,
+"summary": "",
+"symbols": []
+},
+{
+"path": "next.config.mjs",
+"lang": "javascript",
+"lines": 5,
+"summary": "@type {import('next').NextConfig}",
+"symbols": []
+},
+{
+"path": "convex/tsconfig.json",
+"lang": "config",
+"lines": 26,
+"summary": "",
+"symbols": []
+},
+{
+"path": "tailwind.config.ts",
+"lang": "typescript",
+"lines": 64,
+"summary": "",
+"symbols": []
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 37,
+"summary": "",
+"symbols": []
+},
+{
+"path": "postcss.config.mjs",
+"lang": "javascript",
+"lines": 9,
+"summary": "@type {import('postcss-load-config').Config}",
+"symbols": []
+},
+{
+"path": "src/components/Navbar.tsx",
+"lang": "typescript",
+"lines": 82,
+"summary": "",
+"symbols": [
+"Navbar"
+],
+"imports": [
+"src/components/ui/button.tsx"
+]
+},
+{
+"path": "src/components/ui/button.tsx",
+"lang": "typescript",
+"lines": 58,
+"summary": "",
+"symbols": [
+"ButtonProps"
+]
+},
+{
+"path": "src/app/globals.css",
+"lang": "css",
+"lines": 79,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/components/providers/ConvexClientProvider.tsx",
+"lang": "typescript",
+"lines": 17,
+"summary": "",
+"symbols": [
+"ConvexClientProvider"
+]
+},
+{
+"path": "convex/_generated/server.d.ts",
+"lang": "typescript",
+"lines": 143,
+"summary": "Generated utilities for implementing server-side Convex query and mutation functions.",
+"symbols": [
+"QueryCtx",
+"MutationCtx",
+"ActionCtx",
+"DatabaseReader",
+"DatabaseWriter"
+]
+},
+{
+"path": "convex/README.md",
+"lang": "doc",
+"lines": 91,
+"summary": "Welcome to your Convex functions directory!",
+"symbols": []
+},
+{
+"path": "convex/_generated/dataModel.d.ts",
+"lang": "typescript",
+"lines": 59,
+"summary": "Generated data model types.",
+"symbols": [
+"TableNames",
+"Doc",
+"Id",
+"DataModel"
+]
+},
+{
+"path": "src/app/layout.tsx",
+"lang": "typescript",
+"lines": 46,
+"summary": "",
+"symbols": [
+"RootLayout"
+],
+"imports": [
+"src/app/globals.css",
+"src/components/providers/ConvexClientProvider.tsx",
+"src/components/Navbar.tsx"
+]
+},
+{
+"path": "convex/_generated/api.d.ts",
+"lang": "typescript",
+"lines": 37,
+"summary": "Generated `api` utility.",
+"symbols": []
+},
+{
+"path": "src/middleware.ts",
+"lang": "typescript",
+"lines": 12,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/app/page.tsx",
+"lang": "typescript",
+"lines": 19,
+"summary": "",
+"symbols": [
+"Home"
+],
+"imports": [
+"convex/_generated/api.js"
+]
+},
+{
+"path": "convex/tasks.ts",
+"lang": "typescript",
+"lines": 8,
+"summary": "",
+"symbols": [],
+"imports": [
+"convex/_generated/server.js"
+]
+},
+{
+"path": "src/lib/utils.ts",
+"lang": "typescript",
+"lines": 7,
+"summary": "",
+"symbols": [
+"cn"
+]
+},
+{
+"path": "convex/auth.config.ts",
+"lang": "typescript",
+"lines": 8,
+"summary": "",
+"symbols": []
+}
+]
+}

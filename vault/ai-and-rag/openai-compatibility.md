@@ -10,7 +10,8 @@ remote: "https://github.com/wenayy/openAI-compatibility"
 last_commit: "2025-10-06"
 fingerprint: "c1a25a8ded51c27c"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:43"
+indexed_at: "2026-12-17T23:16:17"
+tags: ["project", "type/ai-agent", "status/paused", "stack/openai", "stack/javascript"]
 ---
 
 # openAI-compatibility
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:43"
 > openAI-compatibility (javascript project).
 
 **Type:** AI, agents and RAG · **Status:** paused · **Repo:** https://github.com/wenayy/openAI-compatibility · **Last commit:** 2025-10-06
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - AI- agents and RAG]] · [[Tech - openai]] · [[Tech - javascript]] · code map: [[code/openai-compatibility|openai-compatibility code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

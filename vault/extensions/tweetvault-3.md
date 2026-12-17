@@ -10,7 +10,8 @@ last_commit: "2026-03-13"
 related: ["pluck", "the-long-train", "twitter-live-alert", "x-reply-helper"]
 fingerprint: "bd423475e6b27db4"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:44"
+indexed_at: "2026-12-17T23:16:19"
+tags: ["project", "type/browser-extension", "status/paused", "stack/javascript", "topic/x-twitter"]
 ---
 
 # TweetVault
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:44"
 > See anyone's real tweets sorted oldest→newest, by year, or top posts. Works while you browse X.com — no API key needed.
 
 **Type:** Browser extensions · **Status:** paused · **Repo:** https://github.com/wenayy/tweetvault-3 · **Last commit:** 2026-03-13
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Browser extensions]] · [[Tech - javascript]] · [[Topic - X - Twitter]] · code map: [[code/tweetvault-3|tweetvault-3 code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

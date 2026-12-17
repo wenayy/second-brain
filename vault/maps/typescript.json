@@ -1,0 +1,76 @@
+{
+"file_count": 7,
+"raw_tokens": 1066,
+"files": [
+{
+"path": "index.js",
+"lang": "javascript",
+"lines": 6,
+"summary": "",
+"symbols": []
+},
+{
+"path": "tsconfig.json",
+"lang": "config",
+"lines": 45,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/index.ts",
+"lang": "typescript",
+"lines": 38,
+"summary": "",
+"symbols": [
+"Greet",
+"Sum",
+"legal",
+"insider"
+]
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 16,
+"summary": "",
+"symbols": []
+},
+{
+"path": "index.d.ts",
+"lang": "typescript",
+"lines": 2,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/interface.ts",
+"lang": "typescript",
+"lines": 81,
+"summary": "",
+"symbols": [
+"greet",
+"music",
+"User",
+"UserType",
+"Stringnumber",
+"employee",
+"manager",
+"mixed",
+"teamlead",
+"People"
+]
+},
+{
+"path": "src/advanced.ts",
+"lang": "typescript",
+"lines": 36,
+"summary": "",
+"symbols": [
+"User",
+"part",
+"Rec",
+"Usage"
+]
+}
+]
+}

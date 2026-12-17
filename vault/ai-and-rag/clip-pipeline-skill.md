@@ -9,7 +9,8 @@ last_commit: "2026-10-23"
 related: ["clipper-local2", "claudesign", "cliffcut", "klip-cut"]
 fingerprint: "9e69ab699466f8d9"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:41"
+indexed_at: "2026-12-17T23:16:15"
+tags: ["project", "type/ai-agent", "status/active", "topic/claude-chatgpt", "topic/interviews", "topic/video-clips"]
 ---
 
 # Clip Pipeline
@@ -17,6 +18,10 @@ indexed_at: "2026-12-17T23:04:41"
 > A Claude skill that captures the full methodology behind a production AI video clipper: how a long talking-head video (podcast, interview, commentary) becomes several short, vertical (9:16), capti
 
 **Type:** AI, agents and RAG · **Status:** active · **Repo:** https://github.com/wenayy/clip-pipeline-skill · **Last commit:** 2026-10-23
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - AI- agents and RAG]] · [[Topic - Claude - ChatGPT]] · [[Topic - interviews]] · [[Topic - video clips]] · code map: [[code/clip-pipeline-skill|clip-pipeline-skill code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

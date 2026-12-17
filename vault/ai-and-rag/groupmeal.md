@@ -9,7 +9,8 @@ last_commit: "2026-04-24"
 related: ["agora-trading-floor", "swiggy-broke-student"]
 fingerprint: "0603ec037f69a4fd"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:41"
+indexed_at: "2026-12-17T23:16:15"
+tags: ["project", "type/ai-agent", "status/paused", "topic/mcp", "topic/swiggy-food"]
 ---
 
 # GroupMeal
@@ -17,6 +18,10 @@ indexed_at: "2026-12-17T23:04:41"
 > A Telegram bot that collects your group's food preferences in plain language and resolves them into one clean Swiggy order — built on Swiggy's MCP APIs.
 
 **Type:** AI, agents and RAG · **Status:** paused · **Repo:** https://github.com/wenayy/GroupMeal · **Last commit:** 2026-04-24
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - AI- agents and RAG]] · [[Topic - MCP]] · [[Topic - Swiggy - food]] · code map: [[code/groupmeal|groupmeal code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

@@ -9,7 +9,8 @@ remote: "https://github.com/wenayy/SaveChat"
 last_commit: "2026-04-28"
 fingerprint: "ca01284a1070f5bd"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:43"
+indexed_at: "2026-12-17T23:16:18"
+tags: ["project", "type/browser-extension", "status/paused", "stack/javascript"]
 ---
 
 # Saved Replies for AI Chats
@@ -17,6 +18,10 @@ indexed_at: "2026-12-17T23:04:43"
 > Save important AI responses, jump back to them later, and show only saved moments in long chats.
 
 **Type:** Browser extensions · **Status:** paused · **Repo:** https://github.com/wenayy/SaveChat · **Last commit:** 2026-04-28
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Browser extensions]] · [[Tech - javascript]] · code map: [[code/savechat|savechat code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

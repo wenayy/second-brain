@@ -1,0 +1,68 @@
+{
+"file_count": 6,
+"raw_tokens": 10630,
+"files": [
+{
+"path": "background.js",
+"lang": "javascript",
+"lines": 146,
+"summary": "keys.js is private and git-ignored; without it, keys come from the panel.",
+"symbols": [
+"draft",
+"classify",
+"run",
+"call"
+]
+},
+{
+"path": "manifest.json",
+"lang": "config",
+"lines": 42,
+"summary": "",
+"symbols": []
+},
+{
+"path": "page.js",
+"lang": "javascript",
+"lines": 515,
+"summary": "Runs in X's page context: reads the data X already loads for your feed (no extra requests),",
+"symbols": [
+"count",
+"ingestRest",
+"ingest",
+"firstTweet",
+"classify",
+"labelBatch",
+"filterEntries",
+"sortRising",
+"onPost",
+"reason",
+"reasonBasic",
+"apply",
+"nameRow",
+"badge"
+]
+},
+{
+"path": "bridge.js",
+"lang": "javascript",
+"lines": 25,
+"summary": "Isolated-world relay between the page script and the extension (key storage + AI calls).",
+"symbols": []
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 19,
+"summary": "X Reply Helper",
+"symbols": []
+},
+{
+"path": "keys.example.js",
+"lang": "javascript",
+"lines": 7,
+"summary": "Copy to keys.js (git-ignored) and fill in any free keys you have. Or paste keys in the X Helper panel instead.",
+"symbols": []
+}
+]
+}

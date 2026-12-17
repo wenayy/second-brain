@@ -1,0 +1,29 @@
+{
+"file_count": 3,
+"raw_tokens": 546,
+"files": [
+{
+"path": "server.js",
+"lang": "javascript",
+"lines": 49,
+"summary": "",
+"symbols": [
+"startReminders"
+]
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 19,
+"summary": "",
+"symbols": []
+},
+{
+"path": "reminder.js",
+"lang": "javascript",
+"lines": 22,
+"summary": "",
+"symbols": []
+}
+]
+}

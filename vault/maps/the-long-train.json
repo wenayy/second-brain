@@ -1,0 +1,261 @@
+{
+"file_count": 20,
+"raw_tokens": 41005,
+"files": [
+{
+"path": "js/main.js",
+"lang": "javascript",
+"lines": 695,
+"summary": "",
+"symbols": [
+"Game",
+"test",
+"up"
+],
+"imports": [
+"js/config.js",
+"js/members.js",
+"js/world.js",
+"js/train.js",
+"js/render.js",
+"js/audio.js",
+"js/ui.js",
+"js/lines.js",
+"js/util.js"
+]
+},
+{
+"path": "index.html",
+"lang": "html",
+"lines": 143,
+"summary": "",
+"symbols": []
+},
+{
+"path": "extension/content.js",
+"lang": "javascript",
+"lines": 207,
+"summary": "Runs on x.com. Collects the people X renders on a followers/following list while it scrolls.",
+"symbols": [
+"bigAvatar",
+"cells",
+"parseCell",
+"scan",
+"xIsLimiting",
+"tick",
+"start",
+"finishFullScan",
+"stop",
+"listKey",
+"rand",
+"strip",
+"save",
+"load"
+]
+},
+{
+"path": "extension/popup.js",
+"lang": "javascript",
+"lines": 196,
+"summary": "",
+"symbols": [
+"send",
+"savedLists",
+"refresh",
+"goneRows",
+"renderGone",
+"rowsOf",
+"lastRunInfo",
+"csv",
+"downloadText",
+"startRun",
+"$",
+"msg",
+"cell",
+"fileSafe"
+]
+},
+{
+"path": "extension/popup.html",
+"lang": "html",
+"lines": 47,
+"summary": "",
+"symbols": []
+},
+{
+"path": "js/util.js",
+"lang": "javascript",
+"lines": 63,
+"summary": "",
+"symbols": [
+"hashStr",
+"mulberry",
+"wrapAngle",
+"segX",
+"closest",
+"rr",
+"clamp",
+"lerp",
+"pick"
+]
+},
+{
+"path": "extension/background.js",
+"lang": "javascript",
+"lines": 34,
+"summary": "Downloads profile pictures one at a time so X's image server isn't hammered.",
+"symbols": [
+"pump"
+]
+},
+{
+"path": "js/config.js",
+"lang": "javascript",
+"lines": 49,
+"summary": "Everything you are likely to tweak lives in this file.",
+"symbols": []
+},
+{
+"path": "js/members.js",
+"lang": "javascript",
+"lines": 251,
+"summary": "",
+"symbols": [
+"loadMembers",
+"photoSrcs",
+"parseCSV",
+"drawMonogram",
+"makeAvatar",
+"refreshMonograms",
+"avatarURL",
+"ring",
+"makeTubs",
+"isYes",
+"path"
+],
+"imports": [
+"js/config.js",
+"js/util.js"
+]
+},
+{
+"path": "extension/manifest.json",
+"lang": "config",
+"lines": 18,
+"summary": "",
+"symbols": []
+},
+{
+"path": "js/render.js",
+"lang": "javascript",
+"lines": 675,
+"summary": "",
+"symbols": [
+"wheel",
+"drawLoco",
+"heartPath",
+"Renderer",
+"mk"
+],
+"imports": [
+"js/members.js",
+"js/util.js"
+]
+},
+{
+"path": "js/train.js",
+"lang": "javascript",
+"lines": 517,
+"summary": "",
+"symbols": [
+"railPos",
+"railTan",
+"advance",
+"Train",
+"k"
+],
+"imports": [
+"js/config.js",
+"js/util.js"
+]
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 124,
+"summary": "The Long Train",
+"symbols": []
+},
+{
+"path": "js/ui.js",
+"lang": "javascript",
+"lines": 249,
+"summary": "",
+"symbols": [
+"esc",
+"UI",
+"fmtDate",
+"$"
+],
+"imports": [
+"js/config.js",
+"js/members.js"
+]
+},
+{
+"path": "js/world.js",
+"lang": "javascript",
+"lines": 262,
+"summary": "",
+"symbols": [
+"Rail",
+"World",
+"key"
+],
+"imports": [
+"js/util.js"
+]
+},
+{
+"path": "js/audio.js",
+"lang": "javascript",
+"lines": 145,
+"summary": "Tiny synth: every sound is generated, no audio files to host.",
+"symbols": [
+"Sound"
+]
+},
+{
+"path": "css/style.css",
+"lang": "css",
+"lines": 266,
+"summary": "",
+"symbols": []
+},
+{
+"path": "js/lines.js",
+"lang": "javascript",
+"lines": 30,
+"summary": "Things passengers say. Members can also set their own \"quote\" in members.json.",
+"symbols": []
+},
+{
+"path": "tools/gen-fake-members.mjs",
+"lang": "javascript",
+"lines": 35,
+"summary": "Generates fictional members for development: node tools/gen-fake-members.mjs [count]",
+"symbols": [
+"r",
+"pick",
+"cell"
+]
+},
+{
+"path": "tools/phone.html",
+"lang": "html",
+"lines": 10,
+"summary": "",
+"symbols": []
+}
+]
+}

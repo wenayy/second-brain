@@ -9,7 +9,8 @@ remote: "https://github.com/wenayy/ai-engineering-notes"
 last_commit: "2026-11-29"
 fingerprint: "6c413c6fc7d6a061"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:40"
+indexed_at: "2026-12-17T23:16:14"
+tags: ["project", "type/notes", "status/learning", "stack/python", "stack/typescript", "topic/mcp"]
 ---
 
 # AI Engineering Notes
@@ -17,6 +18,10 @@ indexed_at: "2026-12-17T23:04:40"
 > Study notes for two of Ed Donner's courses, written to understand how things really work and to remember what matters when building them: - Agentic AI Engineering (ed-donner/agents): the agent loop, frameworks and MCP.
 
 **Type:** Notes, study and practice · **Status:** learning · **Repo:** https://github.com/wenayy/ai-engineering-notes · **Last commit:** 2026-11-29
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Notes- study and practice]] · [[Tech - python]] · [[Tech - typescript]] · [[Topic - MCP]] · code map: [[code/ai-engineering-notes|ai-engineering-notes code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

@@ -10,7 +10,8 @@ remote: "https://github.com/wenayy/buy1minute"
 last_commit: "2026-08-30"
 fingerprint: "7beeb807011ff75a"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:40"
+indexed_at: "2026-12-17T23:16:14"
+tags: ["project", "type/ai-agent", "status/paused", "stack/react", "stack/tailwind", "stack/typescript", "stack/javascript", "stack/sql"]
 ---
 
 # vinext-starter
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:40"
 > A clean full-stack starter running on vinext, with optional Cloudflare D1 and Drizzle support.
 
 **Type:** AI, agents and RAG · **Status:** paused · **Repo:** https://github.com/wenayy/buy1minute · **Last commit:** 2026-08-30
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - AI- agents and RAG]] · [[Tech - react]] · [[Tech - tailwind]] · [[Tech - typescript]] · [[Tech - javascript]] · [[Tech - sql]] · code map: [[code/buy1minute|buy1minute code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

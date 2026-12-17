@@ -10,7 +10,8 @@ last_commit: "2026-12-12"
 related: ["pluck", "tweetvault-3", "twitter-live-alert", "x-reply-helper"]
 fingerprint: "42ddff63637c0c0a"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:44"
+indexed_at: "2026-12-17T23:16:19"
+tags: ["project", "type/browser-extension", "status/active", "stack/javascript", "topic/x-twitter"]
 ---
 
 # The Long Train
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:44"
 > Scrolls an X followers/following page you have open and exports what it shows to CSV, plus profile pictures.
 
 **Type:** Browser extensions · **Status:** active · **Repo:** https://github.com/wenayy/the-long-train · **Last commit:** 2026-12-12
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Browser extensions]] · [[Tech - javascript]] · [[Topic - X - Twitter]] · code map: [[code/the-long-train|the-long-train code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

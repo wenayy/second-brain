@@ -10,7 +10,8 @@ remote: "https://github.com/wenayy/vitaminbot"
 last_commit: "2026-04-04"
 fingerprint: "d254a52e4a3ec49c"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:44"
+indexed_at: "2026-12-17T23:16:19"
+tags: ["project", "type/automation", "status/paused", "stack/express", "stack/javascript"]
 ---
 
 # vitaminbot
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:44"
 > vitaminbot (javascript project).
 
 **Type:** Bots, scrapers and automation · **Status:** paused · **Repo:** https://github.com/wenayy/vitaminbot · **Last commit:** 2026-04-04
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Bots- scrapers and automation]] · [[Tech - express]] · [[Tech - javascript]] · code map: [[code/vitaminbot|vitaminbot code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

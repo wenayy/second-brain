@@ -11,7 +11,8 @@ last_commit: "2026-08-14"
 related: ["codesync", "outbid-2", "upskillr", "warmaps"]
 fingerprint: "24ab13f17c338d8e"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:43"
+indexed_at: "2026-12-17T23:16:18"
+tags: ["project", "type/web-app", "status/paused", "stack/next-js", "stack/react", "stack/tailwind", "stack/typescript", "stack/kotlin", "stack/javascript"]
 ---
 
 # Reimburser
@@ -19,6 +20,10 @@ indexed_at: "2026-12-17T23:04:43"
 > Creators share daily expenses transparently; supporters voluntarily cover them by paying the creator directly (UPI, PayPal, Wise, Amazon.in gift cards, crypto).
 
 **Type:** Web apps · **Status:** paused · **Repo:** https://github.com/wenayy/reimburser · **Last commit:** 2026-08-14
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Web apps]] · [[Tech - next.js]] · [[Tech - react]] · [[Tech - tailwind]] · [[Tech - typescript]] · [[Tech - kotlin]] · [[Tech - javascript]] · code map: [[code/reimburser|reimburser code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

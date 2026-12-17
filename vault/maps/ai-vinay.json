@@ -1,0 +1,410 @@
+{
+"file_count": 29,
+"raw_tokens": 38922,
+"files": [
+{
+"path": "web/app.js",
+"lang": "javascript",
+"lines": 358,
+"summary": "",
+"symbols": [
+"toast",
+"el",
+"api",
+"showPage",
+"callerName",
+"date",
+"empty",
+"callRows",
+"renderCalls",
+"openTranscript",
+"renderTranscript",
+"renderContext",
+"renderProfiles",
+"renderEscalations"
+]
+},
+{
+"path": "main.py",
+"lang": "python",
+"lines": 7,
+"summary": "Start the local dashboard: python main.py.",
+"symbols": [],
+"imports": [
+"src/config.py"
+]
+},
+{
+"path": "web/index.html",
+"lang": "html",
+"lines": 19,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/config.py",
+"lang": "python",
+"lines": 98,
+"summary": "Configuration validation without exposing credentials to the browser.",
+"symbols": [
+"configuration_status",
+"require_configuration",
+"unique_mapping",
+"load_mapping",
+"validate_document",
+"configured_voices",
+"resolve_voice",
+"UniqueLoader"
+]
+},
+{
+"path": "src/personality.py",
+"lang": "python",
+"lines": 281,
+"summary": "AI Vinay — Personality & System Prompt Builder",
+"symbols": [
+"get_language_instruction",
+"build_system_prompt"
+],
+"imports": [
+"src/config.py",
+"src/memory.py",
+"src/college_style.py",
+"src/transcription.py"
+]
+},
+{
+"path": "src/storage.py",
+"lang": "python",
+"lines": 35,
+"summary": "Atomic JSON files with locks shared by the dashboard and voice workers.",
+"symbols": [
+"locked",
+"atomic_write",
+"read_json"
+]
+},
+{
+"path": "requirements.txt",
+"lang": "doc",
+"lines": 14,
+"summary": "Agent and plugins share one supported minor release.",
+"symbols": []
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 11,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/__init__.py",
+"lang": "python",
+"lines": 2,
+"summary": "",
+"symbols": []
+},
+{
+"path": "agent.py",
+"lang": "python",
+"lines": 165,
+"summary": "AI Vinay LiveKit worker. Run: python agent.py dev (or console/start).",
+"symbols": [
+"on_enter",
+"record_item",
+"write",
+"on_user_turn_completed",
+"request_followup",
+"finish",
+"entrypoint",
+"on_error",
+"send_status",
+"cleanup",
+"AIVinay"
+],
+"imports": [
+"src/config.py",
+"src/speech.py",
+"src/transcription.py",
+"src/personality.py",
+"src/memory.py",
+"src/escalation.py"
+]
+},
+{
+"path": "src/transcription.py",
+"lang": "python",
+"lines": 37,
+"summary": "Vocabulary hints for code-switched Hindi/English microphone input.",
+"symbols": [
+"transcription_settings"
+],
+"imports": [
+"src/config.py"
+]
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 162,
+"summary": "AI Vinay",
+"symbols": []
+},
+{
+"path": "src/college_style.py",
+"lang": "python",
+"lines": 102,
+"summary": "Local character card and bounded style retrieval from the full licensed corpus.",
+"symbols": [
+"tokens",
+"build_college_style"
+],
+"imports": [
+"src/config.py"
+]
+},
+{
+"path": "src/memory.py",
+"lang": "python",
+"lines": 90,
+"summary": "Durable call transcripts; atomic writes protected across worker processes.",
+"symbols": [
+"now",
+"start_new_conversation",
+"save_turn",
+"write",
+"get_recent_history",
+"read",
+"get_past_conversations_summary",
+"end_conversation"
+],
+"imports": [
+"src/storage.py"
+]
+},
+{
+"path": "src/speech.py",
+"lang": "python",
+"lines": 55,
+"summary": "Shared speech settings for call audio and pre-call voice previews.",
+"symbols": [
+"speech_settings",
+"synthesize_preview"
+],
+"imports": [
+"src/config.py"
+]
+},
+{
+"path": "src/escalation.py",
+"lang": "python",
+"lines": 208,
+"summary": "AI Vinay — Escalation Detection & Notification",
+"symbols": [
+"check_escalation",
+"notify_real_vinay",
+"EscalationResult"
+],
+"imports": [
+"src/storage.py"
+]
+},
+{
+"path": "web/styles.css",
+"lang": "css",
+"lines": 7,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/dashboard.py",
+"lang": "python",
+"lines": 199,
+"summary": "Local owner dashboard and room-scoped browser call tokens.",
+"symbols": [
+"local_owner_access",
+"index",
+"status",
+"config_get",
+"config_path",
+"config_put",
+"write",
+"list_json",
+"conversations",
+"read",
+"conversation",
+"escalations",
+"escalation_update",
+"voice_preview"
+],
+"imports": [
+"src/speech.py",
+"src/config.py",
+"src/__init__.py",
+"src/storage.py"
+]
+},
+{
+"path": "data/style_sources/hinglish-college/UPSTREAM_README.md",
+"lang": "doc",
+"lines": 107,
+"summary": "Hinglish Conversations Dataset",
+"symbols": []
+},
+{
+"path": "data/style_sources/hinglish-college/NOTICE.md",
+"lang": "doc",
+"lines": 21,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/agent.py",
+"lang": "python",
+"lines": 13,
+"summary": "Compatibility entrypoint. Prefer `python agent.py dev`.",
+"symbols": [],
+"imports": [
+"agent.py"
+]
+},
+{
+"path": "tests/dom.mjs",
+"lang": "javascript",
+"lines": 111,
+"summary": "Functional UI checks without a browser process. LINKEDOM_PATH can point to worker.js.",
+"symbols": [
+"request",
+"until",
+"transcript",
+"FakeRoom",
+"$"
+]
+},
+{
+"path": "tests/browser.mjs",
+"lang": "javascript",
+"lines": 77,
+"summary": "",
+"symbols": [
+"request"
+]
+},
+{
+"path": "tests/browser_bridge.py",
+"lang": "python",
+"lines": 47,
+"summary": "Expose the real FastAPI app over stdio for browser tests without a TCP port.",
+"symbols": [
+"path",
+"seed"
+],
+"imports": [
+"src/__init__.py",
+"src/config.py"
+]
+},
+{
+"path": "tests/test_project.py",
+"lang": "python",
+"lines": 181,
+"summary": "",
+"symbols": [
+"asyncSetUp",
+"asyncTearDown",
+"test_concurrent_transcript_writes_and_summary",
+"test_parallel_calls_are_isolated",
+"test_invalid_path",
+"test_word_boundaries",
+"test_urgent_and_explicit_requests",
+"test_money_sensitivity",
+"test_hindi_script_and_amount_units",
+"test_safe_unique_escalation_files",
+"test_duplicate_yaml_rejected",
+"test_schema_rejected",
+"test_default_contacts_survive",
+"test_hindi_detection"
+],
+"imports": [
+"src/__init__.py",
+"src/config.py",
+"src/storage.py"
+]
+},
+{
+"path": "tests/test_agent.py",
+"lang": "python",
+"lines": 85,
+"summary": "Exercise LiveKit hooks without microphone access or paid service requests.",
+"symbols": [
+"asyncSetUp",
+"asyncTearDown",
+"test_caller_and_agent_turns_saved_and_finalized",
+"test_urgent_turn_records_request_and_instructs_llm",
+"test_followup_tool_deduplicates_and_does_not_claim_transfer",
+"test_assistant_writes_remain_ordered",
+"test_selected_voice_low_delay_and_error_reporting",
+"AgentHooksTests",
+"SessionSetupTests"
+],
+"imports": [
+"agent.py",
+"src/__init__.py",
+"src/storage.py"
+]
+},
+{
+"path": "tests/test_speech.py",
+"lang": "python",
+"lines": 50,
+"summary": "",
+"symbols": [
+"asyncSetUp",
+"test_preview_and_calls_share_settings_and_preview_has_correct_header",
+"handler",
+"test_invalid_provider_audio_is_not_cached",
+"test_speech_prompt_uses_native_script_and_quiet_delivery",
+"SpeechTests"
+],
+"imports": [
+"src/__init__.py",
+"src/personality.py"
+]
+},
+{
+"path": "tests/test_college_style.py",
+"lang": "python",
+"lines": 45,
+"summary": "",
+"symbols": [
+"test_full_dataset_is_present_and_retrievable",
+"test_strong_banter_is_available_for_matching_friend",
+"test_parent_and_optout_exclude_strong_vocabulary",
+"test_serious_turn_drops_banter",
+"test_personality_actually_uses_college_card",
+"CollegeStyleTests"
+],
+"imports": [
+"src/college_style.py",
+"src/personality.py"
+]
+},
+{
+"path": "tests/test_transcription.py",
+"lang": "python",
+"lines": 33,
+"summary": "",
+"symbols": [
+"test_installed_provider_accepts_multilingual_slang_hints",
+"test_prompt_understands_variants_without_inventing_missing_words",
+"test_invalid_vocabulary_fails_before_connecting",
+"TranscriptionTests"
+],
+"imports": [
+"src/transcription.py",
+"src/personality.py"
+]
+}
+]
+}

@@ -11,7 +11,8 @@ last_commit: "2026-08-24"
 related: ["sip-watch"]
 fingerprint: "ed3b05dc02e1892a"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:43"
+indexed_at: "2026-12-17T23:16:17"
+tags: ["project", "type/data", "status/paused", "stack/numpy", "stack/pandas", "stack/matplotlib", "stack/python", "stack/jupyter", "topic/trading-and-markets"]
 ---
 
 # PriceLab
@@ -19,6 +20,10 @@ indexed_at: "2026-12-17T23:04:43"
 > A small research project I built to test a simple idea: the price gap between WTI and Brent crude tends to pull back toward its recent average, and I wanted to see whether trading that pullback surviv
 
 **Type:** Data, ML and finance · **Status:** paused · **Repo:** https://github.com/wenayy/pricelab · **Last commit:** 2026-08-24
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Data- ML and finance]] · [[Tech - numpy]] · [[Tech - pandas]] · [[Tech - matplotlib]] · [[Tech - python]] · [[Tech - jupyter]] · [[Topic - trading and markets]] · code map: [[code/pricelab|pricelab code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

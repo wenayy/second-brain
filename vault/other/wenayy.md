@@ -8,7 +8,8 @@ remote: "https://github.com/wenayy/wenayy"
 last_commit: "2026-11-19"
 fingerprint: "e2782aec077d78f5"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:45"
+indexed_at: "2026-12-17T23:16:19"
+tags: ["project", "type/other", "status/active", "topic/video-clips"]
 ---
 
 # wenayy
@@ -16,6 +17,10 @@ indexed_at: "2026-12-17T23:04:45"
 > Hi, I'm Vinay Joshi 👋 I build AI tools, backends and products that people actually use.
 
 **Type:** Other · **Status:** active · **Repo:** https://github.com/wenayy/wenayy · **Last commit:** 2026-11-19
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Other]] · [[Topic - video clips]] · code map: [[code/wenayy|wenayy code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

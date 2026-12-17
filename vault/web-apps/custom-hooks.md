@@ -10,7 +10,8 @@ remote: "https://github.com/wenayy/custom-hooks"
 last_commit: "2025-09-02"
 fingerprint: "cb8f761ebf721af9"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:41"
+indexed_at: "2026-12-17T23:16:15"
+tags: ["project", "type/web-app", "status/paused", "stack/react", "stack/javascript"]
 ---
 
 # custom-hooks
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:41"
 > custom-hooks (javascript, css, html project).
 
 **Type:** Web apps · **Status:** paused · **Repo:** https://github.com/wenayy/custom-hooks · **Last commit:** 2025-09-02
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Web apps]] · [[Tech - react]] · [[Tech - javascript]] · code map: [[code/custom-hooks|custom-hooks code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

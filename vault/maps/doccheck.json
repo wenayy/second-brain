@@ -1,0 +1,277 @@
+{
+"file_count": 26,
+"raw_tokens": 17218,
+"files": [
+{
+"path": "package.json",
+"lang": "config",
+"lines": 44,
+"summary": "",
+"symbols": []
+},
+{
+"path": "tsconfig.json",
+"lang": "config",
+"lines": 35,
+"summary": "",
+"symbols": []
+},
+{
+"path": "components/Dropzone.tsx",
+"lang": "typescript",
+"lines": 93,
+"summary": "",
+"symbols": [
+"toPicked",
+"filesFrom",
+"Dropzone",
+"Thumb",
+"Picked"
+]
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 59,
+"summary": "DocCheck",
+"symbols": []
+},
+{
+"path": "AGENTS.md",
+"lang": "doc",
+"lines": 10,
+"summary": "",
+"symbols": []
+},
+{
+"path": "next.config.ts",
+"lang": "typescript",
+"lines": 20,
+"summary": "",
+"symbols": []
+},
+{
+"path": "eslint.config.mjs",
+"lang": "javascript",
+"lines": 19,
+"summary": "",
+"symbols": []
+},
+{
+"path": "open-next.config.ts",
+"lang": "typescript",
+"lines": 4,
+"summary": "",
+"symbols": []
+},
+{
+"path": "app/globals.css",
+"lang": "css",
+"lines": 96,
+"summary": "",
+"symbols": []
+},
+{
+"path": "lib/llm.ts",
+"lang": "typescript",
+"lines": 27,
+"summary": "Each provider reads its own key: ANTHROPIC_API_KEY, OPENAI_API_KEY, DEEPSEEK_API_KEY, CUSTOM_LLM_API_KEY.",
+"symbols": [
+"model"
+]
+},
+{
+"path": "app/page.tsx",
+"lang": "typescript",
+"lines": 243,
+"summary": "",
+"symbols": [
+"Home",
+"removeFile",
+"reset",
+"check",
+"trySamples",
+"FadeIn",
+"onEnter",
+"onOver",
+"onLeave",
+"onDrop",
+"onPop",
+"backToUpload",
+"Phase"
+]
+},
+{
+"path": "components/ReportView.tsx",
+"lang": "typescript",
+"lines": 220,
+"summary": "",
+"symbols": [
+"ReportView",
+"CheckList",
+"Empty",
+"Gauge",
+"Status"
+],
+"imports": [
+"components/Dropzone.tsx"
+]
+},
+{
+"path": "lib/check.ts",
+"lang": "typescript",
+"lines": 136,
+"summary": "",
+"symbols": [
+"pdfAsText",
+"runCheck",
+"ApplicantType",
+"Report",
+"UploadedDoc"
+],
+"imports": [
+"lib/llm.ts"
+]
+},
+{
+"path": "components/ui/tabs.tsx",
+"lang": "typescript",
+"lines": 90,
+"summary": "",
+"symbols": [
+"Tabs",
+"TabsList",
+"TabsTrigger",
+"TabsContent"
+]
+},
+{
+"path": "app/api/check/route.ts",
+"lang": "typescript",
+"lines": 74,
+"summary": "",
+"symbols": [
+"rateLimited",
+"sniffType",
+"POST",
+"ascii",
+"fail"
+]
+},
+{
+"path": "components/ui/button.tsx",
+"lang": "typescript",
+"lines": 67,
+"summary": "",
+"symbols": [
+"Button"
+]
+},
+{
+"path": "components/ui/accordion.tsx",
+"lang": "typescript",
+"lines": 81,
+"summary": "",
+"symbols": [
+"Accordion",
+"AccordionItem",
+"AccordionTrigger",
+"AccordionContent"
+]
+},
+{
+"path": "components/ui/card.tsx",
+"lang": "typescript",
+"lines": 103,
+"summary": "",
+"symbols": [
+"Card",
+"CardHeader",
+"CardTitle",
+"CardDescription",
+"CardAction",
+"CardContent",
+"CardFooter"
+]
+},
+{
+"path": "components/Scanner.tsx",
+"lang": "typescript",
+"lines": 58,
+"summary": "",
+"symbols": [
+"Scanner"
+],
+"imports": [
+"components/Dropzone.tsx"
+]
+},
+{
+"path": "components/ui/tooltip.tsx",
+"lang": "typescript",
+"lines": 57,
+"summary": "",
+"symbols": [
+"TooltipProvider",
+"Tooltip",
+"TooltipTrigger",
+"TooltipContent"
+]
+},
+{
+"path": "components/ui/badge.tsx",
+"lang": "typescript",
+"lines": 49,
+"summary": "",
+"symbols": [
+"Badge"
+]
+},
+{
+"path": "components/ApplicantToggle.tsx",
+"lang": "typescript",
+"lines": 37,
+"summary": "",
+"symbols": [
+"ApplicantToggle"
+]
+},
+{
+"path": "app/layout.tsx",
+"lang": "typescript",
+"lines": 34,
+"summary": "",
+"symbols": [
+"RootLayout"
+],
+"imports": [
+"app/globals.css"
+]
+},
+{
+"path": "components/ui/progress.tsx",
+"lang": "typescript",
+"lines": 31,
+"summary": "",
+"symbols": [
+"Progress"
+]
+},
+{
+"path": "components/ui/separator.tsx",
+"lang": "typescript",
+"lines": 28,
+"summary": "",
+"symbols": [
+"Separator"
+]
+},
+{
+"path": "lib/utils.ts",
+"lang": "typescript",
+"lines": 2,
+"summary": "",
+"symbols": []
+}
+]
+}

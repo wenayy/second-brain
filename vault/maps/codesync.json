@@ -1,0 +1,687 @@
+{
+"file_count": 67,
+"raw_tokens": 34241,
+"files": [
+{
+"path": "convex/_generated/api.js",
+"lang": "javascript",
+"lines": 23,
+"summary": "Generated `api` utility.",
+"symbols": []
+},
+{
+"path": "convex/_generated/server.js",
+"lang": "javascript",
+"lines": 90,
+"summary": "Generated utilities for implementing server-side Convex query and mutation functions.",
+"symbols": []
+},
+{
+"path": "src/constants/index.ts",
+"lang": "typescript",
+"lines": 191,
+"summary": "",
+"symbols": [
+"CodeQuestion",
+"QuickActionType"
+]
+},
+{
+"path": "src/components/ui/button.tsx",
+"lang": "typescript",
+"lines": 58,
+"summary": "",
+"symbols": [
+"ButtonProps"
+]
+},
+{
+"path": "src/components/ui/card.tsx",
+"lang": "typescript",
+"lines": 77,
+"summary": "",
+"symbols": []
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 49,
+"summary": "",
+"symbols": []
+},
+{
+"path": "tsconfig.json",
+"lang": "config",
+"lines": 27,
+"summary": "",
+"symbols": []
+},
+{
+"path": "next.config.mjs",
+"lang": "javascript",
+"lines": 5,
+"summary": "@type {import('next').NextConfig}",
+"symbols": []
+},
+{
+"path": "convex/tsconfig.json",
+"lang": "config",
+"lines": 26,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/components/ui/select.tsx",
+"lang": "typescript",
+"lines": 160,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/components/ui/dialog.tsx",
+"lang": "typescript",
+"lines": 123,
+"summary": "",
+"symbols": [
+"DialogHeader",
+"DialogFooter"
+]
+},
+{
+"path": "src/components/ui/resizable.tsx",
+"lang": "typescript",
+"lines": 46,
+"summary": "",
+"symbols": [
+"ResizablePanelGroup",
+"ResizableHandle"
+]
+},
+{
+"path": "src/components/ui/scroll-area.tsx",
+"lang": "typescript",
+"lines": 49,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/components/ui/badge.tsx",
+"lang": "typescript",
+"lines": 37,
+"summary": "",
+"symbols": [
+"Badge",
+"BadgeProps"
+]
+},
+{
+"path": "src/app/(root)/schedule/InterviewScheduleUI.tsx",
+"lang": "typescript",
+"lines": 310,
+"summary": "",
+"symbols": [
+"InterviewScheduleUI",
+"scheduleMeeting",
+"addInterviewer",
+"removeInterviewer"
+],
+"imports": [
+"convex/_generated/api.js"
+]
+},
+{
+"path": "tailwind.config.ts",
+"lang": "typescript",
+"lines": 64,
+"summary": "",
+"symbols": []
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 34,
+"summary": "",
+"symbols": []
+},
+{
+"path": "postcss.config.mjs",
+"lang": "javascript",
+"lines": 9,
+"summary": "@type {import('postcss-load-config').Config}",
+"symbols": []
+},
+{
+"path": "src/components/CodeEditor.tsx",
+"lang": "typescript",
+"lines": 190,
+"summary": "",
+"symbols": [
+"CodeEditor",
+"handleQuestionChange",
+"handleLanguageChange"
+],
+"imports": [
+"src/components/ui/resizable.tsx",
+"src/components/ui/scroll-area.tsx",
+"src/components/ui/select.tsx",
+"src/components/ui/card.tsx"
+]
+},
+{
+"path": "src/components/ui/dropdown-menu.tsx",
+"lang": "typescript",
+"lines": 202,
+"summary": "",
+"symbols": [
+"DropdownMenuShortcut"
+]
+},
+{
+"path": "src/app/globals.css",
+"lang": "css",
+"lines": 80,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/components/ui/avatar.tsx",
+"lang": "typescript",
+"lines": 51,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/components/EndCallButton.tsx",
+"lang": "typescript",
+"lines": 50,
+"summary": "",
+"symbols": [
+"EndCallButton",
+"endCall"
+],
+"imports": [
+"convex/_generated/api.js",
+"src/components/ui/button.tsx"
+]
+},
+{
+"path": "src/components/ModeToggle.tsx",
+"lang": "typescript",
+"lines": 35,
+"summary": "",
+"symbols": [
+"ModeToggle"
+]
+},
+{
+"path": "src/components/ui/switch.tsx",
+"lang": "typescript",
+"lines": 30,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/components/ui/input.tsx",
+"lang": "typescript",
+"lines": 23,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/components/ui/label.tsx",
+"lang": "typescript",
+"lines": 27,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/components/ui/textarea.tsx",
+"lang": "typescript",
+"lines": 23,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/components/DasboardBtn.tsx",
+"lang": "typescript",
+"lines": 23,
+"summary": "",
+"symbols": [
+"DasboardBtn"
+],
+"imports": [
+"src/components/ui/button.tsx"
+]
+},
+{
+"path": "src/components/LoaderUI.tsx",
+"lang": "typescript",
+"lines": 12,
+"summary": "",
+"symbols": [
+"LoaderUI"
+]
+},
+{
+"path": "src/components/CommentDialog.tsx",
+"lang": "typescript",
+"lines": 165,
+"summary": "",
+"symbols": [
+"CommentDialog",
+"handleSubmit",
+"renderStars"
+],
+"imports": [
+"convex/_generated/api.js",
+"src/components/ui/dialog.tsx",
+"src/components/ui/button.tsx",
+"src/components/ui/badge.tsx",
+"src/components/ui/scroll-area.tsx",
+"src/components/ui/avatar.tsx",
+"src/components/ui/label.tsx",
+"src/components/ui/select.tsx",
+"src/components/ui/textarea.tsx"
+]
+},
+{
+"path": "src/app/(admin)/dashboard/page.tsx",
+"lang": "typescript",
+"lines": 128,
+"summary": "",
+"symbols": [
+"DashboardPage",
+"handleStatusUpdate",
+"Interview"
+],
+"imports": [
+"convex/_generated/api.js"
+]
+},
+{
+"path": "convex/_generated/server.d.ts",
+"lang": "typescript",
+"lines": 143,
+"summary": "Generated utilities for implementing server-side Convex query and mutation functions.",
+"symbols": [
+"QueryCtx",
+"MutationCtx",
+"ActionCtx",
+"DatabaseReader",
+"DatabaseWriter"
+]
+},
+{
+"path": "src/components/MeetingSetup.tsx",
+"lang": "typescript",
+"lines": 133,
+"summary": "",
+"symbols": [
+"MeetingSetup",
+"handleJoin"
+],
+"imports": [
+"src/components/ui/card.tsx",
+"src/components/ui/switch.tsx",
+"src/components/ui/button.tsx"
+]
+},
+{
+"path": "src/components/MeetingRoom.tsx",
+"lang": "typescript",
+"lines": 105,
+"summary": "",
+"symbols": [
+"MeetingRoom"
+],
+"imports": [
+"src/components/ui/resizable.tsx",
+"src/components/ui/dropdown-menu.tsx",
+"src/components/ui/button.tsx",
+"src/components/EndCallButton.tsx",
+"src/components/CodeEditor.tsx"
+]
+},
+{
+"path": "src/app/(root)/(home)/page.tsx",
+"lang": "typescript",
+"lines": 102,
+"summary": "",
+"symbols": [
+"Home",
+"handleQuickAction"
+],
+"imports": [
+"convex/_generated/api.js"
+]
+},
+{
+"path": "src/components/ui/calendar.tsx",
+"lang": "typescript",
+"lines": 77,
+"summary": "",
+"symbols": [
+"Calendar",
+"CalendarProps"
+]
+},
+{
+"path": "src/lib/utils.ts",
+"lang": "typescript",
+"lines": 94,
+"summary": "",
+"symbols": [
+"cn",
+"groupInterviews",
+"getCandidateInfo",
+"getInterviewerInfo",
+"calculateRecordingDuration",
+"getMeetingStatus",
+"Interview",
+"User"
+]
+},
+{
+"path": "src/components/RecordingCard.tsx",
+"lang": "typescript",
+"lines": 71,
+"summary": "",
+"symbols": [
+"RecordingCard",
+"handleCopyLink"
+],
+"imports": [
+"src/components/ui/card.tsx",
+"src/components/ui/button.tsx"
+]
+},
+{
+"path": "convex/README.md",
+"lang": "doc",
+"lines": 91,
+"summary": "Welcome to your Convex functions directory!",
+"symbols": []
+},
+{
+"path": "convex/http.ts",
+"lang": "typescript",
+"lines": 71,
+"summary": "",
+"symbols": [],
+"imports": [
+"convex/_generated/server.js",
+"convex/_generated/api.js"
+]
+},
+{
+"path": "src/app/(root)/recordings/page.tsx",
+"lang": "typescript",
+"lines": 61,
+"summary": "",
+"symbols": [
+"RecordingsPage",
+"fetchRecordings"
+]
+},
+{
+"path": "src/components/MeetingCard.tsx",
+"lang": "typescript",
+"lines": 60,
+"summary": "",
+"symbols": [
+"MeetingCard",
+"Interview"
+],
+"imports": [
+"src/components/ui/card.tsx",
+"src/components/ui/badge.tsx",
+"src/components/ui/button.tsx"
+]
+},
+{
+"path": "convex/interviews.ts",
+"lang": "typescript",
+"lines": 71,
+"summary": "",
+"symbols": [],
+"imports": [
+"convex/_generated/server.js"
+]
+},
+{
+"path": "src/components/MeetingModal.tsx",
+"lang": "typescript",
+"lines": 61,
+"summary": "",
+"symbols": [
+"MeetingModal",
+"handleStart",
+"MeetingModalProps"
+],
+"imports": [
+"src/components/ui/dialog.tsx",
+"src/components/ui/input.tsx",
+"src/components/ui/button.tsx"
+]
+},
+{
+"path": "convex/_generated/dataModel.d.ts",
+"lang": "typescript",
+"lines": 61,
+"summary": "Generated data model types.",
+"symbols": [
+"TableNames",
+"Doc",
+"Id",
+"DataModel"
+]
+},
+{
+"path": "src/app/layout.tsx",
+"lang": "typescript",
+"lines": 59,
+"summary": "",
+"symbols": [
+"RootLayout"
+],
+"imports": [
+"src/app/globals.css"
+]
+},
+{
+"path": "src/components/ActionCard.tsx",
+"lang": "typescript",
+"lines": 45,
+"summary": "some weird tw bug, but this is how it works",
+"symbols": [
+"ActionCard"
+],
+"imports": [
+"src/components/ui/card.tsx"
+]
+},
+{
+"path": "src/hooks/useGetCalls.ts",
+"lang": "typescript",
+"lines": 55,
+"summary": "",
+"symbols": [
+"useGetCalls",
+"loadCalls"
+]
+},
+{
+"path": "src/app/(root)/meeting/[id]/page.tsx",
+"lang": "typescript",
+"lines": 42,
+"summary": "",
+"symbols": [
+"MeetingPage"
+]
+},
+{
+"path": "convex/users.ts",
+"lang": "typescript",
+"lines": 48,
+"summary": "",
+"symbols": [],
+"imports": [
+"convex/_generated/server.js"
+]
+},
+{
+"path": "src/components/providers/StreamClientProvider.tsx",
+"lang": "typescript",
+"lines": 35,
+"summary": "",
+"symbols": [
+"StreamVideoProvider"
+],
+"imports": [
+"src/components/LoaderUI.tsx"
+]
+},
+{
+"path": "src/hooks/useMeetingActions.ts",
+"lang": "typescript",
+"lines": 42,
+"summary": "",
+"symbols": [
+"useMeetingActions",
+"createInstantMeeting",
+"joinMeeting"
+]
+},
+{
+"path": "src/components/Navbar.tsx",
+"lang": "typescript",
+"lines": 35,
+"summary": "",
+"symbols": [
+"Navbar"
+],
+"imports": [
+"src/components/ModeToggle.tsx",
+"src/components/DasboardBtn.tsx"
+]
+},
+{
+"path": "convex/schema.ts",
+"lang": "typescript",
+"lines": 33,
+"summary": "",
+"symbols": []
+},
+{
+"path": "convex/_generated/api.d.ts",
+"lang": "typescript",
+"lines": 43,
+"summary": "Generated `api` utility.",
+"symbols": []
+},
+{
+"path": "convex/comments.ts",
+"lang": "typescript",
+"lines": 36,
+"summary": "add a new comment",
+"symbols": [],
+"imports": [
+"convex/_generated/server.js"
+]
+},
+{
+"path": "src/hooks/useGetCallById.ts",
+"lang": "typescript",
+"lines": 33,
+"summary": "",
+"symbols": [
+"useGetCallById",
+"getCall"
+]
+},
+{
+"path": "src/components/providers/ConvexClerkProvider.tsx",
+"lang": "typescript",
+"lines": 20,
+"summary": "",
+"symbols": [
+"ConvexClerkProvider"
+]
+},
+{
+"path": "src/components/UserInfo.tsx",
+"lang": "typescript",
+"lines": 21,
+"summary": "",
+"symbols": [
+"UserInfo",
+"User"
+]
+},
+{
+"path": "src/actions/stream.actions.ts",
+"lang": "typescript",
+"lines": 20,
+"summary": "",
+"symbols": [
+"streamTokenProvider"
+]
+},
+{
+"path": "src/app/(root)/schedule/page.tsx",
+"lang": "typescript",
+"lines": 19,
+"summary": "",
+"symbols": [
+"SchedulePage"
+],
+"imports": [
+"src/app/(root)/schedule/InterviewScheduleUI.tsx"
+]
+},
+{
+"path": "src/hooks/useUserRole.ts",
+"lang": "typescript",
+"lines": 20,
+"summary": "",
+"symbols": [
+"useUserRole"
+],
+"imports": [
+"convex/_generated/api.js"
+]
+},
+{
+"path": "src/middleware.ts",
+"lang": "typescript",
+"lines": 13,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/components/providers/ThemeProvider.tsx",
+"lang": "typescript",
+"lines": 12,
+"summary": "",
+"symbols": [
+"ThemeProvider"
+]
+},
+{
+"path": "src/app/(root)/layout.tsx",
+"lang": "typescript",
+"lines": 7,
+"summary": "",
+"symbols": [
+"Layout"
+]
+},
+{
+"path": "convex/auth.config.ts",
+"lang": "typescript",
+"lines": 9,
+"summary": "",
+"symbols": []
+}
+]
+}

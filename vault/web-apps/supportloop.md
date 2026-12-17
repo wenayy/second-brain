@@ -9,7 +9,8 @@ remote: "https://github.com/wenayy/supportloop"
 last_commit: "2026-04-09"
 fingerprint: "319bd202dbe8decc"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:44"
+indexed_at: "2026-12-17T23:16:18"
+tags: ["project", "type/web-app", "status/paused", "stack/javascript", "stack/python"]
 ---
 
 # supportloop
@@ -17,6 +18,10 @@ indexed_at: "2026-12-17T23:04:44"
 > supportloop (javascript, python, css, html project).
 
 **Type:** Web apps · **Status:** paused · **Repo:** https://github.com/wenayy/supportloop · **Last commit:** 2026-04-09
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Web apps]] · [[Tech - javascript]] · [[Tech - python]] · code map: [[code/supportloop|supportloop code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

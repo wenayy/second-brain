@@ -11,7 +11,8 @@ last_commit: "2025-07-18"
 related: ["codesync", "outbid-2", "reimburser", "warmaps"]
 fingerprint: "cc2599690e369dc4"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:44"
+indexed_at: "2026-12-17T23:16:19"
+tags: ["project", "type/web-app", "status/paused", "stack/next-js", "stack/react", "stack/tailwind", "stack/typescript", "stack/javascript"]
 ---
 
 # upSkillr
@@ -19,6 +20,10 @@ indexed_at: "2026-12-17T23:04:44"
 > upSkillr (typescript, javascript, css project).
 
 **Type:** Web apps · **Status:** paused · **Repo:** https://github.com/wenayy/upSkillr · **Last commit:** 2025-07-18
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Web apps]] · [[Tech - next.js]] · [[Tech - react]] · [[Tech - tailwind]] · [[Tech - typescript]] · [[Tech - javascript]] · code map: [[code/upskillr|upskillr code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

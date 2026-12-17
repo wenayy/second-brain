@@ -1,0 +1,74 @@
+{
+"file_count": 7,
+"raw_tokens": 9816,
+"files": [
+{
+"path": "content.css",
+"lang": "css",
+"lines": 54,
+"summary": "",
+"symbols": []
+},
+{
+"path": "popup.css",
+"lang": "css",
+"lines": 92,
+"summary": "",
+"symbols": []
+},
+{
+"path": "popup.js",
+"lang": "javascript",
+"lines": 41,
+"summary": "",
+"symbols": [
+"currentTab",
+"sendToTab",
+"refreshStatus"
+]
+},
+{
+"path": "popup.html",
+"lang": "html",
+"lines": 32,
+"summary": "",
+"symbols": []
+},
+{
+"path": "manifest.json",
+"lang": "config",
+"lines": 57,
+"summary": "",
+"symbols": []
+},
+{
+"path": "content-script.js",
+"lang": "javascript",
+"lines": 237,
+"summary": "",
+"symbols": [
+"getProviderConfig",
+"chatKey",
+"normalizeText",
+"shortText",
+"hashString",
+"isVisible",
+"escapeHtml",
+"queryMany",
+"closestSafe",
+"canonicalize",
+"scrollYNow",
+"restoreScrollPosition",
+"setShowOnlySaved",
+"uniqueOuterElements"
+]
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 36,
+"summary": "Saved Replies for AI Chats",
+"symbols": []
+}
+]
+}

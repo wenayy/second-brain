@@ -1,0 +1,1695 @@
+{
+"file_count": 157,
+"raw_tokens": 275088,
+"files": [
+{
+"path": "src/server/services/beeper.service.ts",
+"lang": "typescript",
+"lines": 1298,
+"summary": "",
+"symbols": [
+"getLocalApi",
+"parseBeeperSender",
+"profileUrl",
+"stripHtml",
+"mimeToExt",
+"resolveQuoted",
+"downloadBeeperMedia",
+"run",
+"mediaTags"
+],
+"imports": [
+"src/server/lib/prisma.ts",
+"src/server/services/inbox.service.ts",
+"src/server/services/sse.service.ts",
+"src/server/lib/encryption.ts",
+"src/server/services/dedup.service.ts",
+"src/server/lib/cache.ts"
+]
+},
+{
+"path": "src/server/index.ts",
+"lang": "typescript",
+"lines": 585,
+"summary": "",
+"symbols": [
+"gracefulShutdown",
+"stripHtml"
+],
+"imports": [
+"src/server/lib/auth.ts",
+"src/server/middlewares/error.ts",
+"src/server/middlewares/auth.ts",
+"src/server/routes/contact.routes.ts",
+"src/server/routes/tag.routes.ts",
+"src/server/routes/note.routes.ts",
+"src/server/routes/import.routes.ts",
+"src/server/routes/ai.routes.ts",
+"src/server/routes/company.routes.ts",
+"src/server/routes/reminder.routes.ts",
+"src/server/routes/calendar.routes.ts",
+"src/server/routes/gmail.routes.ts",
+"src/server/routes/voice.routes.ts",
+"src/server/routes/inbox.routes.ts",
+"src/server/routes/email.routes.ts",
+"src/server/routes/x.routes.ts",
+"src/server/routes/linkedin.routes.ts",
+"src/server/routes/sequence.routes.ts",
+"src/server/routes/pipeline.routes.ts",
+"src/server/routes/telegram-bot.routes.ts",
+"src/server/routes/matrix.routes.ts",
+"src/server/routes/beeper.routes.ts",
+"src/server/lib/queues.ts",
+"src/server/cron/staleCheck.ts",
+"src/server/services/telegram-bot.service.ts"
+]
+},
+{
+"path": "src/lib/api.ts",
+"lang": "typescript",
+"lines": 555,
+"summary": "",
+"symbols": [
+"apiFetch",
+"pollJob",
+"EnrichResult",
+"AlertApi",
+"InboxMessageApi",
+"InboxConversationApi",
+"VoiceCaptureApi",
+"GmailThreadApi",
+"CalendarEventApi"
+],
+"imports": [
+"src/lib/types.ts"
+]
+},
+{
+"path": "src/server/services/inbox.service.ts",
+"lang": "typescript",
+"lines": 524,
+"summary": "",
+"symbols": [
+"parseMediaMarkdown"
+],
+"imports": [
+"src/server/lib/prisma.ts",
+"src/server/services/sse.service.ts"
+]
+},
+{
+"path": "src/server/services/telegram-bot.service.ts",
+"lang": "typescript",
+"lines": 431,
+"summary": "Use global to survive hot-reloads in dev (prevents 409 Conflict)",
+"symbols": [
+"getOpenAI",
+"getLinkedUser",
+"transcribe",
+"parseIntent",
+"getUserIdForChat",
+"parseDueDate",
+"fmtDue",
+"processVoiceCapture",
+"handleMessage",
+"startBot",
+"stopBot",
+"getBotUsername",
+"sendBotReply",
+"send"
+],
+"imports": [
+"src/server/lib/prisma.ts",
+"src/server/services/inbox.service.ts",
+"src/server/services/dedup.service.ts"
+]
+},
+{
+"path": "src/server/services/ai.service.ts",
+"lang": "typescript",
+"lines": 329,
+"summary": "",
+"symbols": [
+"getOpenAI",
+"sanitizeType",
+"sanitizeDomain",
+"ALERTS_CACHE_KEY",
+"getPreferredChannel",
+"daysSince",
+"AlertItem",
+"ClassifyResult",
+"ContactForAI",
+"RawContact"
+],
+"imports": [
+"src/server/lib/prisma.ts",
+"src/server/lib/cache.ts"
+]
+},
+{
+"path": "src/lib/mock-contacts.ts",
+"lang": "typescript",
+"lines": 280,
+"summary": "",
+"symbols": [
+"defaultPlatforms",
+"platformsFor",
+"interactionsFor",
+"notesFor",
+"computeStats",
+"buildBriefing",
+"daysAgo"
+],
+"imports": [
+"src/lib/types.ts",
+"src/lib/mock-companies.ts"
+]
+},
+{
+"path": "src/lib/types.ts",
+"lang": "typescript",
+"lines": 127,
+"summary": "",
+"symbols": [
+"ContactType",
+"ContactDomain",
+"RelationshipStrength",
+"PlatformType",
+"ImportJobStatus",
+"ImportSource",
+"Contact",
+"Platform",
+"Interaction",
+"Note",
+"Tag",
+"ContactTag",
+"ImportJob",
+"ContactStats"
+]
+},
+{
+"path": "src/lib/mock-companies.ts",
+"lang": "typescript",
+"lines": 446,
+"summary": "",
+"symbols": [
+"contact",
+"daysAgo"
+],
+"imports": [
+"src/lib/types.ts"
+]
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 74,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/server/workers/index.ts",
+"lang": "typescript",
+"lines": 43,
+"summary": "",
+"symbols": [
+"startAllWorkers",
+"shutdownWorkers"
+],
+"imports": [
+"src/server/workers/ai-classify.worker.ts",
+"src/server/workers/ai-summary.worker.ts",
+"src/server/workers/ai-prep.worker.ts",
+"src/server/workers/voice-capture.worker.ts",
+"src/server/workers/enrich-contact.worker.ts",
+"src/server/workers/sequence-tick.worker.ts",
+"src/server/workers/daily-brief.worker.ts",
+"src/server/workers/outcome-prompt.worker.ts",
+"src/server/workers/gmail-sync.worker.ts",
+"src/server/workers/csv-import.worker.ts",
+"src/server/workers/beeper-sync.worker.ts"
+]
+},
+{
+"path": "src/server/lib/queues.ts",
+"lang": "typescript",
+"lines": 39,
+"summary": "",
+"symbols": [
+"QueueName"
+],
+"imports": [
+"src/server/lib/redis.ts"
+]
+},
+{
+"path": "docker-compose.yml",
+"lang": "config",
+"lines": 65,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/server/lib/redis.ts",
+"lang": "typescript",
+"lines": 30,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/server/lib/cache.ts",
+"lang": "typescript",
+"lines": 37,
+"summary": "",
+"symbols": [],
+"imports": [
+"src/server/lib/redis.ts"
+]
+},
+{
+"path": "tsconfig.json",
+"lang": "config",
+"lines": 45,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/server/lib/prisma.ts",
+"lang": "typescript",
+"lines": 18,
+"summary": "",
+"symbols": [
+"createPrismaClient"
+]
+},
+{
+"path": "Dockerfile",
+"lang": "config",
+"lines": 21,
+"summary": "",
+"symbols": []
+},
+{
+"path": "HANDOFF.html",
+"lang": "html",
+"lines": 777,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/app/(dashboard)/dashboard/contacts/[id]/contact-detail-view.tsx",
+"lang": "typescript",
+"lines": 1127,
+"summary": "",
+"symbols": [
+"buildTimeline",
+"extractHashtags",
+"renderWithHashtags",
+"relativeDate",
+"InlineSelect",
+"ContactDetailView",
+"UnifiedTimeline",
+"TimelineRow",
+"TimelineFrame",
+"loadReminders",
+"reload",
+"handleAddNote",
+"handleDeleteNote",
+"handleClassify"
+]
+},
+{
+"path": "src/app/(dashboard)/dashboard/inbox/inbox-view.tsx",
+"lang": "typescript",
+"lines": 1424,
+"summary": "Sent messages only in local state (not persisted)",
+"symbols": [
+"fmtAgo",
+"initials",
+"formatSenderId",
+"renderMessageBody",
+"InboxView",
+"uploadFile",
+"handleFileUpload",
+"handlePaste",
+"scheduleConvRefetch",
+"fetchConvs",
+"selectConversation",
+"handleSend",
+"handleArchive",
+"handleDeleteMsg"
+]
+},
+{
+"path": "src/server/services/gmail.service.ts",
+"lang": "typescript",
+"lines": 389,
+"summary": "gmail.modify covers read + send + label changes. gmail.readonly is a subset of this",
+"symbols": [
+"oauthClient",
+"buildState",
+"verifyState",
+"buildAuthUrl",
+"exchangeCode",
+"saveTokens",
+"getStatus",
+"authedClient",
+"extractEmails",
+"extractPlainText",
+"cleanEmailText",
+"syncThreads",
+"getThreads",
+"sendEmailViaGmailApi"
+],
+"imports": [
+"src/server/lib/prisma.ts",
+"src/server/services/inbox.service.ts",
+"src/server/lib/encryption.ts"
+]
+},
+{
+"path": "PROJECT_EXPLAINED.md",
+"lang": "doc",
+"lines": 811,
+"summary": "Suby Contacts — Full Project Explanation",
+"symbols": []
+},
+{
+"path": "src/app/(dashboard)/dashboard/settings/settings-view.tsx",
+"lang": "typescript",
+"lines": 663,
+"summary": "",
+"symbols": [
+"XCookieModal",
+"LinkedInCookieModal",
+"BeeperModal",
+"cacheKey",
+"readCache",
+"writeCache",
+"SettingsView",
+"set",
+"submit",
+"reload",
+"syncBeeper",
+"syncX",
+"syncGmail",
+"syncLinkedIn"
+],
+"imports": [
+"src/app/(dashboard)/dashboard/import/import-view.tsx"
+]
+},
+{
+"path": "src/server/lib/encryption.ts",
+"lang": "typescript",
+"lines": 36,
+"summary": "",
+"symbols": [
+"getKey",
+"encrypt",
+"decrypt"
+]
+},
+{
+"path": "src/server/services/sse.service.ts",
+"lang": "typescript",
+"lines": 41,
+"summary": "Registry of active SSE clients",
+"symbols": [
+"registerSSEClient",
+"removeSSEClient",
+"broadcastInboxEvent",
+"SSEEvent"
+]
+},
+{
+"path": "src/server/services/enrichment.service.ts",
+"lang": "typescript",
+"lines": 563,
+"summary": "",
+"symbols": [
+"getOpenAI",
+"serpSearch",
+"aiGuessRealName",
+"aiPickBestMatch",
+"enrichCompanyDetails",
+"SerpCandidate",
+"SerpResult",
+"AIMatch"
+],
+"imports": [
+"src/server/lib/prisma.ts",
+"src/server/services/ai.service.ts",
+"src/server/lib/cache.ts"
+]
+},
+{
+"path": "src/server/services/dedup.service.ts",
+"lang": "typescript",
+"lines": 282,
+"summary": "",
+"symbols": [
+"normalizePhone",
+"levenshtein",
+"findSimilarContact",
+"deduplicateContacts",
+"splitWronglyMergedContacts",
+"mergeBeepDuplicates",
+"mergeContacts",
+"DeduplicateResult"
+],
+"imports": [
+"src/server/lib/prisma.ts"
+]
+},
+{
+"path": "src/app/(dashboard)/dashboard/contacts/contacts-view.tsx",
+"lang": "typescript",
+"lines": 840,
+"summary": "",
+"symbols": [
+"relativeDate",
+"ContactsView",
+"handleAddSubmit",
+"toggleSelect",
+"toggleSelectAll",
+"clearSelection",
+"onKey",
+"handleBulkDelete",
+"handleBulkTag",
+"handleClassifyAll"
+]
+},
+{
+"path": "src/app/(dashboard)/dashboard/prep/prep-view.tsx",
+"lang": "typescript",
+"lines": 785,
+"summary": "",
+"symbols": [
+"hashColor",
+"startOfWeek",
+"addDays",
+"fmtRange",
+"applyTz",
+"fmtTime",
+"initials",
+"relDays",
+"fmtDueDate",
+"eventTone",
+"PrepView",
+"handleConnect",
+"handleSync",
+"EventModalContent"
+]
+},
+{
+"path": "src/app/(dashboard)/dashboard/import/import-view.tsx",
+"lang": "typescript",
+"lines": 418,
+"summary": "",
+"symbols": [
+"relativeDate",
+"downloadSampleCsv",
+"ImportView",
+"loadJobs",
+"pollJob",
+"handleBeeperImport",
+"handleTelegramImport",
+"handleSlackImport",
+"handleDiscordImport",
+"handleWhatsAppImport",
+"handleCsvFile",
+"handleClassifyAll"
+]
+},
+{
+"path": "railway/mautrix-linkedin/Dockerfile",
+"lang": "config",
+"lines": 7,
+"summary": "",
+"symbols": []
+},
+{
+"path": "railway/mautrix-twitter/Dockerfile",
+"lang": "config",
+"lines": 7,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/server/services/contact.service.ts",
+"lang": "typescript",
+"lines": 370,
+"summary": "",
+"symbols": [
+"normalizePlatformId"
+],
+"imports": [
+"src/server/lib/prisma.ts"
+]
+},
+{
+"path": "src/server/import/beeper.ts",
+"lang": "typescript",
+"lines": 375,
+"summary": "",
+"symbols": [
+"importFromBeeper",
+"getBeeperEchoId",
+"decryptEncryptedMessages",
+"syncLocalMessagesForContacts",
+"BeeperContact"
+],
+"imports": [
+"src/server/lib/prisma.ts",
+"src/server/services/inbox.service.ts"
+]
+},
+{
+"path": "ARCHITECTURE.md",
+"lang": "doc",
+"lines": 435,
+"summary": "Suby Contacts — Architecture & Engineering Deep Dive",
+"symbols": []
+},
+{
+"path": "src/app/(dashboard)/dashboard/dashboard-view.tsx",
+"lang": "typescript",
+"lines": 461,
+"summary": "",
+"symbols": [
+"fmtTime",
+"initials",
+"greeting",
+"BriefIcon",
+"SectionHead",
+"DashboardView",
+"TodayCallRow",
+"ReachOutRow",
+"OutcomeRow",
+"DailyBriefCard",
+"markReminderDone",
+"logOutcome",
+"copy",
+"CallChannel"
+]
+},
+{
+"path": "src/app/(dashboard)/dashboard/network/network-view.tsx",
+"lang": "typescript",
+"lines": 508,
+"summary": "",
+"symbols": [
+"initials",
+"sectorOf",
+"buildAllNodes",
+"buildFocusedNodes",
+"NetworkView",
+"Sector",
+"Filter",
+"Node",
+"Edge"
+]
+},
+{
+"path": "src/app/(dashboard)/dashboard/reminders/reminders-view.tsx",
+"lang": "typescript",
+"lines": 458,
+"summary": "",
+"symbols": [
+"bucketOf",
+"formatDue",
+"initials",
+"platformLink",
+"lastChannel",
+"RemindersView",
+"ReminderCard",
+"ContactModal",
+"openContact",
+"fetchReminders",
+"setStatus",
+"moveToBucket",
+"Bucket"
+]
+},
+{
+"path": "src/server/workers/csv-import.worker.ts",
+"lang": "typescript",
+"lines": 142,
+"summary": "",
+"symbols": [
+"startCsvImportWorker",
+"CsvImportJobData"
+],
+"imports": [
+"src/server/lib/redis.ts",
+"src/server/lib/queues.ts",
+"src/server/lib/prisma.ts"
+]
+},
+{
+"path": "src/app/(dashboard)/dashboard/companies/companies-view.tsx",
+"lang": "typescript",
+"lines": 357,
+"summary": "",
+"symbols": [
+"favicon",
+"initials",
+"relativeDate",
+"CompaniesView",
+"CompanyDetailPanel",
+"CategoryFilter"
+]
+},
+{
+"path": "src/server/services/x.service.ts",
+"lang": "typescript",
+"lines": 369,
+"summary": "",
+"symbols": [
+"twitterFetch"
+],
+"imports": [
+"src/server/lib/prisma.ts",
+"src/server/services/inbox.service.ts"
+]
+},
+{
+"path": "src/server/services/linkedin.service.ts",
+"lang": "typescript",
+"lines": 324,
+"summary": "",
+"symbols": [
+"signState",
+"verifyState"
+],
+"imports": [
+"src/server/lib/prisma.ts",
+"src/server/services/inbox.service.ts",
+"src/server/lib/encryption.ts"
+]
+},
+{
+"path": "src/app/(dashboard)/dashboard/sequences/sequences-view.tsx",
+"lang": "typescript",
+"lines": 306,
+"summary": "",
+"symbols": [
+"initials",
+"fmtWhen",
+"SequencesView",
+"NewSequenceForm",
+"SequenceCard",
+"StepRow",
+"togglePause",
+"removeSeq",
+"addSeq",
+"submit"
+]
+},
+{
+"path": "src/app/(dashboard)/dashboard/voice/voice-view.tsx",
+"lang": "typescript",
+"lines": 304,
+"summary": "",
+"symbols": [
+"fmtAgo",
+"fmtDue",
+"initials",
+"fakeWave",
+"VoiceView",
+"CaptureRow",
+"runSimulation"
+]
+},
+{
+"path": "src/server/lib/auth.ts",
+"lang": "typescript",
+"lines": 61,
+"summary": "",
+"symbols": [],
+"imports": [
+"src/server/lib/prisma.ts"
+]
+},
+{
+"path": "src/app/globals.css",
+"lang": "css",
+"lines": 324,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/app/(dashboard)/dashboard/pipeline/pipeline-view.tsx",
+"lang": "typescript",
+"lines": 302,
+"summary": "",
+"symbols": [
+"initials",
+"fmtVolume",
+"daysSince",
+"PipelineView",
+"NewDealForm",
+"DealCard",
+"moveDeal",
+"addDeal",
+"removeDeal",
+"submit"
+]
+},
+{
+"path": "src/app/(dashboard)/dashboard/companies/[id]/company-detail-view.tsx",
+"lang": "typescript",
+"lines": 215,
+"summary": "",
+"symbols": [
+"relativeDate",
+"CompanyDetailView",
+"applyCompany",
+"handleSave"
+]
+},
+{
+"path": "src/server/services/calendar.service.ts",
+"lang": "typescript",
+"lines": 269,
+"summary": "",
+"symbols": [
+"oauthClient",
+"buildState",
+"verifyState",
+"buildAuthUrl",
+"exchangeCode",
+"saveTokens",
+"getStatus",
+"authedClient",
+"parseTzOffset",
+"detectChannel",
+"getMeetLink",
+"syncEvents",
+"getEvents"
+],
+"imports": [
+"src/server/lib/prisma.ts",
+"src/server/lib/encryption.ts"
+]
+},
+{
+"path": "src/server/routes/contact.routes.ts",
+"lang": "typescript",
+"lines": 292,
+"summary": "",
+"symbols": [
+"clearCache",
+"normalizePlatformId"
+],
+"imports": [
+"src/server/services/contact.service.ts",
+"src/server/services/enrichment.service.ts",
+"src/server/lib/queues.ts",
+"src/server/lib/prisma.ts",
+"src/server/lib/cache.ts"
+]
+},
+{
+"path": "next.config.ts",
+"lang": "typescript",
+"lines": 29,
+"summary": "",
+"symbols": []
+},
+{
+"path": "prisma.config.ts",
+"lang": "typescript",
+"lines": 9,
+"summary": "",
+"symbols": []
+},
+{
+"path": "postcss.config.mjs",
+"lang": "javascript",
+"lines": 4,
+"summary": "@type {import('postcss-load-config').Config}",
+"symbols": []
+},
+{
+"path": "src/server/routes/inbox.routes.ts",
+"lang": "typescript",
+"lines": 184,
+"summary": "",
+"symbols": [],
+"imports": [
+"src/server/services/inbox.service.ts",
+"src/server/services/sse.service.ts"
+]
+},
+{
+"path": "src/server/services/import.service.ts",
+"lang": "typescript",
+"lines": 165,
+"summary": "",
+"symbols": [
+"profileUrl"
+],
+"imports": [
+"src/server/lib/prisma.ts",
+"src/server/import/beeper.ts",
+"src/server/services/dedup.service.ts",
+"src/server/lib/cache.ts",
+"src/server/services/beeper.service.ts"
+]
+},
+{
+"path": "src/server/routes/company.routes.ts",
+"lang": "typescript",
+"lines": 177,
+"summary": "",
+"symbols": [
+"autoLinkContacts"
+],
+"imports": [
+"src/server/lib/prisma.ts"
+]
+},
+{
+"path": "src/server/routes/sequence.routes.ts",
+"lang": "typescript",
+"lines": 173,
+"summary": "",
+"symbols": [
+"fmtStep",
+"fmtSeq"
+],
+"imports": [
+"src/server/lib/prisma.ts"
+]
+},
+{
+"path": "src/server/workers/daily-brief.worker.ts",
+"lang": "typescript",
+"lines": 177,
+"summary": "",
+"symbols": [
+"formatDate",
+"startDailyBriefWorker",
+"DailyBriefJobData"
+],
+"imports": [
+"src/server/lib/redis.ts",
+"src/server/lib/queues.ts",
+"src/server/lib/prisma.ts",
+"src/server/services/telegram-bot.service.ts"
+]
+},
+{
+"path": "src/server/routes/ai.routes.ts",
+"lang": "typescript",
+"lines": 169,
+"summary": "",
+"symbols": [],
+"imports": [
+"src/server/lib/prisma.ts",
+"src/server/services/ai.service.ts",
+"src/server/lib/queues.ts",
+"src/server/lib/cache.ts"
+]
+},
+{
+"path": "src/server/routes/calendar.routes.ts",
+"lang": "typescript",
+"lines": 145,
+"summary": "",
+"symbols": [],
+"imports": [
+"src/server/lib/prisma.ts",
+"src/server/services/calendar.service.ts"
+]
+},
+{
+"path": "src/server/routes/import.routes.ts",
+"lang": "typescript",
+"lines": 153,
+"summary": "",
+"symbols": [],
+"imports": [
+"src/server/lib/prisma.ts",
+"src/server/services/contact.service.ts",
+"src/server/services/import.service.ts",
+"src/server/lib/queues.ts",
+"src/server/workers/csv-import.worker.ts"
+]
+},
+{
+"path": "src/server/routes/tag.routes.ts",
+"lang": "typescript",
+"lines": 127,
+"summary": "─── Tag CRUD router (mounted at /api/tags) ─────────────────",
+"symbols": [],
+"imports": [
+"src/server/lib/prisma.ts",
+"src/server/lib/cache.ts"
+]
+},
+{
+"path": "src/server/routes/x.routes.ts",
+"lang": "typescript",
+"lines": 102,
+"summary": "",
+"symbols": [],
+"imports": [
+"src/server/services/x.service.ts",
+"src/server/lib/prisma.ts"
+]
+},
+{
+"path": "src/lib/mock-reminders.ts",
+"lang": "typescript",
+"lines": 135,
+"summary": "",
+"symbols": [
+"at"
+],
+"imports": [
+"src/lib/types.ts"
+]
+},
+{
+"path": "src/server/workers/ai-summary.worker.ts",
+"lang": "typescript",
+"lines": 98,
+"summary": "",
+"symbols": [
+"startAiSummaryWorker",
+"AiSummaryJobData"
+],
+"imports": [
+"src/server/lib/redis.ts",
+"src/server/lib/queues.ts",
+"src/server/services/ai.service.ts",
+"src/server/lib/prisma.ts",
+"src/server/lib/cache.ts"
+]
+},
+{
+"path": "src/server/routes/gmail.routes.ts",
+"lang": "typescript",
+"lines": 110,
+"summary": "",
+"symbols": [],
+"imports": [
+"src/server/services/gmail.service.ts",
+"src/server/lib/prisma.ts"
+]
+},
+{
+"path": "src/server/routes/pipeline.routes.ts",
+"lang": "typescript",
+"lines": 89,
+"summary": "",
+"symbols": [
+"fmt"
+],
+"imports": [
+"src/server/lib/prisma.ts"
+]
+},
+{
+"path": "src/server/routes/reminder.routes.ts",
+"lang": "typescript",
+"lines": 110,
+"summary": "",
+"symbols": [],
+"imports": [
+"src/server/lib/prisma.ts",
+"src/server/services/sse.service.ts"
+]
+},
+{
+"path": "src/server/services/matrix-bridge.service.ts",
+"lang": "typescript",
+"lines": 95,
+"summary": "Matrix event from mautrix bridge transaction",
+"symbols": [
+"parseBridgeSender",
+"resolveContact",
+"handleMatrixTransaction",
+"MatrixEvent"
+],
+"imports": [
+"src/server/lib/prisma.ts",
+"src/server/services/inbox.service.ts"
+]
+},
+{
+"path": "src/server/workers/sequence-tick.worker.ts",
+"lang": "typescript",
+"lines": 87,
+"summary": "",
+"symbols": [
+"startSequenceTickWorker",
+"SequenceTickJobData"
+],
+"imports": [
+"src/server/lib/redis.ts",
+"src/server/lib/queues.ts",
+"src/server/lib/prisma.ts"
+]
+},
+{
+"path": "src/server/routes/linkedin.routes.ts",
+"lang": "typescript",
+"lines": 71,
+"summary": "",
+"symbols": [],
+"imports": [
+"src/server/services/linkedin.service.ts",
+"src/server/lib/prisma.ts"
+]
+},
+{
+"path": "src/server/workers/outcome-prompt.worker.ts",
+"lang": "typescript",
+"lines": 72,
+"summary": "",
+"symbols": [
+"startOutcomePromptWorker",
+"OutcomePromptJobData"
+],
+"imports": [
+"src/server/lib/redis.ts",
+"src/server/lib/queues.ts",
+"src/server/lib/prisma.ts",
+"src/server/services/telegram-bot.service.ts"
+]
+},
+{
+"path": "src/server/routes/beeper.routes.ts",
+"lang": "typescript",
+"lines": 58,
+"summary": "",
+"symbols": [],
+"imports": [
+"src/server/services/beeper.service.ts",
+"src/server/lib/prisma.ts"
+]
+},
+{
+"path": "src/server/workers/ai-classify.worker.ts",
+"lang": "typescript",
+"lines": 66,
+"summary": "",
+"symbols": [
+"startAiClassifyWorker",
+"AiClassifyJobData"
+],
+"imports": [
+"src/server/lib/redis.ts",
+"src/server/lib/queues.ts",
+"src/server/services/ai.service.ts",
+"src/server/lib/prisma.ts",
+"src/server/lib/cache.ts"
+]
+},
+{
+"path": "src/server/workers/beeper-sync.worker.ts",
+"lang": "typescript",
+"lines": 57,
+"summary": "",
+"symbols": [
+"startBeeperSyncWorker",
+"BeeperSyncJobData"
+],
+"imports": [
+"src/server/lib/redis.ts",
+"src/server/lib/queues.ts",
+"src/server/lib/prisma.ts",
+"src/server/services/beeper.service.ts"
+]
+},
+{
+"path": "src/server/workers/gmail-sync.worker.ts",
+"lang": "typescript",
+"lines": 58,
+"summary": "",
+"symbols": [
+"startGmailSyncWorker",
+"GmailSyncJobData"
+],
+"imports": [
+"src/server/lib/redis.ts",
+"src/server/lib/queues.ts",
+"src/server/lib/prisma.ts",
+"src/server/services/gmail.service.ts"
+]
+},
+{
+"path": "src/server/routes/telegram-bot.routes.ts",
+"lang": "typescript",
+"lines": 47,
+"summary": "",
+"symbols": [],
+"imports": [
+"src/server/lib/prisma.ts"
+]
+},
+{
+"path": "src/server/routes/voice.routes.ts",
+"lang": "typescript",
+"lines": 51,
+"summary": "",
+"symbols": [],
+"imports": [
+"src/server/lib/prisma.ts",
+"src/server/services/telegram-bot.service.ts"
+]
+},
+{
+"path": "src/server/routes/note.routes.ts",
+"lang": "typescript",
+"lines": 53,
+"summary": "─── Contact notes router (mounted at /api/contacts) ────────",
+"symbols": [],
+"imports": [
+"src/server/lib/prisma.ts",
+"src/server/lib/cache.ts"
+]
+},
+{
+"path": "src/server/workers/ai-prep.worker.ts",
+"lang": "typescript",
+"lines": 58,
+"summary": "",
+"symbols": [
+"startAiPrepWorker",
+"AiPrepJobData"
+],
+"imports": [
+"src/server/lib/redis.ts",
+"src/server/lib/queues.ts",
+"src/server/services/ai.service.ts",
+"src/server/lib/prisma.ts",
+"src/server/lib/cache.ts"
+]
+},
+{
+"path": "src/server/routes/matrix.routes.ts",
+"lang": "typescript",
+"lines": 32,
+"summary": "",
+"symbols": [],
+"imports": [
+"src/server/services/matrix-bridge.service.ts"
+]
+},
+{
+"path": "src/server/workers/voice-capture.worker.ts",
+"lang": "typescript",
+"lines": 35,
+"summary": "",
+"symbols": [
+"startVoiceCaptureWorker",
+"VoiceCaptureJobData"
+],
+"imports": [
+"src/server/lib/redis.ts",
+"src/server/lib/queues.ts",
+"src/server/services/telegram-bot.service.ts"
+]
+},
+{
+"path": "src/server/workers/enrich-contact.worker.ts",
+"lang": "typescript",
+"lines": 33,
+"summary": "",
+"symbols": [
+"startEnrichContactWorker",
+"EnrichContactJobData"
+],
+"imports": [
+"src/server/lib/redis.ts",
+"src/server/lib/queues.ts",
+"src/server/services/enrichment.service.ts"
+]
+},
+{
+"path": "src/server/cron/staleCheck.ts",
+"lang": "typescript",
+"lines": 30,
+"summary": "",
+"symbols": [
+"runStaleCheck"
+],
+"imports": [
+"src/server/lib/prisma.ts"
+]
+},
+{
+"path": "src/server/middlewares/auth.ts",
+"lang": "typescript",
+"lines": 36,
+"summary": "",
+"symbols": [
+"toWebHeaders",
+"requireAuth"
+],
+"imports": [
+"src/server/lib/auth.ts"
+]
+},
+{
+"path": "src/server/routes/email.routes.ts",
+"lang": "typescript",
+"lines": 21,
+"summary": "",
+"symbols": [],
+"imports": [
+"src/server/services/gmail.service.ts"
+]
+},
+{
+"path": "src/server/middlewares/error.ts",
+"lang": "typescript",
+"lines": 7,
+"summary": "",
+"symbols": [
+"errorMiddleware"
+]
+},
+{
+"path": "src/components/sidebar.tsx",
+"lang": "typescript",
+"lines": 264,
+"summary": "",
+"symbols": [
+"Sidebar",
+"toggleTheme",
+"fetchTodayCalls",
+"refreshInbox",
+"isActive",
+"signOut",
+"LucideIcon",
+"NavItem"
+]
+},
+{
+"path": "src/components/ui/dropdown-menu.tsx",
+"lang": "typescript",
+"lines": 258,
+"summary": "",
+"symbols": [
+"DropdownMenu",
+"DropdownMenuPortal",
+"DropdownMenuTrigger",
+"DropdownMenuContent",
+"DropdownMenuGroup",
+"DropdownMenuItem",
+"DropdownMenuCheckboxItem",
+"DropdownMenuRadioGroup",
+"DropdownMenuRadioItem",
+"DropdownMenuLabel",
+"DropdownMenuSeparator",
+"DropdownMenuShortcut",
+"DropdownMenuSub",
+"DropdownMenuSubTrigger"
+]
+},
+{
+"path": "src/app/sign-in/page.tsx",
+"lang": "typescript",
+"lines": 213,
+"summary": "",
+"symbols": [
+"SignInPage",
+"SignInForm",
+"submit",
+"continueWithGoogle"
+]
+},
+{
+"path": "src/lib/mock-voice-captures.ts",
+"lang": "typescript",
+"lines": 227,
+"summary": "",
+"symbols": [
+"contactRef",
+"ago",
+"inDays",
+"CaptureStatus",
+"ActionKind",
+"ExtractedAction",
+"VoiceCapture"
+],
+"imports": [
+"src/lib/mock-contacts.ts"
+]
+},
+{
+"path": "src/lib/mock-suggestions.ts",
+"lang": "typescript",
+"lines": 156,
+"summary": "",
+"symbols": [
+"daysSince",
+"preferredChannel",
+"urgencyOf",
+"draftFor",
+"reasonAndScore",
+"computeSuggestions",
+"ReachOutUrgency",
+"ReachOutSuggestion"
+],
+"imports": [
+"src/lib/types.ts",
+"src/lib/mock-contacts.ts",
+"src/lib/mock-companies.ts"
+]
+},
+{
+"path": "src/components/platform-icon.tsx",
+"lang": "typescript",
+"lines": 35,
+"summary": "",
+"symbols": [
+"PlatformIcon"
+]
+},
+{
+"path": "src/lib/mock-pipeline.ts",
+"lang": "typescript",
+"lines": 169,
+"summary": "",
+"symbols": [
+"daysAgo",
+"find",
+"DealStage",
+"Deal"
+],
+"imports": [
+"src/lib/mock-contacts.ts",
+"src/lib/mock-companies.ts"
+]
+},
+{
+"path": "src/lib/mock-sequences.ts",
+"lang": "typescript",
+"lines": 128,
+"summary": "",
+"symbols": [
+"ago",
+"inDays",
+"c",
+"StepStatus",
+"SequenceStep",
+"Sequence"
+],
+"imports": [
+"src/lib/mock-contacts.ts"
+]
+},
+{
+"path": "src/components/ui/skeleton.tsx",
+"lang": "typescript",
+"lines": 147,
+"summary": "",
+"symbols": [
+"Skeleton",
+"ContactCardSkeleton",
+"ContactsPageSkeleton",
+"ContactDetailSkeleton",
+"CompanyCardSkeleton",
+"CompaniesPageSkeleton",
+"PipelineSkeleton",
+"RemindersSkeleton",
+"NetworkSkeleton"
+]
+},
+{
+"path": "prisma/seed-demo.ts",
+"lang": "typescript",
+"lines": 148,
+"summary": "",
+"symbols": [
+"toDate"
+],
+"imports": [
+"src/lib/mock-companies.ts",
+"src/lib/mock-contacts.ts",
+"src/lib/mock-reminders.ts"
+]
+},
+{
+"path": "src/components/ui/dialog.tsx",
+"lang": "typescript",
+"lines": 160,
+"summary": "",
+"symbols": [
+"Dialog",
+"DialogTrigger",
+"DialogPortal",
+"DialogClose",
+"DialogOverlay",
+"DialogContent",
+"DialogHeader",
+"DialogFooter",
+"DialogTitle",
+"DialogDescription"
+]
+},
+{
+"path": "src/components/ui/sheet.tsx",
+"lang": "typescript",
+"lines": 144,
+"summary": "",
+"symbols": [
+"Sheet",
+"SheetTrigger",
+"SheetClose",
+"SheetPortal",
+"SheetOverlay",
+"SheetContent",
+"SheetHeader",
+"SheetFooter",
+"SheetTitle",
+"SheetDescription"
+]
+},
+{
+"path": "src/server/lib/media-store.ts",
+"lang": "typescript",
+"lines": 103,
+"summary": "Durable media storage backed by Supabase Storage.",
+"symbols": [
+"supabaseUrl",
+"serviceKey",
+"bucketEnabled",
+"ensureBucket",
+"localMediaDir",
+"saveMedia",
+"fetchFromBucket",
+"ensureMediaLocal"
+]
+},
+{
+"path": "src/components/ui/tabs.tsx",
+"lang": "typescript",
+"lines": 92,
+"summary": "",
+"symbols": [
+"Tabs",
+"TabsList",
+"TabsTrigger",
+"TabsContent"
+]
+},
+{
+"path": "src/lib/mock-inbox.ts",
+"lang": "typescript",
+"lines": 125,
+"summary": "",
+"symbols": [
+"findContact",
+"ago",
+"InboxMessage"
+],
+"imports": [
+"src/lib/types.ts",
+"src/lib/mock-contacts.ts"
+]
+},
+{
+"path": "src/lib/mock-events.ts",
+"lang": "typescript",
+"lines": 77,
+"summary": "",
+"symbols": [
+"day",
+"evt",
+"CallChannel",
+"CalendarEvent"
+]
+},
+{
+"path": "src/components/ui/avatar.tsx",
+"lang": "typescript",
+"lines": 110,
+"summary": "",
+"symbols": [
+"Avatar",
+"AvatarImage",
+"AvatarFallback",
+"AvatarBadge",
+"AvatarGroup",
+"AvatarGroupCount"
+]
+},
+{
+"path": "src/app/(dashboard)/dashboard/contacts/[id]/contact-timeline.tsx",
+"lang": "typescript",
+"lines": 82,
+"summary": "src/app/(dashboard)/dashboard/contacts/[id]/contact-timeline.tsx",
+"symbols": [
+"ContactTimelinePage",
+"fetcher"
+]
+},
+{
+"path": "src/components/ui/badge.tsx",
+"lang": "typescript",
+"lines": 63,
+"summary": "",
+"symbols": [
+"Badge"
+]
+},
+{
+"path": "src/components/ui/button.tsx",
+"lang": "typescript",
+"lines": 49,
+"summary": "",
+"symbols": [
+"Button",
+"ButtonProps"
+]
+},
+{
+"path": "src/components/ui/tooltip.tsx",
+"lang": "typescript",
+"lines": 58,
+"summary": "",
+"symbols": [
+"TooltipProvider",
+"Tooltip",
+"TooltipTrigger",
+"TooltipContent"
+]
+},
+{
+"path": "src/scratch/test-local-decrypt.ts",
+"lang": "typescript",
+"lines": 46,
+"summary": "",
+"symbols": [],
+"imports": [
+"src/server/lib/prisma.ts",
+"src/server/import/beeper.ts"
+]
+},
+{
+"path": "src/scratch/check-messages.ts",
+"lang": "typescript",
+"lines": 60,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/components/ui/confirm-dialog.tsx",
+"lang": "typescript",
+"lines": 67,
+"summary": "",
+"symbols": [
+"ConfirmDialog",
+"handleConfirm"
+]
+},
+{
+"path": "src/scratch/test-search.ts",
+"lang": "typescript",
+"lines": 64,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/scratch/test-local-send.ts",
+"lang": "typescript",
+"lines": 46,
+"summary": "",
+"symbols": [],
+"imports": [
+"src/server/lib/prisma.ts"
+]
+},
+{
+"path": "railway/mautrix-twitter/entrypoint.sh",
+"lang": "shell",
+"lines": 64,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/app/layout.tsx",
+"lang": "typescript",
+"lines": 40,
+"summary": "",
+"symbols": [
+"RootLayout"
+],
+"imports": [
+"src/app/globals.css"
+]
+},
+{
+"path": "src/components/ui/card.tsx",
+"lang": "typescript",
+"lines": 37,
+"summary": "",
+"symbols": [
+"Card",
+"CardHeader",
+"CardTitle",
+"CardDescription",
+"CardContent",
+"CardFooter"
+]
+},
+{
+"path": "src/scratch/test-beeper.ts",
+"lang": "typescript",
+"lines": 38,
+"summary": "",
+"symbols": [],
+"imports": [
+"src/server/lib/prisma.ts",
+"src/server/services/beeper.service.ts"
+]
+},
+{
+"path": "railway/mautrix-linkedin/entrypoint.sh",
+"lang": "shell",
+"lines": 61,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/scratch/cleanup-dups.ts",
+"lang": "typescript",
+"lines": 34,
+"summary": "",
+"symbols": [
+"cleanup"
+],
+"imports": [
+"src/server/lib/prisma.ts"
+]
+}
+]
+}

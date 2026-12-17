@@ -10,7 +10,8 @@ remote: "https://github.com/wenayy/Recoil-state-management"
 last_commit: "2025-09-02"
 fingerprint: "b0f71e4b18912d7c"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:43"
+indexed_at: "2026-12-17T23:16:18"
+tags: ["project", "type/web-app", "status/paused", "stack/react", "stack/recoil", "stack/javascript"]
 ---
 
 # Recoil-state-management
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:43"
 > Recoil-state-management (javascript, css, html project).
 
 **Type:** Web apps · **Status:** paused · **Repo:** https://github.com/wenayy/Recoil-state-management · **Last commit:** 2025-09-02
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Web apps]] · [[Tech - react]] · [[Tech - recoil]] · [[Tech - javascript]] · code map: [[code/recoil-state-management|recoil-state-management code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

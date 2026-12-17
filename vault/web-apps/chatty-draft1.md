@@ -10,7 +10,8 @@ last_commit: "2025-07-18"
 related: ["chatty"]
 fingerprint: "b21924990bb7eb35"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:40"
+indexed_at: "2026-12-17T23:16:14"
+tags: ["project", "type/web-app", "status/paused", "stack/javascript"]
 ---
 
 # Full Stack Realtime Chat App ✨
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:40"
 > - 🌟 Tech stack: MERN + Socket.io + TailwindCSS + Daisy UI - 🎃 Authentication && Authorization with JWT - 👾 Real-time messaging with Socket.io - 🚀 Online user status - 👌 Global state management with Zu
 
 **Type:** Web apps · **Status:** paused · **Repo:** https://github.com/wenayy/Chatty--draft1 · **Last commit:** 2025-07-18
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Web apps]] · [[Tech - javascript]] · code map: [[code/chatty-draft1|chatty-draft1 code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

@@ -1,0 +1,218 @@
+{
+"file_count": 12,
+"raw_tokens": 11141,
+"files": [
+{
+"path": "src/index.ts",
+"lang": "typescript",
+"lines": 288,
+"summary": "SIP Watch — Cloudflare Worker.",
+"symbols": [
+"settingsFromEnv",
+"loadSettings",
+"loadState",
+"saveState",
+"cachedBoard",
+"dashboardUrl",
+"dashboardLinkHtml",
+"sendMail",
+"snapsFor",
+"maskEmail",
+"runJob",
+"authorized",
+"readJson",
+"Settings"
+],
+"imports": [
+"src/funds.ts",
+"src/dashboard.ts",
+"src/format.ts",
+"src/load-board.ts",
+"src/run.ts",
+"src/email.ts"
+]
+},
+{
+"path": "src/series.ts",
+"lang": "typescript",
+"lines": 116,
+"summary": "",
+"symbols": [
+"sortNewest",
+"moveBetween",
+"weekAgoPoint",
+"dayMove",
+"weekMove",
+"directionOf",
+"shouldAlert",
+"toMoneyMove",
+"sumHolding",
+"Point",
+"Move",
+"Direction",
+"MoneyMove"
+],
+"imports": [
+"src/format.ts"
+]
+},
+{
+"path": "src/format.ts",
+"lang": "typescript",
+"lines": 103,
+"summary": "",
+"symbols": [
+"amfiDateToIso",
+"mfapiDateToIso",
+"dayParts",
+"formatDay",
+"formatDayShort",
+"formatNav",
+"formatRupee",
+"formatSignedInr",
+"roundPct",
+"formatPct",
+"escapeHtml",
+"istDate",
+"parseUnits"
+]
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 16,
+"summary": "",
+"symbols": []
+},
+{
+"path": "tsconfig.json",
+"lang": "config",
+"lines": 15,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/load-board.ts",
+"lang": "typescript",
+"lines": 64,
+"summary": "",
+"symbols": [
+"historyFor",
+"planSnapshots",
+"loadBoard",
+"FundSnapshot",
+"Board"
+],
+"imports": [
+"src/funds.ts",
+"src/nav.ts",
+"src/series.ts"
+]
+},
+{
+"path": "src/funds.ts",
+"lang": "typescript",
+"lines": 35,
+"summary": "",
+"symbols": [
+"planLabel",
+"PlanKind",
+"Family"
+]
+},
+{
+"path": "src/email.ts",
+"lang": "typescript",
+"lines": 95,
+"summary": "",
+"symbols": [
+"holdingChange",
+"rowHtml",
+"rowText",
+"shell",
+"range",
+"dailyMail",
+"weeklyMail",
+"tone",
+"Mail"
+],
+"imports": [
+"src/format.ts",
+"src/series.ts"
+]
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 70,
+"summary": "SIP Watch worker",
+"symbols": []
+},
+{
+"path": "src/dashboard.ts",
+"lang": "typescript",
+"lines": 170,
+"summary": "",
+"symbols": [
+"moveCell",
+"dashboardHtml",
+"api",
+"renderUnits",
+"load",
+"$",
+"msg",
+"Info"
+],
+"imports": [
+"src/format.ts",
+"src/load-board.ts",
+"src/series.ts"
+]
+},
+{
+"path": "src/run.ts",
+"lang": "typescript",
+"lines": 111,
+"summary": "",
+"symbols": [
+"cleanThreshold",
+"cleanUnits",
+"unitsFor",
+"dropRows",
+"weekRows",
+"dailyDecision",
+"weeklyDecision",
+"codesFor",
+"Settings",
+"Snapshot",
+"WatchState"
+],
+"imports": [
+"src/email.ts",
+"src/funds.ts",
+"src/format.ts",
+"src/load-board.ts",
+"src/series.ts"
+]
+},
+{
+"path": "src/nav.ts",
+"lang": "typescript",
+"lines": 69,
+"summary": "",
+"symbols": [
+"fetchText",
+"parseAmfiNav",
+"parseMfapi",
+"fetchMfapiPoints",
+"fetchAmfiLatest",
+"mergeOfficial",
+"MfapiPayload"
+],
+"imports": [
+"src/format.ts",
+"src/series.ts"
+]
+}
+]
+}

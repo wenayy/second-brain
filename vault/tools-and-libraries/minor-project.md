@@ -10,7 +10,8 @@ last_commit: "2026-09-02"
 related: ["minor"]
 fingerprint: "72de4a042e1257cc"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:42"
+indexed_at: "2026-12-17T23:16:17"
+tags: ["project", "type/cli-tool", "status/paused", "stack/python"]
 ---
 
 # minor_project
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:42"
 > minorproject (python project).
 
 **Type:** Tools and libraries · **Status:** paused · **Repo:** https://github.com/wenayy/minor_project · **Last commit:** 2026-09-02
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Tools and libraries]] · [[Tech - python]] · code map: [[code/minor-project|minor-project code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

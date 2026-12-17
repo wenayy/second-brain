@@ -8,7 +8,8 @@ remote: "https://github.com/wenayy/local-food-pulse"
 last_commit: "2026-04-24"
 fingerprint: "8bef55fe77704c5e"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:42"
+indexed_at: "2026-12-17T23:16:16"
+tags: ["project", "type/other", "status/paused", "topic/mcp", "topic/swiggy-food"]
 ---
 
 # Local Food Pulse
@@ -16,6 +17,10 @@ indexed_at: "2026-12-17T23:04:42"
 > A real-time, locality-level food trend dashboard built on Swiggy's MCP APIs — hyperlocal food intelligence for the streets you actually live on.
 
 **Type:** Other · **Status:** paused · **Repo:** https://github.com/wenayy/local-food-pulse · **Last commit:** 2026-04-24
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Other]] · [[Topic - MCP]] · [[Topic - Swiggy - food]] · code map: [[code/local-food-pulse|local-food-pulse code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

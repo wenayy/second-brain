@@ -9,7 +9,8 @@ remote: "https://github.com/wenayy/ci-cd-monorepo"
 last_commit: "2025-08-17"
 fingerprint: "ba55b41e9d4fff2a"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:41"
+indexed_at: "2026-12-17T23:16:14"
+tags: ["project", "type/backend", "status/paused", "stack/typescript", "stack/javascript", "stack/sql"]
 ---
 
 # ci-cd-monorepo
@@ -17,6 +18,10 @@ indexed_at: "2026-12-17T23:04:41"
 > ci-cd-monorepo (typescript, javascript, css, sql project).
 
 **Type:** Backend, infra and DevOps · **Status:** paused · **Repo:** https://github.com/wenayy/ci-cd-monorepo · **Last commit:** 2025-08-17
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Backend- infra and DevOps]] · [[Tech - typescript]] · [[Tech - javascript]] · [[Tech - sql]] · code map: [[code/ci-cd-monorepo|ci-cd-monorepo code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

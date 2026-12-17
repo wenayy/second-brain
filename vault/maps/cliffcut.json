@@ -1,0 +1,595 @@
+{
+"file_count": 39,
+"raw_tokens": 83242,
+"files": [
+{
+"path": "web/src/App.tsx",
+"lang": "typescript",
+"lines": 710,
+"summary": "",
+"symbols": [
+"App",
+"ListItem",
+"PromoGroups",
+"Rejected",
+"PassGate",
+"ReviewBar",
+"StoryStrip",
+"AskTrailer",
+"Diagram",
+"Empty",
+"EmptyInspector",
+"Fatal",
+"attach",
+"attachLocal"
+],
+"imports": [
+"web/src/components/CutStrip.tsx",
+"web/src/components/Inspector.tsx",
+"web/src/components/LinedScript.tsx",
+"web/src/components/Logo.tsx",
+"web/src/components/ModelsTable.tsx",
+"web/src/components/QualityReport.tsx",
+"web/src/components/RunPanel.tsx",
+"web/src/lib.ts"
+]
+},
+{
+"path": "server/app.py",
+"lang": "python",
+"lines": 580,
+"summary": "Cliffcut API.",
+"symbols": [
+"sess",
+"run_dir",
+"episodes",
+"config",
+"list_shows",
+"get_show",
+"get_episode",
+"check",
+"upload",
+"estimate",
+"providers",
+"make_provider",
+"models",
+"taste_path"
+],
+"imports": [
+"promo/cuts.py",
+"promo/pipeline.py",
+"promo/providers.py",
+"promo/run.py",
+"promo/timeline.py"
+]
+},
+{
+"path": "promo/pipeline.py",
+"lang": "python",
+"lines": 762,
+"summary": "Find, cut, check and rank promos and next-episode teasers for a whole show.",
+"symbols": [
+"main_characters",
+"guidance",
+"trailer_system",
+"story_map",
+"script_lines",
+"transcript",
+"after_cut",
+"synopsis",
+"episode_of",
+"build",
+"find_episode",
+"fit_teaser",
+"fit_pieces",
+"stitch"
+],
+"imports": [
+"promo/cuts.py",
+"promo/providers.py",
+"promo/rubric.py",
+"promo/timeline.py"
+]
+},
+{
+"path": "web/src/lib.ts",
+"lang": "typescript",
+"lines": 249,
+"summary": "",
+"symbols": [
+"tc",
+"rememberKey",
+"setPasscode",
+"checkKey",
+"demoReq",
+"req",
+"smpte",
+"toEDL",
+"toCSV",
+"download",
+"fromRun",
+"fail",
+"post",
+"q"
+]
+},
+{
+"path": "web/src/index.css",
+"lang": "css",
+"lines": 61,
+"summary": "",
+"symbols": []
+},
+{
+"path": "promo/providers.py",
+"lang": "python",
+"lines": 229,
+"summary": "One interface for every model: anything that speaks the OpenAI chat-completions API.",
+"symbols": [
+"load_presets",
+"cache_get",
+"cache_put",
+"add",
+"from_preset",
+"complete",
+"list_models",
+"parse_json",
+"ask_json",
+"ProviderError",
+"Usage",
+"Provider",
+"ReplayProvider"
+],
+"imports": [
+"promo/anthropic_provider.py"
+]
+},
+{
+"path": "promo/timeline.py",
+"lang": "python",
+"lines": 180,
+"summary": "One timeline per episode: every shot, action, line and sound effect, with times.",
+"symbols": [
+"duration",
+"of",
+"by_id",
+"seconds",
+"stamp",
+"looks_like_kuku",
+"parse_kuku",
+"load_episode",
+"load_show",
+"Event",
+"Episode"
+],
+"imports": [
+"promo/formats.py"
+]
+},
+{
+"path": "Dockerfile",
+"lang": "config",
+"lines": 26,
+"summary": "The public test server (Render free web service, or any Docker host): the web app and the API in one container.",
+"symbols": []
+},
+{
+"path": "web/index.html",
+"lang": "html",
+"lines": 14,
+"summary": "",
+"symbols": []
+},
+{
+"path": "web/src/main.tsx",
+"lang": "typescript",
+"lines": 11,
+"summary": "",
+"symbols": [],
+"imports": [
+"web/src/index.css",
+"web/src/App.tsx"
+]
+},
+{
+"path": "promo/cuts.py",
+"lang": "python",
+"lines": 195,
+"summary": "Turn \"event A to event B\" into clean cut times.",
+"symbols": [
+"boundaries",
+"inside",
+"speech_at",
+"on_boundary",
+"sliver_ok",
+"clean_boundaries",
+"snap_in",
+"snap_out",
+"length",
+"as_dict",
+"build_segment",
+"check_promo",
+"Segment",
+"Check"
+],
+"imports": [
+"promo/timeline.py"
+]
+},
+{
+"path": "web/src/components/Inspector.tsx",
+"lang": "typescript",
+"lines": 498,
+"summary": "",
+"symbols": [
+"withoutShots",
+"plainCheck",
+"Inspector",
+"WhyCard",
+"VideoSection",
+"Section",
+"Row",
+"Clock",
+"pct",
+"Props"
+],
+"imports": [
+"web/src/lib.ts",
+"web/src/components/VideoPreview.tsx"
+]
+},
+{
+"path": "web/package.json",
+"lang": "config",
+"lines": 34,
+"summary": "",
+"symbols": []
+},
+{
+"path": "web/vite.config.ts",
+"lang": "typescript",
+"lines": 9,
+"summary": "",
+"symbols": []
+},
+{
+"path": "web/tsconfig.json",
+"lang": "config",
+"lines": 8,
+"summary": "",
+"symbols": []
+},
+{
+"path": "web/src/components/RunPanel.tsx",
+"lang": "typescript",
+"lines": 389,
+"summary": "",
+"symbols": [
+"parseEpisodes",
+"RunPanel",
+"StageList",
+"loadModels",
+"run",
+"upload",
+"Props"
+],
+"imports": [
+"web/src/lib.ts",
+"web/src/components/Logo.tsx"
+]
+},
+{
+"path": "promo/rubric.py",
+"lang": "python",
+"lines": 151,
+"summary": "Scores that can be checked, not vibes.",
+"symbols": [
+"apply_rubric",
+"add"
+],
+"imports": [
+"promo/timeline.py"
+]
+},
+{
+"path": "web/src/components/Logo.tsx",
+"lang": "typescript",
+"lines": 68,
+"summary": "The mark is a lined script in miniature: two staggered coverage lines (two",
+"symbols": [
+"Logo",
+"Working",
+"play",
+"line"
+]
+},
+{
+"path": "promo/formats.py",
+"lang": "python",
+"lines": 260,
+"summary": "Read scripts in formats other than Kuku's.",
+"symbols": [
+"match",
+"looks_like_screenplay",
+"parse_screenplay",
+"add",
+"convert_with_model",
+"read_text",
+"fdx_to_screenplay",
+"looks_like_subtitles",
+"parse_subtitles",
+"load_any"
+],
+"imports": [
+"promo/providers.py",
+"promo/timeline.py"
+]
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 72,
+"summary": "",
+"symbols": []
+},
+{
+"path": "web/src/components/QualityReport.tsx",
+"lang": "typescript",
+"lines": 147,
+"summary": "Kuku's brief asks two things of every run: \"Rank them: which would you post first, and why?\"",
+"symbols": [
+"rankReason",
+"QualityReport",
+"label",
+"failed",
+"pct",
+"Bucket"
+],
+"imports": [
+"web/src/lib.ts"
+]
+},
+{
+"path": "web/src/components/ModelsTable.tsx",
+"lang": "typescript",
+"lines": 135,
+"summary": "",
+"symbols": [
+"overlap",
+"ModelsTable",
+"judged",
+"share",
+"Metric"
+],
+"imports": [
+"web/src/lib.ts"
+]
+},
+{
+"path": "web/src/components/LinedScript.tsx",
+"lang": "typescript",
+"lines": 138,
+"summary": "",
+"symbols": [
+"fmt",
+"Beat",
+"PromoScript",
+"LinedScript",
+"Marker",
+"Tag",
+"Key",
+"inSeg",
+"Props"
+],
+"imports": [
+"web/src/lib.ts"
+]
+},
+{
+"path": "web/src/components/VideoPreview.tsx",
+"lang": "typescript",
+"lines": 71,
+"summary": "Plays the promo itself from the episode videos on this computer: piece 1, then piece 2…,",
+"symbols": [
+"VideoPreview",
+"playPiece",
+"go",
+"onTime"
+],
+"imports": [
+"web/src/lib.ts"
+]
+},
+{
+"path": "web/src/components/CutStrip.tsx",
+"lang": "typescript",
+"lines": 51,
+"summary": "",
+"symbols": [
+"m",
+"CutStrip",
+"pct"
+],
+"imports": [
+"web/src/lib.ts"
+]
+},
+{
+"path": "promo/anthropic_provider.py",
+"lang": "python",
+"lines": 69,
+"summary": "Claude, through the official Anthropic SDK (not an OpenAI-compatible shim).",
+"symbols": [
+"complete",
+"list_models",
+"AnthropicProvider"
+],
+"imports": [
+"promo/providers.py"
+]
+},
+{
+"path": "promo/run.py",
+"lang": "python",
+"lines": 71,
+"summary": "Command line: run the whole pipeline on a show folder and save the run.",
+"symbols": [
+"load_env",
+"episodes_arg"
+],
+"imports": [
+"promo/pipeline.py",
+"promo/providers.py",
+"promo/timeline.py"
+]
+},
+{
+"path": "promo/__init__.py",
+"lang": "python",
+"lines": 1,
+"summary": "",
+"symbols": []
+},
+{
+"path": "samples/sample-show/episode-01.txt",
+"lang": "doc",
+"lines": 179,
+"summary": "",
+"symbols": []
+},
+{
+"path": "samples/sample-show/episode-02.txt",
+"lang": "doc",
+"lines": 147,
+"summary": "",
+"symbols": []
+},
+{
+"path": "samples/sample-show/episode-03.txt",
+"lang": "doc",
+"lines": 143,
+"summary": "",
+"symbols": []
+},
+{
+"path": "scripts/export_demo.py",
+"lang": "python",
+"lines": 78,
+"summary": "Bake the online demo: the web app plus finished runs as static JSON (no server, no keys).",
+"symbols": [
+"num",
+"check_key",
+"write"
+],
+"imports": [
+"server/app.py"
+]
+},
+{
+"path": "samples/genres/thriller/episode-01.txt",
+"lang": "doc",
+"lines": 87,
+"summary": "",
+"symbols": []
+},
+{
+"path": "web/src/vite-env.d.ts",
+"lang": "typescript",
+"lines": 2,
+"summary": "<reference types=\"vite/client\" />",
+"symbols": []
+},
+{
+"path": "server/__init__.py",
+"lang": "python",
+"lines": 1,
+"summary": "",
+"symbols": []
+},
+{
+"path": "tests/fixtures/mini_episode.txt",
+"lang": "doc",
+"lines": 47,
+"summary": "",
+"symbols": []
+},
+{
+"path": "tests/test_pipeline.py",
+"lang": "python",
+"lines": 298,
+"summary": "Pipeline tests with a replayed model: no network, deterministic, cover every stage.",
+"symbols": [
+"lines",
+"fake_model",
+"answer",
+"test_full_run_on_sample_show",
+"test_failed_candidate_goes_back_once_with_the_reason",
+"test_rank_spreads_hook_types_and_drops_duplicates",
+"item",
+"test_parse_json_recovers_common_model_mess",
+"test_provider_retries_rate_limits_and_reports_bad_keys",
+"test_missing_key_is_a_clear_error",
+"test_screenplay_format_runs_through_the_same_pipeline",
+"test_editor_brief_and_past_decisions_reach_the_model",
+"test_providers_config_adds_models_without_code",
+"test_model_that_rejects_temperature_is_retried_without_it"
+],
+"imports": [
+"promo/pipeline.py",
+"promo/providers.py",
+"promo/timeline.py",
+"promo/cuts.py",
+"promo/__init__.py",
+"promo/rubric.py"
+]
+},
+{
+"path": "tests/test_server.py",
+"lang": "python",
+"lines": 148,
+"summary": "",
+"symbols": [
+"test_sample_show_and_live_check",
+"test_upload_unseen_format_then_run_with_a_model",
+"answer",
+"test_locked_show_needs_passcode",
+"test_missing_key_is_a_400_with_the_reason",
+"test_editor_decisions_are_remembered",
+"test_render_cuts_the_promo_from_episode_videos",
+"test_public_server_needs_the_visitors_own_key",
+"test_public_uploads_are_private_to_the_visitor",
+"test_public_limits_and_video_off",
+"test_public_runs_are_saved_per_visitor"
+],
+"imports": [
+"promo/pipeline.py",
+"promo/providers.py",
+"server/app.py"
+]
+},
+{
+"path": "tests/test_core.py",
+"lang": "python",
+"lines": 147,
+"summary": "",
+"symbols": [
+"test_time_round_trip",
+"test_parse_fixture",
+"test_rejects_other_formats",
+"test_line_crossing_a_shot_boundary_moves_the_cut",
+"test_segment_snaps_to_clean_shot_boundaries",
+"test_long_shot_is_trimmed_not_waited_on",
+"test_flash_frame_is_avoided",
+"test_unknown_event_id_fails_loudly",
+"test_real_pack_numbers",
+"test_hindi_screenplay_reads_speakers_and_lines",
+"test_unseen_formats_subtitles_finaldraft_word_and_comma_times",
+"test_word_document_is_read"
+],
+"imports": [
+"promo/cuts.py",
+"promo/timeline.py"
+]
+}
+]
+}

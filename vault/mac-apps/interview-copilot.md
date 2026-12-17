@@ -10,7 +10,8 @@ last_commit: "2026-08-15"
 related: ["interview-copilot-v2"]
 fingerprint: "fb5a63f9ff855311"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:42"
+indexed_at: "2026-12-17T23:16:16"
+tags: ["project", "type/macos-app", "status/paused", "stack/swift", "topic/interviews"]
 ---
 
 # Interview Copilot for macOS
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:42"
 > A native macOS interview assistant that helps you during live interviews by listening to the conversation, detecting questions, and giving you fast AI-generated answer suggestions in real time.
 
 **Type:** macOS and iOS apps · **Status:** paused · **Repo:** https://github.com/wenayy/Interview_Copilot · **Last commit:** 2026-08-15
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - macOS and iOS apps]] · [[Tech - swift]] · [[Topic - interviews]] · code map: [[code/interview-copilot|interview-copilot code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

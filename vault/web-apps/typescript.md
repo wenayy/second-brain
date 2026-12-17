@@ -9,7 +9,8 @@ remote: "https://github.com/wenayy/typescript"
 last_commit: "2025-08-06"
 fingerprint: "6757c6e60eeab043"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:44"
+indexed_at: "2026-12-17T23:16:19"
+tags: ["project", "type/web-app", "status/paused", "stack/typescript", "stack/javascript"]
 ---
 
 # typescript
@@ -17,6 +18,10 @@ indexed_at: "2026-12-17T23:04:44"
 > typescript (typescript, javascript project).
 
 **Type:** Web apps · **Status:** paused · **Repo:** https://github.com/wenayy/typescript · **Last commit:** 2025-08-06
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Web apps]] · [[Tech - typescript]] · [[Tech - javascript]] · code map: [[code/typescript|typescript code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

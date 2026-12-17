@@ -1,0 +1,92 @@
+{
+"file_count": 8,
+"raw_tokens": 9114,
+"files": [
+{
+"path": "background.js",
+"lang": "javascript",
+"lines": 385,
+"summary": "background.js — X Space Alert",
+"symbols": [
+"getSettings",
+"setupAlarm",
+"checkSpaces",
+"doCheck",
+"fetchFollowedSpaces",
+"fetchWatchedSpaces",
+"resolveUserIds",
+"lookupUserId",
+"xFetch",
+"findScreenName",
+"collectSpaces",
+"startImport",
+"scrollToEnd",
+"addFollowing"
+]
+},
+{
+"path": "popup.js",
+"lang": "javascript",
+"lines": 198,
+"summary": "",
+"symbols": [
+"save",
+"splitCsvLine",
+"parseCsv",
+"run",
+"show",
+"render",
+"$",
+"handleOf",
+"fmt"
+]
+},
+{
+"path": "popup.html",
+"lang": "html",
+"lines": 93,
+"summary": "",
+"symbols": []
+},
+{
+"path": "manifest.json",
+"lang": "config",
+"lines": 52,
+"summary": "",
+"symbols": []
+},
+{
+"path": "hook.js",
+"lang": "javascript",
+"lines": 35,
+"summary": "Runs in x.com's page. When X's own app loads a Following list, pass the",
+"symbols": [
+"emit",
+"isFollowing"
+]
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 27,
+"summary": "X Space Alert — Chrome extension",
+"symbols": []
+},
+{
+"path": "quota.js",
+"lang": "javascript",
+"lines": 10,
+"summary": "Shared by background.js and popup.js: EmailJS free plan monthly quota.",
+"symbols": [
+"quotaPeriod"
+]
+},
+{
+"path": "relay.js",
+"lang": "javascript",
+"lines": 7,
+"summary": "Forwards Following lists captured by hook.js (page world) to the background.",
+"symbols": []
+}
+]
+}

@@ -1,0 +1,29 @@
+{
+"file_count": 3,
+"raw_tokens": 525,
+"files": [
+{
+"path": "package.json",
+"lang": "config",
+"lines": 18,
+"summary": "",
+"symbols": []
+},
+{
+"path": "helloworld.js",
+"lang": "javascript",
+"lines": 53,
+"summary": "",
+"symbols": [
+"gemini"
+]
+},
+{
+"path": "embedings.js",
+"lang": "javascript",
+"lines": 12,
+"summary": "",
+"symbols": []
+}
+]
+}

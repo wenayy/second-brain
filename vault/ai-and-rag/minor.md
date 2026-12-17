@@ -10,7 +10,8 @@ last_commit: "2026-09-02"
 related: ["minor-project"]
 fingerprint: "a36c2a103a7db045"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:42"
+indexed_at: "2026-12-17T23:16:16"
+tags: ["project", "type/ai-agent", "status/paused", "stack/python"]
 ---
 
 # Minor Project
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:42"
 > A small collection of AI/ML-driven solutions to engineering design questions.
 
 **Type:** AI, agents and RAG · **Status:** paused · **Repo:** https://github.com/wenayy/minor · **Last commit:** 2026-09-02
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - AI- agents and RAG]] · [[Tech - python]] · code map: [[code/minor|minor code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

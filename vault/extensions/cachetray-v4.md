@@ -10,7 +10,8 @@ last_commit: "2026-11-30"
 related: ["quicknotes", "x-reply-helper"]
 fingerprint: "e18b6e3c3aa1ccf9"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:40"
+indexed_at: "2026-12-17T23:16:14"
+tags: ["project", "type/browser-extension", "status/active", "stack/javascript", "stack/sql", "topic/claude-chatgpt"]
 ---
 
 # cachetray_v4
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:40"
 > Copy screenshots, links and code — send them directly to Claude or ChatGPT in one click. Your clipboard for AI workflows.
 
 **Type:** Browser extensions · **Status:** active · **Repo:** https://github.com/wenayy/cachetray_v4 · **Last commit:** 2026-11-30
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Browser extensions]] · [[Tech - javascript]] · [[Tech - sql]] · [[Topic - Claude - ChatGPT]] · code map: [[code/cachetray-v4|cachetray-v4 code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

@@ -11,7 +11,8 @@ last_commit: "2026-06-12"
 related: ["subycontacts-prod", "doccheck", "outbid-2"]
 fingerprint: "9095097e755fa713"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:44"
+indexed_at: "2026-12-17T23:16:18"
+tags: ["project", "type/ai-agent", "status/paused", "stack/anthropic", "stack/prisma", "stack/discord", "stack/express", "stack/next-js", "stack/openai", "stack/react", "stack/tailwind", "stack/typescript", "stack/javascript"]
 ---
 
 # subyCRM
@@ -19,6 +20,10 @@ indexed_at: "2026-12-17T23:04:44"
 > subyCRM (typescript, html, shell, javascript project).
 
 **Type:** AI, agents and RAG · **Status:** paused · **Repo:** https://github.com/wenayy/subyCRM · **Last commit:** 2026-06-12
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - AI- agents and RAG]] · [[Tech - anthropic]] · [[Tech - prisma]] · [[Tech - discord]] · [[Tech - express]] · [[Tech - next.js]] · [[Tech - openai]] · [[Tech - react]] · [[Tech - tailwind]] · [[Tech - typescript]] · [[Tech - javascript]] · code map: [[code/subycrm|subycrm code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

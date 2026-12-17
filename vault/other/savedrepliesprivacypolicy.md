@@ -8,7 +8,8 @@ remote: "https://github.com/wenayy/SavedRepliesPrivacyPolicy"
 last_commit: "2026-05-11"
 fingerprint: "e545efd4cdbce09a"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:43"
+indexed_at: "2026-12-17T23:16:18"
+tags: ["project", "type/other", "status/paused"]
 ---
 
 # SavedRepliesPrivacyPolicy
@@ -16,6 +17,10 @@ indexed_at: "2026-12-17T23:04:43"
 > SavedRepliesPrivacyPolicy (code project).
 
 **Type:** Other · **Status:** paused · **Repo:** https://github.com/wenayy/SavedRepliesPrivacyPolicy · **Last commit:** 2026-05-11
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Other]] · code map: [[code/savedrepliesprivacypolicy|savedrepliesprivacypolicy code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

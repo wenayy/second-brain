@@ -1,0 +1,55 @@
+{
+"file_count": 7,
+"raw_tokens": 1049,
+"files": [
+{
+"path": "tsconfig.json",
+"lang": "config",
+"lines": 45,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/index.ts",
+"lang": "typescript",
+"lines": 30,
+"summary": "✅ matches your output path",
+"symbols": []
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 25,
+"summary": "",
+"symbols": []
+},
+{
+"path": "Dockerfile",
+"lang": "config",
+"lines": 24,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/Dockerfile",
+"lang": "config",
+"lines": 20,
+"summary": "",
+"symbols": []
+},
+{
+"path": "contribute.md",
+"lang": "doc",
+"lines": 41,
+"summary": "mannual installation step",
+"symbols": []
+},
+{
+"path": "prisma/migrations/20250822035227_init/migration.sql",
+"lang": "sql",
+"lines": 13,
+"summary": "CreateTable",
+"symbols": []
+}
+]
+}

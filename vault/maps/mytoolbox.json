@@ -1,0 +1,889 @@
+{
+"file_count": 47,
+"raw_tokens": 260642,
+"files": [
+{
+"path": "Package.swift",
+"lang": "swift",
+"lines": 33,
+"summary": "",
+"symbols": []
+},
+{
+"path": "Tests/e2e/main.swift",
+"lang": "swift",
+"lines": 914,
+"summary": "End-to-end: runs every file tool's *real* processing code (pulled out of its view, exactly what the",
+"symbols": [
+"check",
+"spin",
+"wait",
+"sh",
+"url",
+"makeVideo",
+"draw",
+"text",
+"makePDF",
+"expand",
+"build",
+"process",
+"combine",
+"probe"
+]
+},
+{
+"path": "Tests/harness/main.swift",
+"lang": "swift",
+"lines": 657,
+"summary": "Logic + integration checks. Build and run:",
+"symbols": [
+"check",
+"spin",
+"wait",
+"makeImage",
+"pixel",
+"textPDF"
+]
+},
+{
+"path": "Sources/MyToolbox/Tools/DeveloperTools.swift",
+"lang": "swift",
+"lines": 1104,
+"summary": "",
+"symbols": [
+"ToolRegistry",
+"JSONIndent",
+"JSONTool",
+"JSONFormatterView",
+"Base64View",
+"HashView",
+"UUIDInfo",
+"UUIDView",
+"JWTView",
+"TimestampUnit",
+"Timestamps",
+"TimestampView",
+"DiffLine",
+"Kind"
+]
+},
+{
+"path": "Sources/MyToolbox/Tools/DocTools.swift",
+"lang": "swift",
+"lines": 818,
+"summary": "",
+"symbols": [
+"ToolRegistry",
+"CombineToolView",
+"MergePDFView",
+"ImagesToPDFView",
+"SplitPDFView",
+"CompressPDFView",
+"AddPasswordView",
+"RemovePasswordView",
+"PDFToImagesView",
+"MakeSearchableView",
+"PDFToWord",
+"PDFToWordView",
+"DocFormat",
+"DocConvert"
+]
+},
+{
+"path": "Sources/MyToolbox/Tools/ImageTools.swift",
+"lang": "swift",
+"lines": 939,
+"summary": "",
+"symbols": [
+"ToolRegistry",
+"ObscureStyle",
+"ImageJobs",
+"ResizeMode",
+"FitMode",
+"Backdrop",
+"Gradient",
+"BeautifyBackground",
+"BeautifySettings",
+"ConvertImagesView",
+"QualitySlider",
+"CompressImagesView",
+"ResizeImagesView",
+"ResizeSizePreview"
+]
+},
+{
+"path": "Sources/MyToolbox/Tools/MacSystemTools.swift",
+"lang": "swift",
+"lines": 820,
+"summary": "MARK: - Clean Keyboard",
+"symbols": [
+"KeyboardLock",
+"KeyableWindow",
+"KeyboardLockOverlay",
+"CleanKeyboardView",
+"PixelTest",
+"DeadPixelView",
+"LaunchItem",
+"Scope",
+"LoginItemsModel",
+"LoginItemsView",
+"AppCheck",
+"FixDamagedView",
+"ResetPermissionsView",
+"HiddenSetting"
+]
+},
+{
+"path": "Sources/MyToolbox/Tools/MacTools.swift",
+"lang": "swift",
+"lines": 982,
+"summary": "",
+"symbols": [
+"ToolRegistry",
+"MacKit",
+"AppInfo",
+"AccessibilityAccess",
+"AccessibilityBanner",
+"StatTile",
+"SpeedResult",
+"SpeedTestView",
+"StorageModel",
+"Spot",
+"BigFile",
+"StorageView",
+"WiFiModel",
+"WiFiPasswordView"
+]
+},
+{
+"path": "Sources/MyToolbox/Tools/PDFEditors.swift",
+"lang": "swift",
+"lines": 1090,
+"summary": "MARK: - Page grid: Organize, Delete Pages, Extract Pages",
+"symbols": [
+"PageGridModel",
+"Mode",
+"PageItem",
+"PageGridView",
+"PDFDropPlaceholder",
+"SavedFileBar",
+"ScanFilter",
+"ScanKit",
+"ContinuityCameraButton",
+"ContinuityImportButton",
+"ScanDocumentView",
+"RedactPDFModel",
+"RedactPDFView",
+"PlacingPDFView"
+]
+},
+{
+"path": "Sources/MyToolbox/Tools/VideoEditTools.swift",
+"lang": "swift",
+"lines": 1188,
+"summary": "",
+"symbols": [
+"ToolRegistry",
+"VideoEditArgs",
+"Fit",
+"SubtitleStyle",
+"Size",
+"Position",
+"Look",
+"Clip",
+"MediaEdits",
+"MergeSize",
+"TrimModel",
+"TrimView",
+"Kind",
+"MergeVideosView"
+]
+},
+{
+"path": "Sources/MyToolbox/Tools/SpeechTools.swift",
+"lang": "swift",
+"lines": 862,
+"summary": "",
+"symbols": [
+"ToolRegistry",
+"DocText",
+"VNImageRequestHandler",
+"OCR",
+"ExtractTextModel",
+"Item",
+"ExtractTextView",
+"CaptureTextModel",
+"CaptureText",
+"CaptureTextView",
+"TranscriptSegment",
+"TranscriptFormat",
+"Transcription",
+"TranscribeModel"
+]
+},
+{
+"path": "Sources/MyToolbox/Tools/PDFEditor.swift",
+"lang": "swift",
+"lines": 886,
+"summary": "",
+"symbols": [
+"ToolRegistry",
+"PDFTool",
+"ImageStampAnnotation",
+"VectorAnnotation",
+"Kind",
+"PDFEditorModel",
+"Change",
+"EditorPDFView",
+"SelectionOverlay",
+"EditorPDFRepresentable",
+"PDFEditorView",
+"AnnotationBox",
+"draw",
+"absolute"
+]
+},
+{
+"path": "Sources/MyToolbox/Tools/VideoTools.swift",
+"lang": "swift",
+"lines": 801,
+"summary": "",
+"symbols": [
+"ToolRegistry",
+"DownloadOptions",
+"Quality",
+"YTDLP",
+"Failure",
+"DownloadManager",
+"Item",
+"State",
+"Job",
+"DownloadVideoView",
+"DownloadPlaceholderRow",
+"DownloadItemRow",
+"DownloadFailure",
+"DownloadJobButtons"
+]
+},
+{
+"path": "Sources/MyToolbox/Tools/ImageEditors.swift",
+"lang": "swift",
+"lines": 881,
+"summary": "MARK: - Geometry",
+"symbols": [
+"FitGeometry",
+"CGFloat",
+"CGRect",
+"Markup",
+"Kind",
+"MarkupHandle",
+"ObscureLayers",
+"MarkupRenderer",
+"RedactFind",
+"RedactFinder",
+"EditorTool",
+"MarkupDocument",
+"MarkupEditor",
+"MarkupCanvas"
+]
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 276,
+"summary": "",
+"symbols": []
+},
+{
+"path": "Sources/MyToolbox/Tools/FileTools.swift",
+"lang": "swift",
+"lines": 681,
+"summary": "",
+"symbols": [
+"ToolRegistry",
+"QR",
+"QRCodeView",
+"Mode",
+"BatchRenameView",
+"CaseChange",
+"DateMode",
+"RenameRow",
+"DuplicateFile",
+"DuplicateGroup",
+"DuplicateScanner",
+"DuplicatesModel",
+"DuplicatesView",
+"ZipView"
+]
+},
+{
+"path": "Sources/MyToolbox/Tools/LanguageTools.swift",
+"lang": "swift",
+"lines": 728,
+"summary": "MARK: - Summarize",
+"symbols": [
+"SummaryLength",
+"SummaryStyle",
+"Summarizer",
+"SummarizeModel",
+"SummarizeView",
+"DocChunk",
+"DocIndex",
+"AskDocumentModel",
+"Message",
+"AskDocumentView",
+"PDFKitView",
+"SubtitleText",
+"TranslateModel",
+"Work"
+]
+},
+{
+"path": "Sources/MyToolbox/Tools/OrganizeDownloads.swift",
+"lang": "swift",
+"lines": 592,
+"summary": "",
+"symbols": [
+"ToolRegistry",
+"SourceRule",
+"DownloadSources",
+"OrganizeMode",
+"OrganizeBy",
+"FileKind",
+"FileMeta",
+"Organizer",
+"Move",
+"OrganizeModel",
+"Item",
+"DownloadsWatcher",
+"PhotosAlbums",
+"OrganizeDownloadsView"
+]
+},
+{
+"path": "Sources/MyToolbox/Tools/ScreenRecorder.swift",
+"lang": "swift",
+"lines": 575,
+"summary": "MARK: - Record Screen",
+"symbols": [
+"CaptureTarget",
+"RecordResolution",
+"RecordFileType",
+"ScreenRecordingOptions",
+"ScreenRecorder",
+"RecordScreenView",
+"Countdown",
+"Ticker",
+"CountdownBadge",
+"AreaPicker",
+"OverlayWindow",
+"AreaSelectionView",
+"size",
+"refresh"
+]
+},
+{
+"path": "Tests/snapshots/main.swift",
+"lang": "swift",
+"lines": 91,
+"summary": "Renders the real window for every tool off-screen and saves PNGs plus contact sheets for review.",
+"symbols": [
+"pump"
+]
+},
+{
+"path": "Sources/MyToolbox/Core/Batch.swift",
+"lang": "swift",
+"lines": 588,
+"summary": "What one file produced.",
+"symbols": [
+"BatchOutput",
+"BatchRun",
+"Status",
+"Item",
+"ToolActions",
+"BatchToolView",
+"QuickLookPreview",
+"ResultPreviewCard",
+"PreviewSheet",
+"SavesToLine",
+"BatchRow",
+"Thumbnail",
+"ThumbnailCache",
+"add"
+]
+},
+{
+"path": "Sources/MyToolbox/Tools/DocKit.swift",
+"lang": "swift",
+"lines": 402,
+"summary": "Shared PDF and document plumbing for the Docs tools.",
+"symbols": [
+"DocKit",
+"Paper",
+"WebPDF",
+"PrintDone",
+"Box",
+"open",
+"write",
+"ranges",
+"subset",
+"render",
+"recognizeLines",
+"drawInvisibleText",
+"searchable",
+"pdf"
+]
+},
+{
+"path": "Sources/MyToolbox/Core/Media.swift",
+"lang": "swift",
+"lines": 430,
+"summary": "MARK: - What's in a media file",
+"symbols": [
+"MediaProbe",
+"AudioEncoding",
+"VideoOutput",
+"VideoFrame",
+"MediaClip",
+"PlayerView",
+"RangeTimeline",
+"TimecodeField",
+"CropAspect",
+"CropEditor",
+"read",
+"runFFmpeg",
+"forExtension",
+"ext"
+]
+},
+{
+"path": "Sources/MyToolbox/Tools/AudioTools.swift",
+"lang": "swift",
+"lines": 397,
+"summary": "",
+"symbols": [
+"ToolRegistry",
+"CleanStrength",
+"CleanAudioArgs",
+"CleanUpAudioView",
+"RecordingFormat",
+"RecorderModel",
+"State",
+"Recording",
+"RecordAudioView",
+"MicrophonePicker",
+"NoiseReductionToggle",
+"MicModeButton",
+"LevelMeter",
+"filter"
+]
+},
+{
+"path": "Sources/MyToolbox/Core/RootView.swift",
+"lang": "swift",
+"lines": 402,
+"summary": "",
+"symbols": [
+"RootView",
+"HoverSelect",
+"View",
+"FavoriteButton",
+"ToolPage",
+"HomeView",
+"CategoryCard",
+"ToolTile",
+"OpenWithSheet",
+"FileDrop",
+"row",
+"expansion",
+"hoverSelects",
+"load"
+]
+},
+{
+"path": "Sources/MyToolbox/Tools/MediaInfo.swift",
+"lang": "swift",
+"lines": 295,
+"summary": "Media Info's report: plain sections of label → value, built from ffprobe's output.",
+"symbols": [
+"MediaReport",
+"Section",
+"MediaInfoModel",
+"Entry",
+"MediaInfoView",
+"sections",
+"tag",
+"text",
+"location",
+"codec",
+"bitrate",
+"rate",
+"resolutionName",
+"colorDescription"
+]
+},
+{
+"path": "Sources/MyToolbox/Core/LivePreview.swift",
+"lang": "swift",
+"lines": 312,
+"summary": "Live preview: a short piece of the file is run through the tool's *own* processing code into a temporary",
+"symbols": [
+"PreviewContext",
+"Previewing",
+"PreviewNote",
+"LivePreview",
+"LivePreviewModel",
+"Phase",
+"LivePreviewPane",
+"AnimatedImageView",
+"newFolder",
+"excerpt",
+"playable",
+"showable",
+"firstImage",
+"isImage"
+]
+},
+{
+"path": "Sources/MyToolbox/Tools/CropPDF.swift",
+"lang": "swift",
+"lines": 315,
+"summary": "",
+"symbols": [
+"ToolRegistry",
+"PDFCropSize",
+"PDFCropScope",
+"PDFCrop",
+"CropPDFModel",
+"CropPDFView",
+"boxRect",
+"map",
+"displaySize",
+"fixedRect",
+"contentRect",
+"apply",
+"crop",
+"add"
+]
+},
+{
+"path": "Sources/MyToolbox/Core/Support.swift",
+"lang": "swift",
+"lines": 351,
+"summary": "MARK: - Output folders",
+"symbols": [
+"Output",
+"ToolError",
+"ShellError",
+"Shell",
+"Result",
+"DataBox",
+"LineSplitter",
+"Pasteboard",
+"URL",
+"Int64",
+"Data",
+"file",
+"unique",
+"stamp"
+]
+},
+{
+"path": "Sources/MyToolbox/Core/Components.swift",
+"lang": "swift",
+"lines": 359,
+"summary": "MARK: - Plain-text editor (no smart quotes / dashes, monospaced by default)",
+"symbols": [
+"CodeTextView",
+"Coordinator",
+"EditorBox",
+"ToolbarRow",
+"ControlBar",
+"CopyButton",
+"ErrorText",
+"ValueRow",
+"Banner",
+"FilePicker",
+"DropZone",
+"ResultList",
+"RenderedPreview",
+"makeNSView"
+]
+},
+{
+"path": "Sources/MyToolbox/Tools/KeepAwake.swift",
+"lang": "swift",
+"lines": 286,
+"summary": "MARK: - Keep Awake",
+"symbols": [
+"KeepAwake",
+"Mode",
+"KeepAwakeKind",
+"KeepAwakeView",
+"start",
+"extend",
+"stop",
+"check",
+"takeAssertion",
+"releaseAssertion",
+"detail",
+"minutes",
+"isCurrent",
+"loadApps"
+]
+},
+{
+"path": "Sources/MyToolbox/Tools/MediaConvert.swift",
+"lang": "swift",
+"lines": 189,
+"summary": "",
+"symbols": [
+"ToolRegistry",
+"MediaArgs",
+"VideoTarget",
+"AudioTarget",
+"ConvertVideoView",
+"VideoToGIFView",
+"ExtractAudioView",
+"ConvertAudioView",
+"video",
+"gif",
+"audio"
+]
+},
+{
+"path": "Sources/MyToolbox/Core/MicRecorder.swift",
+"lang": "swift",
+"lines": 184,
+"summary": "A microphone or other audio input.",
+"symbols": [
+"AudioInput",
+"AudioInputs",
+"MicRecorder",
+"Options",
+"all",
+"deviceID",
+"requestAccess",
+"settings",
+"start",
+"beginWriting",
+"setPaused",
+"stop",
+"handle",
+"copyChannels"
+]
+},
+{
+"path": "Sources/MyToolbox/Tools/CoordinatePicker.swift",
+"lang": "swift",
+"lines": 210,
+"summary": "",
+"symbols": [
+"Geo",
+"CoordinatePickerView",
+"Mode",
+"ListRow",
+"dms",
+"distance",
+"formats",
+"describe",
+"search",
+"drop",
+"runSearch",
+"lookUpList"
+]
+},
+{
+"path": "Sources/MyToolbox/Tools/TextTools.swift",
+"lang": "swift",
+"lines": 189,
+"summary": "MARK: - Word Counter",
+"symbols": [
+"WordCounterView",
+"TextStats",
+"CaseStyle",
+"CaseConverterView",
+"stat",
+"duration",
+"words",
+"apply"
+]
+},
+{
+"path": "Sources/MyToolbox/Core/ImageKit.swift",
+"lang": "swift",
+"lines": 180,
+"summary": "",
+"symbols": [
+"ImageFormat",
+"ImageKit",
+"of",
+"source",
+"load",
+"properties",
+"pixelSize",
+"carriedMetadata",
+"hasAlpha",
+"context",
+"flattened",
+"resized",
+"cgImage",
+"encode"
+]
+},
+{
+"path": "Sources/MyToolbox/Core/QuickOpen.swift",
+"lang": "swift",
+"lines": 204,
+"summary": "Spotlight-style launcher opened with ⌃⌥Space from any app: type, arrow, Return.",
+"symbols": [
+"QuickOpenPanel",
+"FloatingPanel",
+"QuickOpenView",
+"Toast",
+"toggle",
+"show",
+"close",
+"cancelOperation",
+"resignKey",
+"row",
+"move",
+"openSelected"
+]
+},
+{
+"path": "Sources/MyToolbox/Core/Settings.swift",
+"lang": "swift",
+"lines": 153,
+"summary": "",
+"symbols": [
+"SettingsView",
+"GeneralSettings",
+"HelperSettings",
+"AIModel",
+"loadVersions",
+"update"
+]
+},
+{
+"path": "Sources/MyToolbox/Core/AppModel.swift",
+"lang": "swift",
+"lines": 154,
+"summary": "App-wide navigation and hand-off state. Lives for the whole app, so running jobs",
+"symbols": [
+"AppModel",
+"View",
+"InboxReceiver",
+"goBack",
+"goForward",
+"isFavorite",
+"toggleFavorite",
+"open",
+"takeInbox",
+"receive",
+"tools",
+"batch",
+"showMainWindow",
+"receivesFiles"
+]
+},
+{
+"path": "scripts/build.sh",
+"lang": "shell",
+"lines": 108,
+"summary": "Builds MyToolbox.app (no Xcode needed — Command Line Tools are enough).",
+"symbols": []
+},
+{
+"path": "Sources/MyToolbox/Core/SavedFiles.swift",
+"lang": "swift",
+"lines": 113,
+"summary": "Watches the output folder so the Saved Files page updates as tools save results.",
+"symbols": [
+"SavedFilesModel",
+"File",
+"SavedFilesView",
+"reload",
+"watch",
+"trash"
+]
+},
+{
+"path": "Sources/MyToolbox/Core/Tool.swift",
+"lang": "swift",
+"lines": 127,
+"summary": "",
+"symbols": [
+"ToolCategory",
+"Tool",
+"ToolRegistry",
+"UTType",
+"score",
+"accepts",
+"tools",
+"tool",
+"search",
+"forExtension",
+"withUnknownMedia"
+]
+},
+{
+"path": "Sources/MyToolbox/Core/Helpers.swift",
+"lang": "swift",
+"lines": 103,
+"summary": "Free command-line programs some tools rely on, and installing them through Homebrew from inside the app.",
+"symbols": [
+"Helper",
+"Helpers",
+"HelperInstallButton",
+"MissingHelpersBanner",
+"install"
+]
+},
+{
+"path": "Sources/MyToolbox/App/MyToolboxApp.swift",
+"lang": "swift",
+"lines": 87,
+"summary": "",
+"symbols": [
+"MyToolboxApp",
+"AppCommands"
+]
+},
+{
+"path": "scripts/make_icon.swift",
+"lang": "swift",
+"lines": 57,
+"summary": "Renders the MyToolbox app icon → <outdir>/AppIcon.icns",
+"symbols": [
+"render"
+]
+},
+{
+"path": "Sources/MyToolbox/App/AppDelegate.swift",
+"lang": "swift",
+"lines": 67,
+"summary": "",
+"symbols": [
+"AppDelegate",
+"HotKeys",
+"LoginItem",
+"applicationDidFinishLaunching",
+"application",
+"applicationShouldHandleReopen",
+"applicationShouldTerminateAfterLastWindowClosed",
+"applicationWillTerminate",
+"register",
+"set"
+]
+},
+{
+"path": "scripts/install.sh",
+"lang": "shell",
+"lines": 40,
+"summary": "Installs (or updates) the latest MyToolbox release into /Applications.",
+"symbols": []
+}
+]
+}

@@ -1,0 +1,391 @@
+{
+"file_count": 33,
+"raw_tokens": 30400,
+"files": [
+{
+"path": "lib/client-api.js",
+"lang": "javascript",
+"lines": 73,
+"summary": "",
+"symbols": [
+"readStoredSession",
+"storeSession",
+"clearStoredSession",
+"refreshSession",
+"apiFetch",
+"apiJson",
+"request"
+]
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 23,
+"summary": "",
+"symbols": []
+},
+{
+"path": "next.config.mjs",
+"lang": "javascript",
+"lines": 8,
+"summary": "@type {import('next').NextConfig}",
+"symbols": []
+},
+{
+"path": "lib/data-rules.js",
+"lang": "javascript",
+"lines": 37,
+"summary": "",
+"symbols": [
+"listingCarpetAreaSqft",
+"listingSuperAreaSqft",
+"projectPriceInr",
+"rentalDepositInr",
+"canonicalPropertyName",
+"numericListingSequence"
+]
+},
+{
+"path": "lib/format.js",
+"lang": "javascript",
+"lines": 22,
+"summary": "",
+"symbols": [
+"formatInr",
+"formatNumber",
+"titleCase",
+"formatDate"
+]
+},
+{
+"path": "components/catalog-view.jsx",
+"lang": "javascript",
+"lines": 112,
+"summary": "",
+"symbols": [
+"CatalogView",
+"apply",
+"reset"
+],
+"imports": [
+"lib/client-api.js",
+"lib/format.js",
+"components/catalog-card.jsx"
+]
+},
+{
+"path": "AUDIT_AND_REASONING.md",
+"lang": "doc",
+"lines": 213,
+"summary": "Ivy Homes challenge: audit, reasoning, and implementation notes",
+"symbols": []
+},
+{
+"path": "components/catalog-card.jsx",
+"lang": "javascript",
+"lines": 78,
+"summary": "",
+"symbols": [
+"CardVisual",
+"ListingCard",
+"RentalCard",
+"ProjectCard"
+],
+"imports": [
+"lib/format.js",
+"components/save-button.jsx"
+]
+},
+{
+"path": "lib/server-data.js",
+"lang": "javascript",
+"lines": 141,
+"summary": "",
+"symbols": [
+"upstreamPage",
+"fetchAll",
+"getCollection",
+"median",
+"invalidListing",
+"normalizeListings",
+"normalizeRentals",
+"normalizeProjects",
+"titleCase"
+],
+"imports": [
+"lib/data-rules.js"
+]
+},
+{
+"path": "components/save-button.jsx",
+"lang": "javascript",
+"lines": 55,
+"summary": "",
+"symbols": [
+"SaveButton",
+"toggle"
+],
+"imports": [
+"lib/client-api.js"
+]
+},
+{
+"path": "components/session-context.jsx",
+"lang": "javascript",
+"lines": 56,
+"summary": "",
+"symbols": [
+"SessionProvider",
+"useSession"
+],
+"imports": [
+"lib/client-api.js"
+]
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 69,
+"summary": "Ivy Lens",
+"symbols": []
+},
+{
+"path": "AGENTS.md",
+"lang": "doc",
+"lines": 10,
+"summary": "",
+"symbols": []
+},
+{
+"path": "postcss.config.mjs",
+"lang": "javascript",
+"lines": 6,
+"summary": "",
+"symbols": []
+},
+{
+"path": "CLAUDE.md",
+"lang": "doc",
+"lines": 2,
+"summary": "",
+"symbols": []
+},
+{
+"path": "scripts/analyze-data.mjs",
+"lang": "javascript",
+"lines": 405,
+"summary": "",
+"symbols": [
+"median",
+"relativeDifference",
+"samePhysicalProperty"
+],
+"imports": [
+"lib/data-rules.js"
+]
+},
+{
+"path": "components/app-shell.jsx",
+"lang": "javascript",
+"lines": 73,
+"summary": "",
+"symbols": [
+"Shell",
+"AppShell"
+],
+"imports": [
+"components/session-context.jsx"
+]
+},
+{
+"path": "app/globals.css",
+"lang": "css",
+"lines": 48,
+"summary": "",
+"symbols": []
+},
+{
+"path": "app/(workspace)/listings/[id]/page.jsx",
+"lang": "javascript",
+"lines": 79,
+"summary": "",
+"symbols": [
+"ListingDetailPage"
+],
+"imports": [
+"lib/client-api.js",
+"lib/data-rules.js",
+"lib/format.js",
+"components/save-button.jsx"
+]
+},
+{
+"path": "app/(workspace)/insights/page.jsx",
+"lang": "javascript",
+"lines": 42,
+"summary": "",
+"symbols": [
+"InsightsPage"
+],
+"imports": [
+"lib/client-api.js",
+"lib/format.js"
+]
+},
+{
+"path": "app/login/page.jsx",
+"lang": "javascript",
+"lines": 89,
+"summary": "",
+"symbols": [
+"LoginForm",
+"submit",
+"LoginPage"
+],
+"imports": [
+"components/session-context.jsx"
+]
+},
+{
+"path": "scripts/probe-api.mjs",
+"lang": "javascript",
+"lines": 117,
+"summary": "",
+"symbols": [
+"call",
+"collectionSummary"
+]
+},
+{
+"path": "app/api/catalog/route.js",
+"lang": "javascript",
+"lines": 85,
+"summary": "",
+"symbols": [
+"compare",
+"GET"
+],
+"imports": [
+"lib/server-data.js"
+]
+},
+{
+"path": "app/api/ivy/[...path]/route.js",
+"lang": "javascript",
+"lines": 97,
+"summary": "",
+"symbols": [
+"clientIp",
+"verifyTurnstile",
+"proxy"
+]
+},
+{
+"path": "app/api/insights/route.js",
+"lang": "javascript",
+"lines": 57,
+"summary": "",
+"symbols": [
+"median",
+"GET"
+],
+"imports": [
+"lib/server-data.js"
+]
+},
+{
+"path": "app/(workspace)/saved/page.jsx",
+"lang": "javascript",
+"lines": 36,
+"summary": "",
+"symbols": [
+"SavedPage",
+"load"
+],
+"imports": [
+"lib/client-api.js",
+"lib/data-rules.js",
+"components/catalog-card.jsx"
+]
+},
+{
+"path": "scripts/fetch-data.mjs",
+"lang": "javascript",
+"lines": 73,
+"summary": "",
+"symbols": [
+"request",
+"fetchCollection"
+]
+},
+{
+"path": "app/layout.js",
+"lang": "javascript",
+"lines": 16,
+"summary": "",
+"symbols": [
+"RootLayout"
+],
+"imports": [
+"app/globals.css"
+]
+},
+{
+"path": "app/(workspace)/listings/page.jsx",
+"lang": "javascript",
+"lines": 5,
+"summary": "",
+"symbols": [
+"ListingsPage"
+],
+"imports": [
+"components/catalog-view.jsx"
+]
+},
+{
+"path": "app/(workspace)/projects/page.jsx",
+"lang": "javascript",
+"lines": 4,
+"summary": "",
+"symbols": [
+"ProjectsPage"
+],
+"imports": [
+"components/catalog-view.jsx"
+]
+},
+{
+"path": "app/(workspace)/rentals/page.jsx",
+"lang": "javascript",
+"lines": 5,
+"summary": "",
+"symbols": [
+"RentalsPage"
+],
+"imports": [
+"components/catalog-view.jsx"
+]
+},
+{
+"path": "app/(workspace)/layout.js",
+"lang": "javascript",
+"lines": 7,
+"summary": "",
+"symbols": [
+"WorkspaceLayout"
+],
+"imports": [
+"components/app-shell.jsx"
+]
+},
+{
+"path": "app/page.js",
+"lang": "javascript",
+"lines": 7,
+"summary": "",
+"symbols": [
+"Home"
+]
+}
+]
+}

@@ -1,0 +1,1364 @@
+{
+"file_count": 109,
+"raw_tokens": 95319,
+"files": [
+{
+"path": "db/index.ts",
+"lang": "typescript",
+"lines": 14,
+"summary": "",
+"symbols": [
+"getDb"
+],
+"imports": [
+"db/schema.ts"
+]
+},
+{
+"path": "app/lib/seed-data.ts",
+"lang": "typescript",
+"lines": 75,
+"summary": "Demo brands use real domains so the auto-fetched favicon renders in previews.",
+"symbols": [
+"rand",
+"getMinuteState"
+],
+"imports": [
+"app/lib/pricing.ts",
+"app/lib/time.ts",
+"app/lib/types.ts"
+]
+},
+{
+"path": "redesign/app/lib/security.ts",
+"lang": "typescript",
+"lines": 184,
+"summary": "Security & defensive validation utilities for Buy1Minute.",
+"symbols": [
+"validateAndNormalizeUrl",
+"isBlockedSSRFHost",
+"sanitizeText",
+"validateSocialHandle",
+"validateEmail",
+"computeVisitorHash"
+]
+},
+{
+"path": "redesign/app/lib/seed-data.ts",
+"lang": "typescript",
+"lines": 47,
+"summary": "",
+"symbols": [
+"getMinuteState"
+],
+"imports": [
+"redesign/app/lib/pricing.ts",
+"redesign/app/lib/time.ts",
+"redesign/app/lib/types.ts"
+]
+},
+{
+"path": "app/lib/live-db.ts",
+"lang": "typescript",
+"lines": 69,
+"summary": "",
+"symbols": [
+"getDatabaseMinute",
+"getDatabaseOwners",
+"databaseBinding",
+"Database"
+],
+"imports": [
+"app/lib/types.ts"
+]
+},
+{
+"path": "redesign/app/lib/pricing.ts",
+"lang": "typescript",
+"lines": 56,
+"summary": "",
+"symbols": [
+"getPricingRule",
+"getCheckoutTotal",
+"formatPrice",
+"parseDollarAmountToCents"
+],
+"imports": [
+"redesign/app/lib/types.ts"
+]
+},
+{
+"path": "vite.config.ts",
+"lang": "typescript",
+"lines": 70,
+"summary": "",
+"symbols": []
+},
+{
+"path": "app/lib/pricing.ts",
+"lang": "typescript",
+"lines": 54,
+"summary": "",
+"symbols": [
+"getPricingRule",
+"getCheckoutTotal",
+"formatPrice",
+"parseDollarAmountToCents"
+],
+"imports": [
+"app/lib/types.ts"
+]
+},
+{
+"path": "redesign/app/lib/time.ts",
+"lang": "typescript",
+"lines": 69,
+"summary": "",
+"symbols": [
+"minuteIndexFromDate",
+"minuteIndexToTime",
+"minuteIndexToSlug",
+"parseMinuteSlug",
+"timeAgo",
+"formatLocalTime",
+"formatUtcDetailed"
+]
+},
+{
+"path": "redesign/app/components/SiteHeader.tsx",
+"lang": "typescript",
+"lines": 50,
+"summary": "",
+"symbols": [
+"SiteHeader"
+]
+},
+{
+"path": "redesign/worker/index.ts",
+"lang": "typescript",
+"lines": 51,
+"summary": "Cloudflare Worker entry point for the vinext-starter template.",
+"symbols": [
+"Env",
+"ExecutionContext"
+]
+},
+{
+"path": "worker/index.ts",
+"lang": "typescript",
+"lines": 51,
+"summary": "Cloudflare Worker entry point for the vinext-starter template.",
+"symbols": [
+"Env",
+"ExecutionContext"
+]
+},
+{
+"path": "app/lib/time.ts",
+"lang": "typescript",
+"lines": 60,
+"summary": "",
+"symbols": [
+"minuteIndexFromDate",
+"minuteIndexToTime",
+"minuteIndexToSlug",
+"parseMinuteSlug",
+"timeAgo",
+"formatLocalTime"
+]
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 50,
+"summary": "",
+"symbols": []
+},
+{
+"path": "redesign/app/components/BrandIcon.tsx",
+"lang": "typescript",
+"lines": 53,
+"summary": "",
+"symbols": [
+"BrandIcon",
+"BrandIconProps"
+],
+"imports": [
+"redesign/app/lib/favicon.ts"
+]
+},
+{
+"path": "app/components/BrandIcon.tsx",
+"lang": "typescript",
+"lines": 46,
+"summary": "Renders a brand favicon fetched from its website URL, walking a list of",
+"symbols": [
+"BrandIcon"
+],
+"imports": [
+"app/lib/favicon.ts"
+]
+},
+{
+"path": "redesign/app/lib/types.ts",
+"lang": "typescript",
+"lines": 48,
+"summary": "",
+"symbols": [
+"PricingType",
+"PricingRule",
+"Product",
+"OwnedMinute",
+"MinuteState",
+"ReportPayload"
+]
+},
+{
+"path": "app/lib/types.ts",
+"lang": "typescript",
+"lines": 42,
+"summary": "",
+"symbols": [
+"PricingType",
+"PricingRule",
+"Product",
+"OwnedMinute",
+"MinuteState"
+]
+},
+{
+"path": "redesign/app/components/SiteFooter.tsx",
+"lang": "typescript",
+"lines": 23,
+"summary": "",
+"symbols": [
+"SiteFooter"
+]
+},
+{
+"path": "tsconfig.json",
+"lang": "config",
+"lines": 30,
+"summary": "",
+"symbols": []
+},
+{
+"path": "app/components/SiteHeader.tsx",
+"lang": "typescript",
+"lines": 16,
+"summary": "",
+"symbols": [
+"SiteHeader"
+]
+},
+{
+"path": "redesign/db/index.ts",
+"lang": "typescript",
+"lines": 14,
+"summary": "",
+"symbols": [
+"getDb"
+],
+"imports": [
+"redesign/db/schema.ts"
+]
+},
+{
+"path": "app/components/SiteFooter.tsx",
+"lang": "typescript",
+"lines": 13,
+"summary": "",
+"symbols": [
+"SiteFooter"
+]
+},
+{
+"path": "app/globals.css",
+"lang": "css",
+"lines": 519,
+"summary": "",
+"symbols": []
+},
+{
+"path": "app/lib/favicon.ts",
+"lang": "typescript",
+"lines": 89,
+"summary": "Resolve a brand's favicon straight from the website URL the owner entered.",
+"symbols": [
+"origin",
+"displayHost",
+"faviconSources",
+"faviconUrl",
+"hslToHex",
+"readableTextColor",
+"colorFromString",
+"channel"
+]
+},
+{
+"path": "redesign/app/lib/favicon.ts",
+"lang": "typescript",
+"lines": 55,
+"summary": "Resolves safe, high-resolution favicon URLs for a brand website.",
+"symbols": [
+"getSafeOrigin",
+"displayHost",
+"faviconSources",
+"readableTextColor"
+],
+"imports": [
+"redesign/app/lib/security.ts"
+]
+},
+{
+"path": "redesign/vite.config.ts",
+"lang": "typescript",
+"lines": 70,
+"summary": "",
+"symbols": []
+},
+{
+"path": "redesign/package.json",
+"lang": "config",
+"lines": 48,
+"summary": "",
+"symbols": []
+},
+{
+"path": "redesign/tsconfig.json",
+"lang": "config",
+"lines": 28,
+"summary": "",
+"symbols": []
+},
+{
+"path": "redesign/app/lib/live-db.ts",
+"lang": "typescript",
+"lines": 80,
+"summary": "",
+"symbols": [
+"getDatabaseMinute",
+"databaseBinding",
+"Database"
+],
+"imports": [
+"redesign/app/lib/types.ts",
+"redesign/app/lib/security.ts"
+]
+},
+{
+"path": "redesign/app/lib/categories.ts",
+"lang": "typescript",
+"lines": 34,
+"summary": "",
+"symbols": [
+"CategoryOption"
+]
+},
+{
+"path": "app/lib/categories.ts",
+"lang": "typescript",
+"lines": 5,
+"summary": "",
+"symbols": []
+},
+{
+"path": "redesign/app/components/LiveHomepage.tsx",
+"lang": "typescript",
+"lines": 434,
+"summary": "",
+"symbols": [
+"sendEvent",
+"LiveHomepage",
+"tick"
+],
+"imports": [
+"redesign/app/components/LogoMark.tsx",
+"redesign/app/components/ProductVisual.tsx",
+"redesign/app/components/SiteHeader.tsx",
+"redesign/app/components/SiteFooter.tsx",
+"redesign/app/lib/pricing.ts",
+"redesign/app/lib/seed-data.ts",
+"redesign/app/lib/time.ts",
+"redesign/app/lib/types.ts"
+]
+},
+{
+"path": "app/components/LiveHomepage.tsx",
+"lang": "typescript",
+"lines": 347,
+"summary": "",
+"symbols": [
+"sendEvent",
+"LiveHomepage",
+"ClockRail",
+"OwnedTakeover",
+"FeaturedTakeover",
+"UpcomingMinutes",
+"HomeLeaderboard",
+"tick",
+"refreshOwners"
+],
+"imports": [
+"app/components/LogoMark.tsx",
+"app/components/ProductVisual.tsx",
+"app/components/SiteHeader.tsx",
+"app/lib/pricing.ts",
+"app/lib/seed-data.ts",
+"app/lib/time.ts",
+"app/lib/types.ts"
+]
+},
+{
+"path": "redesign/app/globals.css",
+"lang": "css",
+"lines": 724,
+"summary": "",
+"symbols": []
+},
+{
+"path": "app/components/LogoMark.tsx",
+"lang": "typescript",
+"lines": 42,
+"summary": "Brand favicon on the shared theme chip, with initials fallback.",
+"symbols": [
+"LogoMark",
+"move",
+"reset"
+],
+"imports": [
+"app/components/BrandIcon.tsx",
+"app/lib/types.ts"
+]
+},
+{
+"path": "redesign/app/components/LogoMark.tsx",
+"lang": "typescript",
+"lines": 21,
+"summary": "",
+"symbols": [
+"LogoMark"
+],
+"imports": [
+"redesign/app/components/BrandIcon.tsx",
+"redesign/app/lib/types.ts"
+]
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 101,
+"summary": "vinext-starter",
+"symbols": []
+},
+{
+"path": "redesign/app/components/BuyConfigurator.tsx",
+"lang": "typescript",
+"lines": 215,
+"summary": "",
+"symbols": [
+"BuyConfigurator",
+"nudgeBid",
+"beginCheckout"
+],
+"imports": [
+"redesign/app/lib/pricing.ts",
+"redesign/app/lib/time.ts"
+]
+},
+{
+"path": "eslint.config.mjs",
+"lang": "javascript",
+"lines": 42,
+"summary": "",
+"symbols": []
+},
+{
+"path": "cloudflare-env.d.ts",
+"lang": "typescript",
+"lines": 33,
+"summary": "",
+"symbols": [
+"D1PreparedStatement",
+"D1Database",
+"Fetcher",
+"R2Bucket"
+]
+},
+{
+"path": "redesign/app/components/SetupForm.tsx",
+"lang": "typescript",
+"lines": 233,
+"summary": "",
+"symbols": [
+"SetupForm",
+"updateField",
+"FormState"
+],
+"imports": [
+"redesign/app/components/BrandIcon.tsx",
+"redesign/app/lib/favicon.ts",
+"redesign/app/lib/time.ts",
+"redesign/app/lib/categories.ts"
+]
+},
+{
+"path": "next-env.d.ts",
+"lang": "typescript",
+"lines": 6,
+"summary": "NOTE: This file should not be edited",
+"symbols": []
+},
+{
+"path": "drizzle.config.ts",
+"lang": "typescript",
+"lines": 8,
+"summary": "",
+"symbols": []
+},
+{
+"path": "next.config.ts",
+"lang": "typescript",
+"lines": 8,
+"summary": "",
+"symbols": []
+},
+{
+"path": "postcss.config.mjs",
+"lang": "javascript",
+"lines": 8,
+"summary": "",
+"symbols": []
+},
+{
+"path": "redesign/app/components/LeaderboardTable.tsx",
+"lang": "typescript",
+"lines": 176,
+"summary": "",
+"symbols": [
+"LeaderboardTable",
+"SortKey"
+],
+"imports": [
+"redesign/app/components/BrandIcon.tsx",
+"redesign/app/lib/favicon.ts",
+"redesign/app/lib/pricing.ts",
+"redesign/app/lib/time.ts",
+"redesign/app/lib/types.ts",
+"redesign/app/lib/categories.ts"
+]
+},
+{
+"path": "app/components/ExploreGrid.tsx",
+"lang": "typescript",
+"lines": 144,
+"summary": "",
+"symbols": [
+"ExploreGrid",
+"HourRow",
+"tick",
+"Filter"
+],
+"imports": [
+"app/components/BrandIcon.tsx",
+"app/lib/pricing.ts",
+"app/lib/seed-data.ts",
+"app/lib/time.ts",
+"app/lib/types.ts"
+]
+},
+{
+"path": "app/components/SetupForm.tsx",
+"lang": "typescript",
+"lines": 100,
+"summary": "",
+"symbols": [
+"SetupForm",
+"updateField",
+"FormState"
+],
+"imports": [
+"app/components/BrandIcon.tsx",
+"app/lib/favicon.ts",
+"app/lib/time.ts",
+"app/lib/categories.ts"
+]
+},
+{
+"path": "redesign/app/components/ExploreGrid.tsx",
+"lang": "typescript",
+"lines": 148,
+"summary": "",
+"symbols": [
+"ExploreGrid",
+"tick",
+"Filter"
+],
+"imports": [
+"redesign/app/components/BrandIcon.tsx",
+"redesign/app/lib/pricing.ts",
+"redesign/app/lib/seed-data.ts",
+"redesign/app/lib/time.ts",
+"redesign/app/lib/types.ts"
+]
+},
+{
+"path": "redesign/db/schema.ts",
+"lang": "typescript",
+"lines": 131,
+"summary": "",
+"symbols": []
+},
+{
+"path": "app/components/BuyConfigurator.tsx",
+"lang": "typescript",
+"lines": 110,
+"summary": "",
+"symbols": [
+"BuyConfigurator",
+"nudgeBid",
+"beginCheckout"
+],
+"imports": [
+"app/lib/pricing.ts",
+"app/lib/time.ts"
+]
+},
+{
+"path": "db/schema.ts",
+"lang": "typescript",
+"lines": 115,
+"summary": "",
+"symbols": []
+},
+{
+"path": "app/components/LeaderboardTable.tsx",
+"lang": "typescript",
+"lines": 108,
+"summary": "",
+"symbols": [
+"LeaderboardTable",
+"SortKey"
+],
+"imports": [
+"app/components/BrandIcon.tsx",
+"app/lib/favicon.ts",
+"app/lib/pricing.ts",
+"app/lib/time.ts",
+"app/lib/types.ts",
+"app/lib/categories.ts"
+]
+},
+{
+"path": "app/lib/dodo.ts",
+"lang": "typescript",
+"lines": 100,
+"summary": "",
+"symbols": [
+"apiBase",
+"fetchDodo",
+"isDynamicProduct",
+"getOrCreateDynamicProduct",
+"dodoCheckoutBase",
+"DodoEnvironment",
+"DodoProduct"
+]
+},
+{
+"path": "redesign/app/lib/dodo.ts",
+"lang": "typescript",
+"lines": 100,
+"summary": "",
+"symbols": [
+"apiBase",
+"fetchDodo",
+"isDynamicProduct",
+"getOrCreateDynamicProduct",
+"dodoCheckoutBase",
+"DodoEnvironment",
+"DodoProduct"
+]
+},
+{
+"path": "redesign/app/components/ProductVisual.tsx",
+"lang": "typescript",
+"lines": 73,
+"summary": "",
+"symbols": [
+"ProductVisual"
+],
+"imports": [
+"redesign/app/lib/types.ts",
+"redesign/app/components/BrandIcon.tsx"
+]
+},
+{
+"path": "app/components/ProductVisual.tsx",
+"lang": "typescript",
+"lines": 27,
+"summary": "",
+"symbols": [
+"ProductVisual"
+],
+"imports": [
+"app/lib/types.ts",
+"app/components/BrandIcon.tsx"
+]
+},
+{
+"path": "app/components/MinuteCountdown.tsx",
+"lang": "typescript",
+"lines": 26,
+"summary": "",
+"symbols": [
+"MinuteCountdown",
+"tick"
+],
+"imports": [
+"app/lib/time.ts"
+]
+},
+{
+"path": "redesign/app/api/checkout/route.ts",
+"lang": "typescript",
+"lines": 208,
+"summary": "",
+"symbols": [
+"validSingleMinuteSelection",
+"planCheckout",
+"POST",
+"CheckoutPlan"
+],
+"imports": [
+"redesign/app/lib/dodo.ts",
+"redesign/app/lib/pricing.ts",
+"redesign/app/lib/seed-data.ts",
+"redesign/app/lib/live-db.ts",
+"redesign/app/lib/time.ts",
+"redesign/app/lib/security.ts"
+]
+},
+{
+"path": "app/api/checkout/route.ts",
+"lang": "typescript",
+"lines": 158,
+"summary": "",
+"symbols": [
+"validSingleMinuteSelection",
+"planCheckout",
+"POST",
+"CheckoutPlan"
+],
+"imports": [
+"app/lib/dodo.ts",
+"app/lib/pricing.ts",
+"app/lib/seed-data.ts",
+"app/lib/live-db.ts",
+"app/lib/time.ts"
+]
+},
+{
+"path": "redesign/app/api/webhooks/dodo/route.ts",
+"lang": "typescript",
+"lines": 177,
+"summary": "",
+"symbols": [
+"timingSafeEqual",
+"base64ToBytes",
+"bytesToBase64",
+"verifySignature",
+"POST"
+]
+},
+{
+"path": "redesign/app/admin/page.tsx",
+"lang": "typescript",
+"lines": 160,
+"summary": "",
+"symbols": [
+"AdminPage",
+"loadData",
+"handleReportAction"
+],
+"imports": [
+"redesign/app/components/SiteFooter.tsx",
+"redesign/app/components/SiteHeader.tsx",
+"redesign/app/lib/time.ts"
+]
+},
+{
+"path": "redesign/app/minute/[slug]/page.tsx",
+"lang": "typescript",
+"lines": 160,
+"summary": "",
+"symbols": [
+"generateMetadata",
+"MinutePage",
+"PageProps"
+],
+"imports": [
+"redesign/app/components/BrandIcon.tsx",
+"redesign/app/components/LogoMark.tsx",
+"redesign/app/components/SiteFooter.tsx",
+"redesign/app/components/SiteHeader.tsx",
+"redesign/app/lib/favicon.ts",
+"redesign/app/lib/pricing.ts",
+"redesign/app/lib/seed-data.ts",
+"redesign/app/lib/live-db.ts",
+"redesign/app/lib/time.ts"
+]
+},
+{
+"path": "app/api/listings/route.ts",
+"lang": "typescript",
+"lines": 84,
+"summary": "",
+"symbols": [
+"clean",
+"slugify",
+"confirmReservationForTest",
+"POST"
+],
+"imports": [
+"app/lib/categories.ts",
+"app/lib/pricing.ts"
+]
+},
+{
+"path": "app/api/webhooks/dodo/route.ts",
+"lang": "typescript",
+"lines": 120,
+"summary": "",
+"symbols": [
+"timingSafeEqual",
+"base64ToBytes",
+"bytesToBase64",
+"verifySignature",
+"POST"
+]
+},
+{
+"path": "redesign/app/report/page.tsx",
+"lang": "typescript",
+"lines": 152,
+"summary": "",
+"symbols": [
+"ReportPage",
+"parseTimeToIndex",
+"handleSubmit"
+],
+"imports": [
+"redesign/app/components/SiteFooter.tsx",
+"redesign/app/components/SiteHeader.tsx"
+]
+},
+{
+"path": "app/minute/[slug]/page.tsx",
+"lang": "typescript",
+"lines": 105,
+"summary": "",
+"symbols": [
+"generateMetadata",
+"MinutePage",
+"PageProps"
+],
+"imports": [
+"app/components/BrandIcon.tsx",
+"app/components/LogoMark.tsx",
+"app/components/SiteFooter.tsx",
+"app/components/SiteHeader.tsx",
+"app/components/MinuteCountdown.tsx",
+"app/lib/favicon.ts",
+"app/lib/pricing.ts",
+"app/lib/seed-data.ts",
+"app/lib/live-db.ts",
+"app/lib/time.ts"
+]
+},
+{
+"path": "redesign/app/api/listings/route.ts",
+"lang": "typescript",
+"lines": 103,
+"summary": "",
+"symbols": [
+"slugify",
+"POST"
+],
+"imports": [
+"redesign/app/lib/categories.ts",
+"redesign/app/lib/security.ts"
+]
+},
+{
+"path": "drizzle/0000_hesitant_thing.sql",
+"lang": "sql",
+"lines": 108,
+"summary": "",
+"symbols": []
+},
+{
+"path": "redesign/app/how-it-works/page.tsx",
+"lang": "typescript",
+"lines": 66,
+"summary": "",
+"symbols": [
+"HowItWorksPage"
+],
+"imports": [
+"redesign/app/components/SiteFooter.tsx",
+"redesign/app/components/SiteHeader.tsx"
+]
+},
+{
+"path": "redesign/app/api/admin/route.ts",
+"lang": "typescript",
+"lines": 82,
+"summary": "",
+"symbols": [
+"verifyAdminAccess",
+"GET",
+"POST"
+],
+"imports": [
+"redesign/app/lib/security.ts"
+]
+},
+{
+"path": "redesign/app/terms/page.tsx",
+"lang": "typescript",
+"lines": 59,
+"summary": "",
+"symbols": [
+"TermsPage"
+],
+"imports": [
+"redesign/app/components/SiteFooter.tsx",
+"redesign/app/components/SiteHeader.tsx"
+]
+},
+{
+"path": "redesign/app/api/reports/route.ts",
+"lang": "typescript",
+"lines": 74,
+"summary": "",
+"symbols": [
+"POST"
+],
+"imports": [
+"redesign/app/lib/security.ts"
+]
+},
+{
+"path": "app/chatgpt-auth.ts",
+"lang": "typescript",
+"lines": 91,
+"summary": "",
+"symbols": [
+"getChatGPTUser",
+"requireChatGPTUser",
+"chatGPTSignInPath",
+"chatGPTSignOutPath",
+"safeRelativeReturnPath",
+"isReservedAuthPath",
+"safeDecodeURIComponent",
+"ChatGPTUser"
+]
+},
+{
+"path": "redesign/app/api/live-state/route.ts",
+"lang": "typescript",
+"lines": 71,
+"summary": "",
+"symbols": [
+"GET"
+],
+"imports": [
+"redesign/app/lib/security.ts"
+]
+},
+{
+"path": "redesign/app/api/events/route.ts",
+"lang": "typescript",
+"lines": 76,
+"summary": "",
+"symbols": [
+"POST"
+],
+"imports": [
+"redesign/app/lib/security.ts"
+]
+},
+{
+"path": "redesign/app/api/brand-color/route.ts",
+"lang": "typescript",
+"lines": 74,
+"summary": "",
+"symbols": [
+"normalizeHex",
+"extractThemeColor",
+"GET"
+],
+"imports": [
+"redesign/app/lib/security.ts"
+]
+},
+{
+"path": "app/api/brand-color/route.ts",
+"lang": "typescript",
+"lines": 70,
+"summary": "Detects a website's brand/theme color so owners don't have to pick one by",
+"symbols": [
+"normalizeHex",
+"extractThemeColor",
+"isBlockedHost",
+"GET"
+]
+},
+{
+"path": "redesign/app/leaderboard/page.tsx",
+"lang": "typescript",
+"lines": 53,
+"summary": "",
+"symbols": [
+"LeaderboardPage"
+],
+"imports": [
+"redesign/app/components/LeaderboardTable.tsx",
+"redesign/app/components/SiteFooter.tsx",
+"redesign/app/components/SiteHeader.tsx",
+"redesign/app/lib/pricing.ts",
+"redesign/app/lib/seed-data.ts"
+]
+},
+{
+"path": "redesign/app/explore/page.tsx",
+"lang": "typescript",
+"lines": 49,
+"summary": "",
+"symbols": [
+"ExplorePage"
+],
+"imports": [
+"redesign/app/components/ExploreGrid.tsx",
+"redesign/app/components/SiteFooter.tsx",
+"redesign/app/components/SiteHeader.tsx",
+"redesign/app/lib/seed-data.ts"
+]
+},
+{
+"path": "redesign/README.md",
+"lang": "doc",
+"lines": 29,
+"summary": "Buy1Minute (Redesigned & Hardened)",
+"symbols": []
+},
+{
+"path": "app/api/live-state/route.ts",
+"lang": "typescript",
+"lines": 46,
+"summary": "",
+"symbols": [
+"GET"
+]
+},
+{
+"path": "redesign/app/buy/[slug]/page.tsx",
+"lang": "typescript",
+"lines": 50,
+"summary": "",
+"symbols": [
+"BuyPage",
+"PageProps"
+],
+"imports": [
+"redesign/app/components/BuyConfigurator.tsx",
+"redesign/app/components/SiteFooter.tsx",
+"redesign/app/components/SiteHeader.tsx",
+"redesign/app/lib/seed-data.ts",
+"redesign/app/lib/live-db.ts",
+"redesign/app/lib/time.ts"
+]
+},
+{
+"path": "scripts/migrate-local.mjs",
+"lang": "javascript",
+"lines": 41,
+"summary": "Applies the drizzle SQL migrations to the local miniflare D1 database so the",
+"symbols": []
+},
+{
+"path": "app/buy/[slug]/page.tsx",
+"lang": "typescript",
+"lines": 34,
+"summary": "",
+"symbols": [
+"BuyPage",
+"PageProps"
+],
+"imports": [
+"app/components/BuyConfigurator.tsx",
+"app/components/SiteFooter.tsx",
+"app/components/SiteHeader.tsx",
+"app/lib/seed-data.ts",
+"app/lib/live-db.ts",
+"app/lib/time.ts"
+]
+},
+{
+"path": "app/layout.tsx",
+"lang": "typescript",
+"lines": 53,
+"summary": "",
+"symbols": [
+"RootLayout"
+],
+"imports": [
+"app/globals.css"
+]
+},
+{
+"path": "app/leaderboard/page.tsx",
+"lang": "typescript",
+"lines": 33,
+"summary": "",
+"symbols": [
+"LeaderboardPage"
+],
+"imports": [
+"app/components/LeaderboardTable.tsx",
+"app/components/SiteFooter.tsx",
+"app/components/SiteHeader.tsx",
+"app/lib/pricing.ts",
+"app/lib/live-db.ts"
+]
+},
+{
+"path": "app/api/events/route.ts",
+"lang": "typescript",
+"lines": 31,
+"summary": "",
+"symbols": [
+"POST"
+]
+},
+{
+"path": "app/how-it-works/page.tsx",
+"lang": "typescript",
+"lines": 23,
+"summary": "",
+"symbols": [
+"HowItWorksPage"
+],
+"imports": [
+"app/components/SiteFooter.tsx",
+"app/components/SiteHeader.tsx"
+]
+},
+{
+"path": "app/admin/page.tsx",
+"lang": "typescript",
+"lines": 12,
+"summary": "",
+"symbols": [
+"AdminPage"
+],
+"imports": [
+"app/components/SiteFooter.tsx",
+"app/components/SiteHeader.tsx",
+"app/lib/seed-data.ts",
+"app/lib/time.ts"
+]
+},
+{
+"path": "app/explore/page.tsx",
+"lang": "typescript",
+"lines": 33,
+"summary": "",
+"symbols": [
+"ExplorePage"
+],
+"imports": [
+"app/components/ExploreGrid.tsx",
+"app/components/SiteFooter.tsx",
+"app/components/SiteHeader.tsx",
+"app/lib/seed-data.ts",
+"app/lib/live-db.ts"
+]
+},
+{
+"path": "app/report/page.tsx",
+"lang": "typescript",
+"lines": 10,
+"summary": "",
+"symbols": [
+"ReportPage"
+],
+"imports": [
+"app/components/SiteFooter.tsx",
+"app/components/SiteHeader.tsx"
+]
+},
+{
+"path": "redesign/app/layout.tsx",
+"lang": "typescript",
+"lines": 41,
+"summary": "",
+"symbols": [
+"RootLayout"
+],
+"imports": [
+"redesign/app/globals.css"
+]
+},
+{
+"path": "app/terms/page.tsx",
+"lang": "typescript",
+"lines": 10,
+"summary": "",
+"symbols": [
+"TermsPage"
+],
+"imports": [
+"app/components/SiteFooter.tsx",
+"app/components/SiteHeader.tsx"
+]
+},
+{
+"path": "redesign/app/setup/[slug]/page.tsx",
+"lang": "typescript",
+"lines": 31,
+"summary": "",
+"symbols": [
+"SetupPage",
+"PageProps"
+],
+"imports": [
+"redesign/app/components/SetupForm.tsx",
+"redesign/app/components/SiteFooter.tsx",
+"redesign/app/components/SiteHeader.tsx",
+"redesign/app/lib/time.ts"
+]
+},
+{
+"path": "app/setup/[slug]/page.tsx",
+"lang": "typescript",
+"lines": 22,
+"summary": "",
+"symbols": [
+"SetupPage",
+"PageProps"
+],
+"imports": [
+"app/components/SetupForm.tsx",
+"app/components/SiteFooter.tsx",
+"app/components/SiteHeader.tsx",
+"app/lib/time.ts"
+]
+},
+{
+"path": "app/page.tsx",
+"lang": "typescript",
+"lines": 12,
+"summary": "",
+"symbols": [
+"Home"
+],
+"imports": [
+"app/components/LiveHomepage.tsx"
+]
+},
+{
+"path": "redesign/app/page.tsx",
+"lang": "typescript",
+"lines": 12,
+"summary": "",
+"symbols": [
+"Home"
+],
+"imports": [
+"redesign/app/components/LiveHomepage.tsx"
+]
+},
+{
+"path": "drizzle/0002_burly_scrambler.sql",
+"lang": "sql",
+"lines": 8,
+"summary": "",
+"symbols": []
+},
+{
+"path": "drizzle/0001_complex_silhouette.sql",
+"lang": "sql",
+"lines": 3,
+"summary": "",
+"symbols": []
+},
+{
+"path": "redesign/next-env.d.ts",
+"lang": "typescript",
+"lines": 6,
+"summary": "NOTE: This file should not be edited",
+"symbols": []
+},
+{
+"path": "redesign/drizzle.config.ts",
+"lang": "typescript",
+"lines": 8,
+"summary": "",
+"symbols": []
+},
+{
+"path": "drizzle/0003_friendly_listing.sql",
+"lang": "sql",
+"lines": 3,
+"summary": "",
+"symbols": []
+},
+{
+"path": "redesign/postcss.config.mjs",
+"lang": "javascript",
+"lines": 8,
+"summary": "",
+"symbols": []
+},
+{
+"path": "drizzle/0004_product_category.sql",
+"lang": "sql",
+"lines": 2,
+"summary": "",
+"symbols": []
+},
+{
+"path": "examples/d1/db/schema.ts",
+"lang": "typescript",
+"lines": 10,
+"summary": "",
+"symbols": []
+},
+{
+"path": "examples/d1/app/api/notes/route.ts",
+"lang": "typescript",
+"lines": 59,
+"summary": "",
+"symbols": [
+"toRouteErrorMessage",
+"GET",
+"POST"
+],
+"imports": [
+"db/index.ts",
+"examples/d1/db/schema.ts"
+]
+},
+{
+"path": "tests/rendered-html.test.mjs",
+"lang": "javascript",
+"lines": 42,
+"summary": "",
+"symbols": [],
+"imports": [
+"app/lib/pricing.ts"
+]
+}
+]
+}

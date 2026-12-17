@@ -9,7 +9,8 @@ remote: "https://github.com/wenayy/PredictionModel-by-fastapi"
 last_commit: "2026-04-11"
 fingerprint: "821b19bd97cf33d5"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:43"
+indexed_at: "2026-12-17T23:16:17"
+tags: ["project", "type/data", "status/paused", "stack/python", "stack/jupyter"]
 ---
 
 # Integrated Healthcare Management System
@@ -17,6 +18,10 @@ indexed_at: "2026-12-17T23:04:43"
 > A comprehensive healthcare solution with insurance premium prediction and patient management.
 
 **Type:** Data, ML and finance · **Status:** paused · **Repo:** https://github.com/wenayy/PredictionModel-by-fastapi · **Last commit:** 2026-04-11
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Data- ML and finance]] · [[Tech - python]] · [[Tech - jupyter]] · code map: [[code/predictionmodel-by-fastapi|predictionmodel-by-fastapi code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

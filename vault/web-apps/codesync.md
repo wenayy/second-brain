@@ -11,7 +11,8 @@ last_commit: "2025-07-18"
 related: ["outbid-2", "reimburser", "upskillr", "warmaps"]
 fingerprint: "9b09701cf81b276c"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:41"
+indexed_at: "2026-12-17T23:16:15"
+tags: ["project", "type/web-app", "status/paused", "stack/next-js", "stack/react", "stack/tailwind", "stack/typescript", "stack/javascript", "topic/interviews"]
 ---
 
 # CodeSync
@@ -19,6 +20,10 @@ indexed_at: "2026-12-17T23:04:41"
 > ✨ Video Calling Interview Platform ✨ - 🚀 Tech stack: Next.js & TypeScript, Stream, Convex, Clerk - 🎥 Video Calls - 🖥️ Screen Sharing - 🎬 Screen Recording - 🔒 Authentication & Authorization - 💻 Server
 
 **Type:** Web apps · **Status:** paused · **Repo:** https://github.com/wenayy/CodeSync · **Last commit:** 2025-07-18
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Web apps]] · [[Tech - next.js]] · [[Tech - react]] · [[Tech - tailwind]] · [[Tech - typescript]] · [[Tech - javascript]] · [[Topic - interviews]] · code map: [[code/codesync|codesync code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

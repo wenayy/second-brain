@@ -9,7 +9,8 @@ remote: "https://github.com/wenayy/eslint_Docker"
 last_commit: "2025-08-19"
 fingerprint: "58b7b032dabc43ef"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:41"
+indexed_at: "2026-12-17T23:16:15"
+tags: ["project", "type/backend", "status/paused", "stack/typescript", "stack/javascript"]
 ---
 
 # eslint_Docker
@@ -17,6 +18,10 @@ indexed_at: "2026-12-17T23:04:41"
 > eslintDocker (typescript, javascript, css, html project).
 
 **Type:** Backend, infra and DevOps · **Status:** paused · **Repo:** https://github.com/wenayy/eslint_Docker · **Last commit:** 2025-08-19
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Backend- infra and DevOps]] · [[Tech - typescript]] · [[Tech - javascript]] · code map: [[code/eslint-docker|eslint-docker code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

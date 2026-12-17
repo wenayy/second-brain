@@ -9,7 +9,8 @@ last_commit: "2026-04-24"
 related: ["agora-trading-floor", "groupmeal"]
 fingerprint: "1a9483c57a93ddd1"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:44"
+indexed_at: "2026-12-17T23:16:18"
+tags: ["project", "type/ai-agent", "status/paused", "topic/mcp", "topic/swiggy-food"]
 ---
 
 # Broke Student Optimizer
@@ -17,6 +18,10 @@ indexed_at: "2026-12-17T23:04:44"
 > A budget-aware food ordering agent built on Swiggy's MCP APIs — designed by a college student, for college students.
 
 **Type:** AI, agents and RAG · **Status:** paused · **Repo:** https://github.com/wenayy/swiggy-broke-student · **Last commit:** 2026-04-24
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - AI- agents and RAG]] · [[Topic - MCP]] · [[Topic - Swiggy - food]] · code map: [[code/swiggy-broke-student|swiggy-broke-student code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

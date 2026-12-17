@@ -1,0 +1,963 @@
+{
+"file_count": 91,
+"raw_tokens": 92187,
+"files": [
+{
+"path": "android/app/src/main/java/in/reimburser/capture/App.kt",
+"lang": "kotlin",
+"lines": 34,
+"summary": "Runs when the app process starts: sets up the notification channel and",
+"symbols": [
+"App"
+]
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 34,
+"summary": "",
+"symbols": []
+},
+{
+"path": "tsconfig.json",
+"lang": "config",
+"lines": 35,
+"summary": "",
+"symbols": []
+},
+{
+"path": "lib/types.ts",
+"lang": "typescript",
+"lines": 142,
+"summary": "",
+"symbols": [
+"PaymentMethodType",
+"PaymentMethod",
+"ExpenseStatus",
+"Expense",
+"ReimbursementStatus",
+"Reimbursement",
+"Creator",
+"PublicSupport",
+"PublicExpense",
+"PublicCreator",
+"ExpenseTemplate",
+"Database"
+]
+},
+{
+"path": "components/ReimburseModal.tsx",
+"lang": "typescript",
+"lines": 548,
+"summary": "",
+"symbols": [
+"ReimburseModal",
+"copy",
+"pickProof",
+"markPaid"
+]
+},
+{
+"path": "lib/merchants.ts",
+"lang": "typescript",
+"lines": 209,
+"summary": "",
+"symbols": [
+"resolveMerchant",
+"logoUrl",
+"MerchantInfo"
+]
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 97,
+"summary": "Reimburser — MVP",
+"symbols": []
+},
+{
+"path": "components/dashboard/ExpenseManager.tsx",
+"lang": "typescript",
+"lines": 643,
+"summary": "",
+"symbols": [
+"ExpenseManager",
+"TemplateChip",
+"ExpenseRow",
+"IconBtn",
+"Modal",
+"AddExpenseModal",
+"onPhotoPicked",
+"EditExpenseModal",
+"onEditPhotoPicked",
+"act",
+"Tab"
+]
+},
+{
+"path": "components/MerchantLogo.tsx",
+"lang": "typescript",
+"lines": 60,
+"summary": "",
+"symbols": [
+"MerchantLogo"
+]
+},
+{
+"path": "components/Reveal.tsx",
+"lang": "typescript",
+"lines": 47,
+"summary": "Fades + lifts children in when they scroll into view (once).",
+"symbols": [
+"Reveal"
+]
+},
+{
+"path": "lib/store.ts",
+"lang": "typescript",
+"lines": 302,
+"summary": "Lazy init so `next build` doesn't crash before DATABASE_URL is provisioned.",
+"symbols": [
+"sql",
+"uid",
+"getCreatorByUsername",
+"getCreatorByAuthId",
+"getCreatorById",
+"getCreatorByDeviceKey",
+"getCreatorByMobileToken",
+"listCreators",
+"usernameTaken",
+"saveCreator",
+"updateCreator",
+"listExpenses",
+"listPublishedExpenses",
+"getExpense"
+],
+"imports": [
+"lib/types.ts"
+]
+},
+{
+"path": "components/dashboard/SettingsPanel.tsx",
+"lang": "typescript",
+"lines": 544,
+"summary": "",
+"symbols": [
+"SettingsPanel",
+"copyLink",
+"UsernameForm",
+"AddMethodForm",
+"ProfileCard",
+"handleRemovePhoto",
+"PrefRow",
+"Toggle"
+]
+},
+{
+"path": "next.config.ts",
+"lang": "typescript",
+"lines": 46,
+"summary": "",
+"symbols": []
+},
+{
+"path": "auth.ts",
+"lang": "typescript",
+"lines": 34,
+"summary": "JWT sessions, no database adapter: the creators table is our only user",
+"symbols": [
+"Session"
+]
+},
+{
+"path": "app/actions.ts",
+"lang": "typescript",
+"lines": 543,
+"summary": "",
+"symbols": [
+"revalidateAll",
+"requireCreator",
+"addExpense",
+"useTemplate",
+"deleteTemplate",
+"setExpenseStatus",
+"updateExpense",
+"deleteExpense",
+"rateLimited",
+"rateLimitReached",
+"sanitizeLink",
+"precheckSubmit",
+"submitReimbursement",
+"setReimbursementStatus"
+]
+},
+{
+"path": "components/PublicExpenseCard.tsx",
+"lang": "typescript",
+"lines": 210,
+"summary": "",
+"symbols": [
+"PublicExpenseCard"
+],
+"imports": [
+"components/MerchantLogo.tsx",
+"components/ui.tsx",
+"components/ReimburseModal.tsx"
+]
+},
+{
+"path": "eslint.config.mjs",
+"lang": "javascript",
+"lines": 19,
+"summary": "",
+"symbols": []
+},
+{
+"path": "AGENTS.md",
+"lang": "doc",
+"lines": 6,
+"summary": "",
+"symbols": []
+},
+{
+"path": "postcss.config.mjs",
+"lang": "javascript",
+"lines": 8,
+"summary": "",
+"symbols": []
+},
+{
+"path": "CLAUDE.md",
+"lang": "doc",
+"lines": 2,
+"summary": "",
+"symbols": []
+},
+{
+"path": "components/Leaderboard.tsx",
+"lang": "typescript",
+"lines": 103,
+"summary": "",
+"symbols": [
+"topFor",
+"Leaderboard",
+"LeaderboardEntry",
+"Period"
+]
+},
+{
+"path": "app/page.tsx",
+"lang": "typescript",
+"lines": 296,
+"summary": "",
+"symbols": [
+"Landing"
+]
+},
+{
+"path": "app/globals.css",
+"lang": "css",
+"lines": 159,
+"summary": "",
+"symbols": []
+},
+{
+"path": "components/ExpenseFeed.tsx",
+"lang": "typescript",
+"lines": 86,
+"summary": "",
+"symbols": [
+"dayLabel",
+"ExpenseFeed"
+],
+"imports": [
+"components/PublicExpenseCard.tsx",
+"components/Reveal.tsx"
+]
+},
+{
+"path": "components/ui.tsx",
+"lang": "typescript",
+"lines": 57,
+"summary": "",
+"symbols": [
+"Card",
+"ProgressBar",
+"StatusPill",
+"StatusBadge"
+]
+},
+{
+"path": "components/auth/OAuthButtons.tsx",
+"lang": "typescript",
+"lines": 51,
+"summary": "",
+"symbols": [
+"GoogleIcon",
+"XIcon",
+"OAuthButtons"
+]
+},
+{
+"path": "components/auth/OnboardingWizard.tsx",
+"lang": "typescript",
+"lines": 292,
+"summary": "",
+"symbols": [
+"OnboardingWizard",
+"isComplete",
+"setField"
+]
+},
+{
+"path": "components/dashboard/ReimbursementList.tsx",
+"lang": "typescript",
+"lines": 286,
+"summary": "",
+"symbols": [
+"ReimbursementList",
+"ProofImage",
+"GiftCode",
+"Row",
+"filtered",
+"RTab"
+]
+},
+{
+"path": "app/[username]/page.tsx",
+"lang": "typescript",
+"lines": 231,
+"summary": "",
+"symbols": [
+"PublicPage"
+]
+},
+{
+"path": "components/dashboard/DashboardNav.tsx",
+"lang": "typescript",
+"lines": 214,
+"summary": "",
+"symbols": [
+"DashboardNav",
+"sharePage",
+"badgeCount"
+]
+},
+{
+"path": "scripts/db-setup.mjs",
+"lang": "javascript",
+"lines": 176,
+"summary": "One-time database setup: creates the schema and seeds the /riya demo page",
+"symbols": [
+"hoursAgo",
+"mk"
+]
+},
+{
+"path": "lib/bank-alert.ts",
+"lang": "typescript",
+"lines": 184,
+"summary": "Turns a raw bank/UPI debit alert into a clean, human-readable expense —",
+"symbols": [
+"upiAppLogo",
+"classifyRecipient",
+"parseBankAlert",
+"titleCase",
+"formatInr",
+"ParsedAlert",
+"Recipient"
+],
+"imports": [
+"lib/merchants.ts"
+]
+},
+{
+"path": "components/FeedbackForm.tsx",
+"lang": "typescript",
+"lines": 203,
+"summary": "",
+"symbols": [
+"emailOwner",
+"FeedbackForm",
+"onShotPicked",
+"handleSubmit"
+]
+},
+{
+"path": "lib/payments.ts",
+"lang": "typescript",
+"lines": 184,
+"summary": "",
+"symbols": [
+"composeMethod",
+"giftCodeWarning",
+"pendingAllowance",
+"minContribution",
+"approxUsd",
+"upiDeepLink",
+"PaymentField"
+],
+"imports": [
+"lib/types.ts"
+]
+},
+{
+"path": "app/dashboard/page.tsx",
+"lang": "typescript",
+"lines": 157,
+"summary": "",
+"symbols": [
+"Overview"
+]
+},
+{
+"path": "app/terms/page.tsx",
+"lang": "typescript",
+"lines": 122,
+"summary": "",
+"symbols": [
+"Terms"
+]
+},
+{
+"path": "app/privacy/page.tsx",
+"lang": "typescript",
+"lines": 109,
+"summary": "",
+"symbols": [
+"Privacy"
+]
+},
+{
+"path": "components/dashboard/InstallAppCard.tsx",
+"lang": "typescript",
+"lines": 112,
+"summary": "",
+"symbols": [
+"InstallAppCard",
+"onPrompt",
+"onInstalled",
+"BeforeInstallPromptEvent"
+]
+},
+{
+"path": "app/auth/actions.ts",
+"lang": "typescript",
+"lines": 109,
+"summary": "",
+"symbols": [
+"logout",
+"completeOnboarding",
+"AuthState"
+]
+},
+{
+"path": "components/HeroPreview.tsx",
+"lang": "typescript",
+"lines": 85,
+"summary": "Static, pixel-real mock of the product for the landing hero — same visual",
+"symbols": [
+"HeroPreview"
+],
+"imports": [
+"components/MerchantLogo.tsx",
+"components/Reveal.tsx"
+]
+},
+{
+"path": "app/dashboard/admin/page.tsx",
+"lang": "typescript",
+"lines": 102,
+"summary": "",
+"symbols": [
+"AdminStats",
+"signedUpSince"
+]
+},
+{
+"path": "components/auth/AuthScreen.tsx",
+"lang": "typescript",
+"lines": 104,
+"summary": "",
+"symbols": [
+"AuthScreen"
+],
+"imports": [
+"components/auth/OAuthButtons.tsx"
+]
+},
+{
+"path": "app/api/device/expenses/route.ts",
+"lang": "typescript",
+"lines": 89,
+"summary": "",
+"symbols": [
+"POST"
+]
+},
+{
+"path": "android/app/src/main/java/in/reimburser/capture/PairActivity.kt",
+"lang": "kotlin",
+"lines": 77,
+"summary": "Catches reimburser://pair?key=… from the site's \"Connect this phone\" page.",
+"symbols": [
+"PairActivity"
+]
+},
+{
+"path": "app/refunds/page.tsx",
+"lang": "typescript",
+"lines": 71,
+"summary": "",
+"symbols": [
+"Refunds"
+]
+},
+{
+"path": "components/dashboard/MonthChart.tsx",
+"lang": "typescript",
+"lines": 84,
+"summary": "",
+"symbols": [
+"MonthChart",
+"MonthPoint"
+]
+},
+{
+"path": "android/app/src/main/java/in/reimburser/capture/BankAlertListener.kt",
+"lang": "kotlin",
+"lines": 65,
+"summary": "Watches incoming notifications for bank/UPI debit alerts and forwards",
+"symbols": [
+"BankAlertListener"
+]
+},
+{
+"path": "app/api/mobile/expenses/route.ts",
+"lang": "typescript",
+"lines": 84,
+"summary": "",
+"symbols": [
+"GET",
+"POST"
+]
+},
+{
+"path": "components/ConnectPhone.tsx",
+"lang": "typescript",
+"lines": 69,
+"summary": "One-tap: generate a capture key and hand it to the native app via the",
+"symbols": [
+"ConnectPhone",
+"connect"
+]
+},
+{
+"path": "lib/ai.ts",
+"lang": "typescript",
+"lines": 83,
+"summary": "AI description generator.",
+"symbols": [
+"daypartOf",
+"generateDescription",
+"Ctx"
+]
+},
+{
+"path": "app/about/page.tsx",
+"lang": "typescript",
+"lines": 63,
+"summary": "",
+"symbols": [
+"About",
+"for"
+]
+},
+{
+"path": "components/Faq.tsx",
+"lang": "typescript",
+"lines": 75,
+"summary": "",
+"symbols": [
+"Faq",
+"FaqItem"
+]
+},
+{
+"path": "lib/mobile-auth.ts",
+"lang": "typescript",
+"lines": 66,
+"summary": "Verifies a Google ID token (from native Sign-In) and returns its claims.",
+"symbols": [
+"verifyGoogleIdToken",
+"issueMobileToken",
+"creatorFromBearer",
+"loginWithGoogle"
+]
+},
+{
+"path": "components/Logo.tsx",
+"lang": "typescript",
+"lines": 83,
+"summary": "Receipt + heart inside a progress arc — the product in one mark.",
+"symbols": [
+"LogoMark",
+"Logo"
+]
+},
+{
+"path": "android/app/src/main/java/in/reimburser/capture/Notifications.kt",
+"lang": "kotlin",
+"lines": 58,
+"summary": "The \"N payments to review\" notification — its count also drives the app's",
+"symbols": [
+"Notifications",
+"createChannel",
+"showPending"
+]
+},
+{
+"path": "components/PublicPageTabs.tsx",
+"lang": "typescript",
+"lines": 72,
+"summary": "",
+"symbols": [
+"PublicPageTabs"
+],
+"imports": [
+"components/ExpenseFeed.tsx",
+"components/Leaderboard.tsx"
+]
+},
+{
+"path": "app/pricing/page.tsx",
+"lang": "typescript",
+"lines": 54,
+"summary": "",
+"symbols": [
+"Pricing"
+]
+},
+{
+"path": "app/api/mobile/expenses/[id]/route.ts",
+"lang": "typescript",
+"lines": 61,
+"summary": "",
+"symbols": [
+"PATCH",
+"DELETE"
+]
+},
+{
+"path": "components/LegalPage.tsx",
+"lang": "typescript",
+"lines": 50,
+"summary": "Shared shell for the legal/compliance pages (/terms, /privacy, /refunds,",
+"symbols": [
+"LegalPage"
+]
+},
+{
+"path": "android/app/src/main/java/in/reimburser/capture/TransactionParser.kt",
+"lang": "kotlin",
+"lines": 49,
+"summary": "Parses Indian bank/UPI debit alerts out of notification text.",
+"symbols": [
+"TransactionParser",
+"ParsedTxn",
+"parse"
+]
+},
+{
+"path": "scripts/db-copy-region.mjs",
+"lang": "javascript",
+"lines": 45,
+"summary": "One-off: copy all rows from the old US database (DATABASE_URL) to the new",
+"symbols": []
+},
+{
+"path": "android/app/src/main/java/in/reimburser/capture/Uploader.kt",
+"lang": "kotlin",
+"lines": 46,
+"summary": "Posts parsed transactions to the Reimburser capture API using the key from",
+"symbols": [
+"Uploader",
+"prefs",
+"send"
+]
+},
+{
+"path": "lib/use-swipe-tabs.ts",
+"lang": "typescript",
+"lines": 48,
+"summary": "Thumb-swipe between tabs. Spread the returned handlers on the swipe area",
+"symbols": [
+"useSwipeTabs",
+"reset"
+]
+},
+{
+"path": "app/contact/page.tsx",
+"lang": "typescript",
+"lines": 56,
+"summary": "",
+"symbols": [
+"Contact"
+]
+},
+{
+"path": "app/help/page.tsx",
+"lang": "typescript",
+"lines": 45,
+"summary": "",
+"symbols": [
+"HelpPage"
+]
+},
+{
+"path": "android/app/src/main/java/in/reimburser/capture/PendingWorker.kt",
+"lang": "kotlin",
+"lines": 38,
+"summary": "Polls the server for the creator's pending-verification count and updates",
+"symbols": [
+"PendingWorker"
+]
+},
+{
+"path": "app/dashboard/layout.tsx",
+"lang": "typescript",
+"lines": 35,
+"summary": "",
+"symbols": [
+"DashboardLayout"
+]
+},
+{
+"path": "components/SharePageButton.tsx",
+"lang": "typescript",
+"lines": 38,
+"summary": "Supporter-side share: native share sheet where available, copy elsewhere.",
+"symbols": [
+"SharePageButton",
+"share"
+]
+},
+{
+"path": "app/api/mobile/auth/route.ts",
+"lang": "typescript",
+"lines": 36,
+"summary": "",
+"symbols": [
+"POST"
+]
+},
+{
+"path": "lib/uploads.ts",
+"lang": "typescript",
+"lines": 38,
+"summary": "",
+"symbols": [
+"saveImage",
+"deleteUpload"
+]
+},
+{
+"path": "components/dashboard/HelpCard.tsx",
+"lang": "typescript",
+"lines": 25,
+"summary": "Way into /help from inside the dashboard — the sidebar link is desktop-only,",
+"symbols": [
+"HelpCard"
+]
+},
+{
+"path": "app/layout.tsx",
+"lang": "typescript",
+"lines": 30,
+"summary": "",
+"symbols": [
+"RootLayout"
+],
+"imports": [
+"app/globals.css"
+]
+},
+{
+"path": "app/dashboard/settings/page.tsx",
+"lang": "typescript",
+"lines": 29,
+"summary": "",
+"symbols": [
+"SettingsPage"
+]
+},
+{
+"path": "lib/auth.ts",
+"lang": "typescript",
+"lines": 27,
+"summary": "The signed-in Auth.js session, or null.",
+"symbols": [
+"getSession",
+"getSessionCreator",
+"requireOnboarded"
+],
+"imports": [
+"lib/store.ts",
+"lib/types.ts"
+]
+},
+{
+"path": "app/api/device/pending/route.ts",
+"lang": "typescript",
+"lines": 21,
+"summary": "",
+"symbols": [
+"GET"
+]
+},
+{
+"path": "app/onboarding/page.tsx",
+"lang": "typescript",
+"lines": 34,
+"summary": "",
+"symbols": [
+"OnboardingPage"
+]
+},
+{
+"path": "components/dashboard/AutoRefresh.tsx",
+"lang": "typescript",
+"lines": 29,
+"summary": "",
+"symbols": [
+"AutoRefresh",
+"tick"
+]
+},
+{
+"path": "app/manifest.ts",
+"lang": "typescript",
+"lines": 22,
+"summary": "Makes the site installable (\"Add to Home Screen\") — opens standalone like",
+"symbols": [
+"manifest"
+]
+},
+{
+"path": "components/dashboard/PendingBadge.tsx",
+"lang": "typescript",
+"lines": 24,
+"summary": "WhatsApp-style unseen count for claims awaiting verification:",
+"symbols": [
+"PendingBadge"
+]
+},
+{
+"path": "lib/format.ts",
+"lang": "typescript",
+"lines": 26,
+"summary": "",
+"symbols": [
+"inr",
+"timeAgo",
+"fullDate"
+]
+},
+{
+"path": "app/dashboard/support/page.tsx",
+"lang": "typescript",
+"lines": 22,
+"summary": "",
+"symbols": [
+"ReimbursementsPage"
+]
+},
+{
+"path": "lib/image-client.ts",
+"lang": "typescript",
+"lines": 18,
+"summary": "Shrink images in the browser before upload: faster, cheaper, and safely",
+"symbols": [
+"downscaleImage"
+]
+},
+{
+"path": "components/Avatar.tsx",
+"lang": "typescript",
+"lines": 32,
+"summary": "",
+"symbols": [
+"Avatar"
+]
+},
+{
+"path": "app/dashboard/expenses/page.tsx",
+"lang": "typescript",
+"lines": 23,
+"summary": "",
+"symbols": [
+"ExpensesPage"
+]
+},
+{
+"path": "lib/request.ts",
+"lang": "typescript",
+"lines": 16,
+"summary": "Vercel sets x-forwarded-for from the connection; client-sent values are stripped.",
+"symbols": [
+"clientIp",
+"hashIp"
+]
+},
+{
+"path": "app/connect/page.tsx",
+"lang": "typescript",
+"lines": 14,
+"summary": "",
+"symbols": [
+"ConnectPage"
+]
+},
+{
+"path": "app/signup/page.tsx",
+"lang": "typescript",
+"lines": 18,
+"summary": "",
+"symbols": [
+"SignupPage"
+]
+},
+{
+"path": "app/login/page.tsx",
+"lang": "typescript",
+"lines": 18,
+"summary": "",
+"symbols": [
+"LoginPage"
+]
+},
+{
+"path": "lib/site.ts",
+"lang": "typescript",
+"lines": 4,
+"summary": "Canonical origin for every shared/copied link — never the vercel.app",
+"symbols": []
+},
+{
+"path": "app/api/auth/[...nextauth]/route.ts",
+"lang": "typescript",
+"lines": 4,
+"summary": "",
+"symbols": []
+},
+{
+"path": "app/icons/[size]/route.tsx",
+"lang": "typescript",
+"lines": 59,
+"summary": "",
+"symbols": [
+"GET"
+]
+}
+]
+}

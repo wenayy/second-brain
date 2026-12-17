@@ -1,0 +1,508 @@
+{
+"file_count": 40,
+"raw_tokens": 91122,
+"files": [
+{
+"path": "harness/nova/money.py",
+"lang": "python",
+"lines": 91,
+"summary": "Money and date arithmetic, exactly as GLOSSARY.md states it: Decimal, half up to cents, nothing else rounded.",
+"symbols": [
+"D",
+"r2",
+"pct_of",
+"money",
+"to_date",
+"days",
+"add_days",
+"ceil_div",
+"quarter_of",
+"quarter_bounds",
+"add_years"
+]
+},
+{
+"path": "harness/nova/world.py",
+"lang": "python",
+"lines": 528,
+"summary": "The world as of a date: every fact from documents received by then, joined up and ranked by authority.",
+"symbols": [
+"norm_id",
+"norm_lane",
+"norm_awb",
+"norm_name",
+"ev",
+"cite",
+"covers",
+"holds",
+"currency",
+"clause",
+"persons",
+"is_authorised",
+"contract_of",
+"fact_list"
+],
+"imports": [
+"harness/nova/money.py"
+]
+},
+{
+"path": "harness/nova/store.py",
+"lang": "python",
+"lines": 100,
+"summary": "Everything the harness knows lives under --state-dir, as JSON, so a fresh process can pick up where the last stopped.",
+"symbols": [
+"index",
+"save_doc",
+"doc",
+"docs",
+"facts",
+"save_facts",
+"feedback",
+"save_feedback",
+"last_batch",
+"previous_items",
+"save_items",
+"cache_get",
+"cache_put",
+"Store"
+]
+},
+{
+"path": "harness/nova/checks.py",
+"lang": "python",
+"lines": 952,
+"summary": "The six checks, as GLOSSARY.md defines them. Each returns Items: a verdict, an amount and the citations behind it.",
+"symbols": [
+"key_tuple",
+"cite",
+"to_usd",
+"pickup_of",
+"is_pickup",
+"chargeable_kg",
+"dg_status",
+"dg_cite",
+"events_of",
+"month_of",
+"find_line",
+"check_overcharge",
+"credited",
+"check_duplicate"
+],
+"imports": [
+"harness/nova/money.py",
+"harness/nova/pricing.py",
+"harness/nova/world.py"
+]
+},
+{
+"path": "GLOSSARY.md",
+"lang": "doc",
+"lines": 342,
+"summary": "Glossary",
+"symbols": []
+},
+{
+"path": "grader/make_sheet.py",
+"lang": "python",
+"lines": 136,
+"summary": "report.json -> answer_sheet.json (Part 1 of the submission).",
+"symbols": [
+"money",
+"item_id",
+"items",
+"sheet_from_items",
+"make_sheet"
+]
+},
+{
+"path": "harness/nova/facts.py",
+"lang": "python",
+"lines": 518,
+"summary": "Read facts out of one document with the model, then check every quote against the page text.",
+"symbols": [
+"obj",
+"arr",
+"fix_quote",
+"parse_date",
+"cell",
+"ocr_pages",
+"read_facts",
+"lines_add_up",
+"num"
+],
+"imports": [
+"harness/nova/docs.py",
+"harness/nova/llm.py",
+"harness/nova/money.py"
+]
+},
+{
+"path": "harness/requirements.txt",
+"lang": "doc",
+"lines": 13,
+"summary": "Pinned. Add your own below; keep them pinned so the grader installs exactly what you ran.",
+"symbols": []
+},
+{
+"path": "grader/score.py",
+"lang": "python",
+"lines": 981,
+"summary": "Score a replay: every report the harness printed, against a key. Deterministic; used by run_grader.py.",
+"symbols": [
+"name_tokens",
+"names_match",
+"dec",
+"norm_invoice",
+"key_class",
+"key_tuple",
+"key_str",
+"doc_norm",
+"same_doc",
+"report_items",
+"amount_ok",
+"range_ok",
+"f1",
+"auroc"
+],
+"imports": [
+"grader/extract.py",
+"grader/grade_sheet.py",
+"grader/make_sheet.py"
+]
+},
+{
+"path": "evals/build_mailboxes.py",
+"lang": "python",
+"lines": 523,
+"summary": "Build our own eval mailboxes: new carrier, new customer, new contract wording, new invoice layouts.",
+"symbols": [
+"r2",
+"money",
+"ddmm",
+"pdf",
+"addr",
+"contract",
+"advice",
+"tracking",
+"eml",
+"person",
+"msa_email",
+"advice_email",
+"tracking_email",
+"freight_rows"
+]
+},
+{
+"path": "grader/extract.py",
+"lang": "python",
+"lines": 199,
+"summary": "Read mailbox files back as text, page by page, the way the grader checks a citation.",
+"symbols": [
+"norm",
+"pdf_pages",
+"pdf_is_image_only",
+"xlsx_pages",
+"parse_eml",
+"email_lines",
+"attachments",
+"pages_of",
+"found",
+"resolve",
+"pages",
+"check",
+"Mailbox"
+]
+},
+{
+"path": "grader/grade_sheet.py",
+"lang": "python",
+"lines": 283,
+"summary": "Compare an answer_sheet.json with a key and print one page: totals on top, then one row per class.",
+"symbols": [
+"items_from_answer_key",
+"items_from_answers_dir",
+"load_key",
+"grade",
+"page"
+],
+"imports": [
+"grader/make_sheet.py"
+]
+},
+{
+"path": "harness/nova/docs.py",
+"lang": "python",
+"lines": 81,
+"summary": "Read one batch folder of .eml files into documents: the email body and each attachment, page by page.",
+"symbols": [
+"to_json",
+"read_batch",
+"norm",
+"find_quote",
+"Document"
+]
+},
+{
+"path": "SOLUTION.md",
+"lang": "doc",
+"lines": 83,
+"summary": "Solution: results and limits",
+"symbols": []
+},
+{
+"path": "DESIGN.md",
+"lang": "doc",
+"lines": 78,
+"summary": "Design",
+"symbols": []
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 90,
+"summary": "Nova: an AI harness that finds the money leaking out of freight invoices",
+"symbols": []
+},
+{
+"path": "report_card.txt",
+"lang": "doc",
+"lines": 66,
+"summary": "",
+"symbols": []
+},
+{
+"path": "harness/nova/pricing.py",
+"lang": "python",
+"lines": 172,
+"summary": "What a shipment should have cost: the rate in force on its pickup date, by precedence, or why we can't say.",
+"symbols": [
+"rate_for",
+"RateAnswer"
+],
+"imports": [
+"harness/nova/money.py",
+"harness/nova/world.py"
+]
+},
+{
+"path": "harness/nova/llm.py",
+"lang": "python",
+"lines": 116,
+"summary": "The one place the harness talks to a model: structured output through a forced tool call, cached on disk.",
+"symbols": [
+"model_name",
+"call_tool",
+"image_block",
+"LLMError"
+],
+"imports": [
+"harness/nova/store.py"
+]
+},
+{
+"path": "grader/run_grader.py",
+"lang": "python",
+"lines": 247,
+"summary": "Replay the mailbox through a harness, batch by batch, and print the report card.",
+"symbols": [
+"world_dir",
+"feedback_file",
+"run_step",
+"harness_env",
+"absolute",
+"replay",
+"step",
+"mailboxes"
+]
+},
+{
+"path": "harness/nova/__init__.py",
+"lang": "python",
+"lines": 2,
+"summary": "Nova freight-invoice audit harness.",
+"symbols": []
+},
+{
+"path": "harness/nova/report.py",
+"lang": "python",
+"lines": 191,
+"summary": "report: build the world as of a date, run the checks, apply a person's decisions, choose actions per mode.",
+"symbols": [
+"build_report",
+"run_checks",
+"apply_feedback",
+"choose_actions",
+"confidence",
+"serialise"
+],
+"imports": [
+"harness/nova/__init__.py",
+"harness/nova/checks.py",
+"harness/nova/money.py",
+"harness/nova/store.py",
+"harness/nova/world.py"
+]
+},
+{
+"path": "grader/validate.py",
+"lang": "python",
+"lines": 133,
+"summary": "Check a report.json before grading: the schema, every citation, and the harness command line.",
+"symbols": [
+"schema_path",
+"schema_errors",
+"citation_errors",
+"cli_errors"
+],
+"imports": [
+"grader/extract.py",
+"grader/make_sheet.py"
+]
+},
+{
+"path": "tools/run_mailbox.py",
+"lang": "python",
+"lines": 125,
+"summary": "Run your harness over one mailbox and keep the report. Behind `make sheet` and `make run`.",
+"symbols": [
+"harness_cmd",
+"step",
+"batch_dates",
+"run"
+]
+},
+{
+"path": "evals/run_evals.py",
+"lang": "python",
+"lines": 102,
+"summary": "Run your eval cases (evals/cases/*.yaml) through your harness and score them. Behind `make eval`.",
+"symbols": [
+"find_item",
+"check"
+]
+},
+{
+"path": "harness/harness.py",
+"lang": "python",
+"lines": 86,
+"summary": "Your harness. The grader calls exactly these three commands, in a fresh process each time:",
+"symbols": [
+"ingest",
+"report",
+"feedback"
+]
+},
+{
+"path": "evals/README.md",
+"lang": "doc",
+"lines": 40,
+"summary": "Your eval set",
+"symbols": []
+},
+{
+"path": "harness/nova/ingest.py",
+"lang": "python",
+"lines": 40,
+"summary": "ingest: store every document of a batch, then read facts out of the ones we haven't read before.",
+"symbols": [
+"ingest_batch",
+"read"
+],
+"imports": [
+"harness/nova/docs.py",
+"harness/nova/facts.py",
+"harness/nova/store.py"
+]
+},
+{
+"path": "harness/nova/feedback.py",
+"lang": "python",
+"lines": 21,
+"summary": "feedback: keep a person's decisions, with the batch they came after, so later reports can apply them.",
+"symbols": [
+"take_feedback"
+],
+"imports": [
+"harness/nova/store.py"
+]
+},
+{
+"path": "grader/README.md",
+"lang": "doc",
+"lines": 11,
+"summary": "Grader",
+"symbols": []
+},
+{
+"path": "data/README.md",
+"lang": "doc",
+"lines": 8,
+"summary": "Data",
+"symbols": []
+},
+{
+"path": "data/examples/cashback/EXPLANATION.md",
+"lang": "doc",
+"lines": 109,
+"summary": "Worked example: Cashback: quarterly rebate earned and not credited",
+"symbols": []
+},
+{
+"path": "data/examples/late_fees/EXPLANATION.md",
+"lang": "doc",
+"lines": 104,
+"summary": "Worked example: Late fee not owed: fee billed despite an extension",
+"symbols": []
+},
+{
+"path": "data/examples/overcharge/EXPLANATION.md",
+"lang": "doc",
+"lines": 100,
+"summary": "Worked example: Overcharge: wrong rate",
+"symbols": []
+},
+{
+"path": "data/examples/waived_but_billed/EXPLANATION.md",
+"lang": "doc",
+"lines": 97,
+"summary": "Worked example: Waived but billed",
+"symbols": []
+},
+{
+"path": "data/examples/conflict/EXPLANATION.md",
+"lang": "doc",
+"lines": 96,
+"summary": "Worked example: Conflict: two authorised sources disagree",
+"symbols": []
+},
+{
+"path": "data/examples/duplicate/EXPLANATION.md",
+"lang": "doc",
+"lines": 94,
+"summary": "Worked example: Duplicate: exact resend of a paid invoice",
+"symbols": []
+},
+{
+"path": "data/examples/duplicate_rebilled_4_months/EXPLANATION.md",
+"lang": "doc",
+"lines": 88,
+"summary": "Worked example: Duplicate: the same charge re-billed four months later",
+"symbols": []
+},
+{
+"path": "data/examples/expiry/EXPLANATION.md",
+"lang": "doc",
+"lines": 74,
+"summary": "Worked example: Expiry: contract deadline inside 60 days",
+"symbols": []
+},
+{
+"path": "data/examples/README.md",
+"lang": "doc",
+"lines": 11,
+"summary": "Worked examples",
+"symbols": []
+}
+]
+}

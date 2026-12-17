@@ -10,7 +10,8 @@ last_commit: "2026-12-05"
 related: ["the-long-train", "tweetvault-3", "twitter-live-alert", "x-reply-helper"]
 fingerprint: "bb9e2a35b157cd16"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:43"
+indexed_at: "2026-12-17T23:16:17"
+tags: ["project", "type/browser-extension", "status/active", "stack/javascript", "stack/python", "topic/x-twitter"]
 ---
 
 # Pluck
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:43"
 > One-click media saver browser extension for Instagram, Threads, X and LinkedIn.
 
 **Type:** Browser extensions · **Status:** active · **Repo:** https://github.com/wenayy/Pluck · **Last commit:** 2026-12-05
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Browser extensions]] · [[Tech - javascript]] · [[Tech - python]] · [[Topic - X - Twitter]] · code map: [[code/pluck|pluck code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

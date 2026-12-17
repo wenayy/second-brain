@@ -1,0 +1,342 @@
+{
+"file_count": 24,
+"raw_tokens": 35723,
+"files": [
+{
+"path": "extension/background.js",
+"lang": "javascript",
+"lines": 683,
+"summary": "Service worker: signs in to Google, prepares where the recording goes (a Drive",
+"symbols": [
+"videoIdFromUrl",
+"signIn",
+"authStatus",
+"updateRecordings",
+"getRecordings",
+"activeRecordingForTab",
+"updateBadge",
+"hasOffscreen",
+"ensureOffscreen",
+"toOffscreen",
+"pageInfo",
+"stamp",
+"prepareDestination",
+"startRecording"
+],
+"imports": [
+"extension/lib/drive.js",
+"extension/lib/db.js",
+"extension/lib/auth.js",
+"extension/lib/settings.js",
+"extension/lib/youtube.js"
+]
+},
+{
+"path": "extension/popup.js",
+"lang": "javascript",
+"lines": 354,
+"summary": "",
+"symbols": [
+"h",
+"svg",
+"mb",
+"duration",
+"send",
+"act",
+"renderDestination",
+"filesLink",
+"renderRecording",
+"renderMain",
+"when",
+"ago",
+"addToWatchlist",
+"watchStatus"
+],
+"imports": [
+"extension/lib/settings.js",
+"extension/lib/youtube.js"
+]
+},
+{
+"path": "extension/content.js",
+"lang": "javascript",
+"lines": 170,
+"summary": "Watches the YouTube page:",
+"symbols": [
+"send",
+"videoId",
+"info",
+"videoRegion",
+"reportRegion",
+"setTracking",
+"startAuto",
+"stopAuto",
+"errorText",
+"playerProblem",
+"text",
+"scheduleReport",
+"visible"
+]
+},
+{
+"path": "extension/popup.css",
+"lang": "css",
+"lines": 118,
+"summary": "",
+"symbols": []
+},
+{
+"path": "extension/popup.html",
+"lang": "html",
+"lines": 38,
+"summary": "",
+"symbols": []
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 13,
+"summary": "",
+"symbols": []
+},
+{
+"path": "extension/lib/db.js",
+"lang": "javascript",
+"lines": 147,
+"summary": "IndexedDB is the source of truth for recorded bytes that haven't been saved yet.",
+"symbols": [
+"openDb",
+"run",
+"putPart",
+"getPart",
+"allParts",
+"updatePart",
+"appendChunk",
+"readRange",
+"dropChunksBefore",
+"dropAllChunks",
+"deleteParts",
+"chunkRange",
+"sizeOf"
+]
+},
+{
+"path": "extension/lib/settings.js",
+"lang": "javascript",
+"lines": 26,
+"summary": "",
+"symbols": [
+"loadSettings"
+]
+},
+{
+"path": "extension/manifest.json",
+"lang": "config",
+"lines": 72,
+"summary": "",
+"symbols": []
+},
+{
+"path": "extension/lib/youtube.js",
+"lang": "javascript",
+"lines": 101,
+"summary": "Understands YouTube links and pages, for the watch list.",
+"symbols": [
+"parseWatchInput",
+"statusUrl",
+"extractJson",
+"readLiveStatus",
+"video"
+]
+},
+{
+"path": "extension/lib/cropper.js",
+"lang": "javascript",
+"lines": 171,
+"summary": "Crops the captured tab down to just the video and scales it into a fixed-size,",
+"symbols": [
+"contentBox",
+"VideoCropper",
+"validRegion"
+]
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 98,
+"summary": "LiveKeep",
+"symbols": []
+},
+{
+"path": "extension/lib/drive.js",
+"lang": "javascript",
+"lines": 97,
+"summary": "Minimal Google Drive v3 client. Uses the drive.file scope, so it only ever sees",
+"symbols": [
+"check",
+"getUser",
+"createFolder",
+"ensureRootFolder",
+"createUploadSession",
+"putChunk",
+"DriveError",
+"auth",
+"quote",
+"folderUrl"
+]
+},
+{
+"path": "extension/lib/uploader.js",
+"lang": "javascript",
+"lines": 104,
+"summary": "Drains recorded chunks from IndexedDB to where the user chose to save them.",
+"symbols": [
+"withToken",
+"pumpPart",
+"pumpAll"
+],
+"imports": [
+"extension/lib/db.js",
+"extension/lib/drive.js"
+]
+},
+{
+"path": "extension/lib/auth.js",
+"lang": "javascript",
+"lines": 91,
+"summary": "Google sign-in for the service worker. Chrome uses its built-in account flow",
+"symbols": [
+"isConfigured",
+"chromeToken",
+"webToken",
+"getToken",
+"forget",
+"signOut",
+"unsupported"
+],
+"imports": [
+"extension/lib/config.js"
+]
+},
+{
+"path": "extension/offscreen.js",
+"lang": "javascript",
+"lines": 385,
+"summary": "Runs in the offscreen document: owns the tab-capture streams, the MediaRecorders",
+"symbols": [
+"partName",
+"pickMimeType",
+"startRecording",
+"kickUploads",
+"sleep",
+"getToken",
+"saveLocal",
+"reportError",
+"uploadLoop",
+"report",
+"notify",
+"TabRecorder",
+"partId",
+"ready"
+],
+"imports": [
+"extension/lib/db.js",
+"extension/lib/uploader.js",
+"extension/lib/settings.js",
+"extension/lib/cropper.js"
+]
+},
+{
+"path": "extension/autorec.js",
+"lang": "javascript",
+"lines": 341,
+"summary": "Records a stream that LiveKeep opened by itself for the watch list. Chrome only",
+"symbols": [
+"toSW",
+"toRecorder",
+"dismissPrompts",
+"startPlayback",
+"AudioBridge",
+"AutoRecorder",
+"sleep",
+"player",
+"videoEl",
+"adShowing",
+"dataUrl",
+"attempt"
+],
+"imports": [
+"extension/lib/cropper.js"
+]
+},
+{
+"path": "extension/lib/config.js",
+"lang": "javascript",
+"lines": 8,
+"summary": "Publisher configuration, set once before building. End users never see any of this.",
+"symbols": []
+},
+{
+"path": "extension/options.html",
+"lang": "html",
+"lines": 51,
+"summary": "",
+"symbols": []
+},
+{
+"path": "extension/options.js",
+"lang": "javascript",
+"lines": 35,
+"summary": "",
+"symbols": [],
+"imports": [
+"extension/lib/settings.js"
+]
+},
+{
+"path": "scripts/package.mjs",
+"lang": "javascript",
+"lines": 25,
+"summary": "Builds livekeep.zip for the Chrome Web Store. The store assigns its own key, so",
+"symbols": []
+},
+{
+"path": "extension/offscreen.html",
+"lang": "html",
+"lines": 5,
+"summary": "",
+"symbols": []
+},
+{
+"path": "test/uploader.test.js",
+"lang": "javascript",
+"lines": 274,
+"summary": "A fake Drive that enforces the resumable-upload rules the real one does.",
+"symbols": [
+"newPart",
+"bytes",
+"append",
+"concat",
+"FakeDrive",
+"getToken",
+"saveLocal"
+],
+"imports": [
+"extension/lib/db.js",
+"extension/lib/uploader.js"
+]
+},
+{
+"path": "test/youtube.test.js",
+"lang": "javascript",
+"lines": 49,
+"summary": "",
+"symbols": [
+"page"
+],
+"imports": [
+"extension/lib/youtube.js"
+]
+}
+]
+}

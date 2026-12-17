@@ -1,0 +1,907 @@
+{
+"file_count": 98,
+"raw_tokens": 87681,
+"files": [
+{
+"path": "backend/server.py",
+"lang": "python",
+"lines": 133,
+"summary": "Load env before other imports",
+"symbols": [
+"lifespan",
+"global_exception_handler",
+"root"
+]
+},
+{
+"path": "frontend/src/index.css",
+"lang": "css",
+"lines": 117,
+"summary": "Import Outfit (headings) and Manrope (body) fonts",
+"symbols": []
+},
+{
+"path": "frontend/src/App.js",
+"lang": "javascript",
+"lines": 91,
+"summary": "App.js - Main Router for DrainLoop",
+"symbols": [
+"AppRouter",
+"App"
+]
+},
+{
+"path": "frontend/src/App.css",
+"lang": "css",
+"lines": 82,
+"summary": "============================================================",
+"symbols": []
+},
+{
+"path": "frontend/src/index.js",
+"lang": "javascript",
+"lines": 12,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/package.json",
+"lang": "config",
+"lines": 93,
+"summary": "",
+"symbols": []
+},
+{
+"path": "backend/requirements.txt",
+"lang": "doc",
+"lines": 124,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/pages/Dashboard.js",
+"lang": "javascript",
+"lines": 1114,
+"summary": "Dashboard - Creator's main control panel",
+"symbols": [
+"Dashboard",
+"StatCard",
+"fetchWithRefresh",
+"handleCreateDrain",
+"handleDeleteDrain",
+"handleCopyLink",
+"fallbackCopy",
+"handleWithdraw",
+"handleSaveWallet",
+"handleLogout"
+]
+},
+{
+"path": "backend_test.py",
+"lang": "python",
+"lines": 491,
+"summary": "DrainLoop Backend API Testing Suite",
+"symbols": [
+"log_test",
+"make_request",
+"test_health_check",
+"test_admin_login",
+"test_auth_me",
+"test_user_registration",
+"test_auth_logout",
+"test_auth_refresh",
+"test_create_drain_template",
+"test_list_drain_templates",
+"test_get_drain_template_public",
+"test_create_payment_session",
+"test_get_payment_session",
+"test_create_payment"
+]
+},
+{
+"path": "frontend/public/index.html",
+"lang": "html",
+"lines": 104,
+"summary": "",
+"symbols": []
+},
+{
+"path": "auth_testing.md",
+"lang": "doc",
+"lines": 30,
+"summary": "Auth Testing Playbook",
+"symbols": []
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 2,
+"summary": "Here are your Instructions",
+"symbols": []
+},
+{
+"path": "frontend/plugins/health-check/health-endpoints.js",
+"lang": "javascript",
+"lines": 214,
+"summary": "health-endpoints.js",
+"symbols": [
+"setupHealthEndpoints",
+"formatBytes",
+"formatDuration"
+]
+},
+{
+"path": "frontend/src/pages/AdminPage.js",
+"lang": "javascript",
+"lines": 454,
+"summary": "AdminPage - Platform admin dashboard for managing withdrawals",
+"symbols": [
+"AdminPage",
+"StatCard",
+"handleComplete",
+"handleReject",
+"copyAddress",
+"handleLogout"
+]
+},
+{
+"path": "frontend/src/pages/SessionPage.js",
+"lang": "javascript",
+"lines": 400,
+"summary": "SessionPage - The core payment loop experience",
+"symbols": [
+"SessionPage",
+"handlePay",
+"handleStop"
+]
+},
+{
+"path": "frontend/plugins/health-check/webpack-health-plugin.js",
+"lang": "javascript",
+"lines": 121,
+"summary": "webpack-health-plugin.js",
+"symbols": [
+"WebpackHealthPlugin"
+]
+},
+{
+"path": "frontend/src/pages/LandingPage.js",
+"lang": "javascript",
+"lines": 310,
+"summary": "LandingPage - Authentication page with login/register",
+"symbols": [
+"LandingPage",
+"handleLogin",
+"handleRegister",
+"handleGoogleLogin"
+]
+},
+{
+"path": "frontend/src/pages/DrainPage.js",
+"lang": "javascript",
+"lines": 224,
+"summary": "DrainPage - Public drain entry page",
+"symbols": [
+"DrainPage",
+"fetchTemplate",
+"handleStartSession"
+]
+},
+{
+"path": "backend/routes/auth.py",
+"lang": "python",
+"lines": 208,
+"summary": "Auth Routes - Registration, Login, Logout, Token Refresh, Google OAuth",
+"symbols": [
+"register",
+"login",
+"logout",
+"get_me",
+"refresh_token_endpoint",
+"process_google_session"
+]
+},
+{
+"path": "frontend/src/components/ui/menubar.jsx",
+"lang": "javascript",
+"lines": 199,
+"summary": "",
+"symbols": [
+"MenubarMenu",
+"MenubarGroup",
+"MenubarPortal",
+"MenubarRadioGroup",
+"MenubarSub",
+"MenubarShortcut"
+]
+},
+{
+"path": "frontend/src/components/ui/dropdown-menu.jsx",
+"lang": "javascript",
+"lines": 157,
+"summary": "",
+"symbols": [
+"DropdownMenuShortcut"
+]
+},
+{
+"path": "frontend/src/components/ui/context-menu.jsx",
+"lang": "javascript",
+"lines": 157,
+"summary": "",
+"symbols": [
+"ContextMenuShortcut"
+]
+},
+{
+"path": "backend/routes/webhooks.py",
+"lang": "python",
+"lines": 149,
+"summary": "Webhook Routes - Suby.fi webhook handler with proper signature verification",
+"symbols": [
+"handle_suby_webhook"
+]
+},
+{
+"path": "backend/routes/drains.py",
+"lang": "python",
+"lines": 149,
+"summary": "Drain Template Routes - CRUD for drain templates",
+"symbols": [
+"create_drain_template",
+"list_drain_templates",
+"get_drain_template",
+"delete_drain_template"
+]
+},
+{
+"path": "backend/utils/webhook_verification.py",
+"lang": "python",
+"lines": 137,
+"summary": "Suby.fi Webhook Signature Verification",
+"symbols": [
+"verify_webhook_signature"
+]
+},
+{
+"path": "frontend/src/components/ui/carousel.jsx",
+"lang": "javascript",
+"lines": 194,
+"summary": "",
+"symbols": [
+"useCarousel"
+]
+},
+{
+"path": "frontend/src/components/ui/select.jsx",
+"lang": "javascript",
+"lines": 120,
+"summary": "",
+"symbols": []
+},
+{
+"path": "backend/routes/payments.py",
+"lang": "python",
+"lines": 116,
+"summary": "Payment Routes - Payment creation via Suby.fi",
+"symbols": [
+"create_payment"
+]
+},
+{
+"path": "frontend/src/components/ui/navigation-menu.jsx",
+"lang": "javascript",
+"lines": 105,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/contexts/AuthContext.js",
+"lang": "javascript",
+"lines": 157,
+"summary": "AuthContext - Global authentication state management",
+"symbols": [
+"formatApiError",
+"AuthProvider",
+"useAuth",
+"login",
+"register",
+"logout",
+"processGoogleSession"
+]
+},
+{
+"path": "frontend/src/components/ui/command.jsx",
+"lang": "javascript",
+"lines": 117,
+"summary": "",
+"symbols": [
+"CommandDialog",
+"CommandShortcut"
+]
+},
+{
+"path": "backend/utils/auth_helpers.py",
+"lang": "python",
+"lines": 115,
+"summary": "DrainLoop Auth Utilities",
+"symbols": [
+"hash_password",
+"verify_password",
+"create_access_token",
+"create_refresh_token",
+"get_current_user",
+"require_admin"
+]
+},
+{
+"path": "memory/PRD.md",
+"lang": "doc",
+"lines": 76,
+"summary": "DrainLoop - Product Requirements Document",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ui/toast.jsx",
+"lang": "javascript",
+"lines": 86,
+"summary": "",
+"symbols": []
+},
+{
+"path": "backend/routes/admin.py",
+"lang": "python",
+"lines": 99,
+"summary": "Admin Routes - Platform management (admin-only)",
+"symbols": [
+"admin_list_withdrawals",
+"admin_update_withdrawal",
+"admin_stats"
+]
+},
+{
+"path": "frontend/src/components/ui/sheet.jsx",
+"lang": "javascript",
+"lines": 109,
+"summary": "",
+"symbols": [
+"SheetHeader",
+"SheetFooter"
+]
+},
+{
+"path": "frontend/src/components/ui/alert-dialog.jsx",
+"lang": "javascript",
+"lines": 98,
+"summary": "",
+"symbols": [
+"AlertDialogHeader",
+"AlertDialogFooter"
+]
+},
+{
+"path": "frontend/README.md",
+"lang": "doc",
+"lines": 71,
+"summary": "Getting Started with Create React App",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ui/dialog.jsx",
+"lang": "javascript",
+"lines": 95,
+"summary": "",
+"symbols": [
+"DialogHeader",
+"DialogFooter"
+]
+},
+{
+"path": "frontend/src/components/ui/form.jsx",
+"lang": "javascript",
+"lines": 134,
+"summary": "",
+"symbols": [
+"FormField",
+"useFormField"
+]
+},
+{
+"path": "frontend/src/hooks/use-toast.js",
+"lang": "javascript",
+"lines": 156,
+"summary": "Inspired by react-hot-toast library",
+"symbols": [
+"genId",
+"dispatch",
+"toast",
+"useToast",
+"addToRemoveQueue",
+"reducer",
+"update",
+"dismiss"
+]
+},
+{
+"path": "frontend/craco.config.js",
+"lang": "javascript",
+"lines": 101,
+"summary": "craco.config.js",
+"symbols": [],
+"imports": [
+"frontend/plugins/health-check/webpack-health-plugin.js",
+"frontend/plugins/health-check/health-endpoints.js"
+]
+},
+{
+"path": "frontend/src/components/ui/calendar.jsx",
+"lang": "javascript",
+"lines": 72,
+"summary": "",
+"symbols": [
+"Calendar"
+]
+},
+{
+"path": "backend/routes/sessions.py",
+"lang": "python",
+"lines": 79,
+"summary": "Session Routes - Payment session management (public endpoints)",
+"symbols": [
+"create_session",
+"get_session",
+"stop_session"
+]
+},
+{
+"path": "frontend/src/components/ui/drawer.jsx",
+"lang": "javascript",
+"lines": 91,
+"summary": "",
+"symbols": [
+"Drawer",
+"DrawerHeader",
+"DrawerFooter"
+]
+},
+{
+"path": "backend/routes/balance.py",
+"lang": "python",
+"lines": 78,
+"summary": "Balance & Ledger Routes - Creator financial data",
+"symbols": [
+"get_balance",
+"get_ledger",
+"get_dashboard_stats"
+]
+},
+{
+"path": "frontend/src/components/ui/pagination.jsx",
+"lang": "javascript",
+"lines": 101,
+"summary": "",
+"symbols": [
+"Pagination",
+"PaginationLink",
+"PaginationPrevious",
+"PaginationNext",
+"PaginationEllipsis"
+]
+},
+{
+"path": "frontend/src/components/ui/breadcrumb.jsx",
+"lang": "javascript",
+"lines": 93,
+"summary": "",
+"symbols": [
+"BreadcrumbSeparator",
+"BreadcrumbEllipsis"
+]
+},
+{
+"path": "backend/routes/withdrawals.py",
+"lang": "python",
+"lines": 70,
+"summary": "Withdrawal Routes - Creator withdrawal requests",
+"symbols": [
+"create_withdrawal",
+"list_withdrawals"
+]
+},
+{
+"path": "frontend/src/components/ui/table.jsx",
+"lang": "javascript",
+"lines": 87,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/tailwind.config.js",
+"lang": "javascript",
+"lines": 82,
+"summary": "@type {import('tailwindcss').Config}",
+"symbols": []
+},
+{
+"path": "frontend/src/pages/AuthCallback.js",
+"lang": "javascript",
+"lines": 64,
+"summary": "AuthCallback - Processes Google OAuth redirect",
+"symbols": [
+"AuthCallback",
+"processSession"
+]
+},
+{
+"path": "frontend/src/components/ui/input-otp.jsx",
+"lang": "javascript",
+"lines": 54,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ui/button.jsx",
+"lang": "javascript",
+"lines": 49,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ui/accordion.jsx",
+"lang": "javascript",
+"lines": 42,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ui/resizable.jsx",
+"lang": "javascript",
+"lines": 41,
+"summary": "",
+"symbols": [
+"ResizablePanelGroup",
+"ResizableHandle"
+]
+},
+{
+"path": "frontend/src/components/ui/tabs.jsx",
+"lang": "javascript",
+"lines": 42,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ui/card.jsx",
+"lang": "javascript",
+"lines": 51,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ui/scroll-area.jsx",
+"lang": "javascript",
+"lines": 39,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ui/alert.jsx",
+"lang": "javascript",
+"lines": 48,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ui/toggle.jsx",
+"lang": "javascript",
+"lines": 41,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ui/toggle-group.jsx",
+"lang": "javascript",
+"lines": 44,
+"summary": "",
+"symbols": []
+},
+{
+"path": "backend/routes/profile.py",
+"lang": "python",
+"lines": 39,
+"summary": "Profile Routes - Wallet management",
+"symbols": [
+"get_wallet",
+"update_wallet"
+]
+},
+{
+"path": "backend/config.py",
+"lang": "python",
+"lines": 40,
+"summary": "DrainLoop Configuration",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ui/popover.jsx",
+"lang": "javascript",
+"lines": 28,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ui/radio-group.jsx",
+"lang": "javascript",
+"lines": 30,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ui/tooltip.jsx",
+"lang": "javascript",
+"lines": 27,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ui/hover-card.jsx",
+"lang": "javascript",
+"lines": 24,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ui/avatar.jsx",
+"lang": "javascript",
+"lines": 34,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ui/switch.jsx",
+"lang": "javascript",
+"lines": 23,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ui/badge.jsx",
+"lang": "javascript",
+"lines": 35,
+"summary": "",
+"symbols": [
+"Badge"
+]
+},
+{
+"path": "backend/models/schemas.py",
+"lang": "python",
+"lines": 56,
+"summary": "DrainLoop Pydantic Models (Request/Response schemas)",
+"symbols": [
+"RegisterRequest",
+"LoginRequest",
+"SessionAuthRequest",
+"DrainTemplateCreate",
+"SessionCreate",
+"PaymentCreate",
+"WithdrawalCreate",
+"WalletUpdate",
+"WithdrawalStatusUpdate"
+]
+},
+{
+"path": "frontend/src/components/ui/slider.jsx",
+"lang": "javascript",
+"lines": 22,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ui/checkbox.jsx",
+"lang": "javascript",
+"lines": 23,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ProtectedRoute.js",
+"lang": "javascript",
+"lines": 30,
+"summary": "ProtectedRoute - Auth guard component",
+"symbols": [
+"ProtectedRoute"
+]
+},
+{
+"path": "frontend/src/components/ui/sonner.jsx",
+"lang": "javascript",
+"lines": 29,
+"summary": "",
+"symbols": [
+"Toaster"
+]
+},
+{
+"path": "frontend/src/components/ui/toaster.jsx",
+"lang": "javascript",
+"lines": 34,
+"summary": "",
+"symbols": [
+"Toaster"
+]
+},
+{
+"path": "frontend/src/components/ui/input.jsx",
+"lang": "javascript",
+"lines": 20,
+"summary": "",
+"symbols": []
+},
+{
+"path": "backend/scout_db.py",
+"lang": "python",
+"lines": 23,
+"summary": "",
+"symbols": [
+"scout_db"
+]
+},
+{
+"path": "frontend/src/components/ui/progress.jsx",
+"lang": "javascript",
+"lines": 22,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ui/separator.jsx",
+"lang": "javascript",
+"lines": 24,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ui/textarea.jsx",
+"lang": "javascript",
+"lines": 19,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ui/label.jsx",
+"lang": "javascript",
+"lines": 17,
+"summary": "",
+"symbols": []
+},
+{
+"path": "backend/database.py",
+"lang": "python",
+"lines": 18,
+"summary": "DrainLoop Database Connection",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ui/collapsible.jsx",
+"lang": "javascript",
+"lines": 10,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ui/skeleton.jsx",
+"lang": "javascript",
+"lines": 15,
+"summary": "",
+"symbols": [
+"Skeleton"
+]
+},
+{
+"path": "backend/utils/limiter.py",
+"lang": "python",
+"lines": 6,
+"summary": "Initialize the rate limiter using the client's IP address",
+"symbols": []
+},
+{
+"path": "frontend/src/components/ui/aspect-ratio.jsx",
+"lang": "javascript",
+"lines": 6,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/lib/utils.js",
+"lang": "javascript",
+"lines": 7,
+"summary": "",
+"symbols": [
+"cn"
+]
+},
+{
+"path": "frontend/postcss.config.js",
+"lang": "javascript",
+"lines": 7,
+"summary": "",
+"symbols": []
+},
+{
+"path": "backend/models/__init__.py",
+"lang": "python",
+"lines": 2,
+"summary": "models package",
+"symbols": []
+},
+{
+"path": "backend/routes/__init__.py",
+"lang": "python",
+"lines": 2,
+"summary": "routes package",
+"symbols": []
+},
+{
+"path": "backend/utils/__init__.py",
+"lang": "python",
+"lines": 2,
+"summary": "utils package",
+"symbols": []
+},
+{
+"path": "test_result.md",
+"lang": "doc",
+"lines": 103,
+"summary": "====================================================================================================",
+"symbols": []
+},
+{
+"path": "backend/test_rate_limit.py",
+"lang": "python",
+"lines": 37,
+"summary": "",
+"symbols": [
+"test_rate_limit"
+]
+},
+{
+"path": "backend/test_db.py",
+"lang": "python",
+"lines": 22,
+"summary": "",
+"symbols": [
+"check_db"
+]
+},
+{
+"path": "tests/__init__.py",
+"lang": "python",
+"lines": 1,
+"summary": "",
+"symbols": []
+},
+{
+"path": "backend/tests/test_drainloop_api.py",
+"lang": "python",
+"lines": 620,
+"summary": "DrainLoop API Tests",
+"symbols": [
+"test_health_endpoint",
+"setup",
+"test_login_with_admin_credentials",
+"test_login_invalid_credentials",
+"test_register_new_user",
+"test_register_duplicate_email",
+"test_auth_me_with_cookie",
+"test_auth_me_without_cookie",
+"test_auth_refresh",
+"test_auth_logout",
+"test_create_drain_template",
+"test_list_drain_templates",
+"test_get_drain_by_slug",
+"test_delete_drain_template"
+]
+}
+]
+}

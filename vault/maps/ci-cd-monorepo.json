@@ -1,0 +1,257 @@
+{
+"file_count": 33,
+"raw_tokens": 5489,
+"files": [
+{
+"path": "apps/http/src/index.ts",
+"lang": "typescript",
+"lines": 26,
+"summary": "",
+"symbols": []
+},
+{
+"path": "apps/websocket/src/index.ts",
+"lang": "typescript",
+"lines": 17,
+"summary": "",
+"symbols": []
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 22,
+"summary": "",
+"symbols": []
+},
+{
+"path": "packages/prisma/src/index.ts",
+"lang": "typescript",
+"lines": 6,
+"summary": "",
+"symbols": []
+},
+{
+"path": "apps/web/package.json",
+"lang": "config",
+"lines": 31,
+"summary": "",
+"symbols": []
+},
+{
+"path": "packages/eslint-config/package.json",
+"lang": "config",
+"lines": 25,
+"summary": "",
+"symbols": []
+},
+{
+"path": "packages/ui/package.json",
+"lang": "config",
+"lines": 27,
+"summary": "",
+"symbols": []
+},
+{
+"path": "apps/websocket/package.json",
+"lang": "config",
+"lines": 26,
+"summary": "",
+"symbols": []
+},
+{
+"path": "apps/http/package.json",
+"lang": "config",
+"lines": 23,
+"summary": "",
+"symbols": []
+},
+{
+"path": "packages/prisma/package.json",
+"lang": "config",
+"lines": 21,
+"summary": "",
+"symbols": []
+},
+{
+"path": "apps/web/tsconfig.json",
+"lang": "config",
+"lines": 21,
+"summary": "",
+"symbols": []
+},
+{
+"path": "apps/http/tsconfig.json",
+"lang": "config",
+"lines": 13,
+"summary": "",
+"symbols": []
+},
+{
+"path": "packages/ui/tsconfig.json",
+"lang": "config",
+"lines": 9,
+"summary": "",
+"symbols": []
+},
+{
+"path": "packages/typescript-config/package.json",
+"lang": "config",
+"lines": 10,
+"summary": "",
+"symbols": []
+},
+{
+"path": "apps/websocket/tsconfig.json",
+"lang": "config",
+"lines": 8,
+"summary": "",
+"symbols": []
+},
+{
+"path": "packages/prisma/tsconfig.json",
+"lang": "config",
+"lines": 5,
+"summary": "",
+"symbols": []
+},
+{
+"path": "apps/web/next.config.js",
+"lang": "javascript",
+"lines": 5,
+"summary": "@type {import('next').NextConfig}",
+"symbols": []
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 136,
+"summary": "Turborepo starter",
+"symbols": []
+},
+{
+"path": "packages/eslint-config/base.js",
+"lang": "javascript",
+"lines": 33,
+"summary": "A shared ESLint configuration for the repository.",
+"symbols": []
+},
+{
+"path": "apps/web/app/globals.css",
+"lang": "css",
+"lines": 51,
+"summary": "",
+"symbols": []
+},
+{
+"path": "apps/web/app/page.module.css",
+"lang": "css",
+"lines": 189,
+"summary": "",
+"symbols": []
+},
+{
+"path": "apps/web/README.md",
+"lang": "doc",
+"lines": 37,
+"summary": "",
+"symbols": []
+},
+{
+"path": "packages/eslint-config/next.js",
+"lang": "javascript",
+"lines": 50,
+"summary": "A custom ESLint configuration for libraries that use Next.js.",
+"symbols": [],
+"imports": [
+"packages/eslint-config/base.js"
+]
+},
+{
+"path": "packages/eslint-config/react-internal.js",
+"lang": "javascript",
+"lines": 40,
+"summary": "A custom ESLint configuration for libraries that use React.",
+"symbols": [],
+"imports": [
+"packages/eslint-config/base.js"
+]
+},
+{
+"path": "apps/web/app/layout.tsx",
+"lang": "typescript",
+"lines": 32,
+"summary": "",
+"symbols": [
+"RootLayout"
+],
+"imports": [
+"apps/web/app/globals.css"
+]
+},
+{
+"path": "packages/ui/src/card.tsx",
+"lang": "typescript",
+"lines": 28,
+"summary": "",
+"symbols": [
+"Card"
+]
+},
+{
+"path": "packages/ui/src/button.tsx",
+"lang": "typescript",
+"lines": 21,
+"summary": "",
+"symbols": [
+"Button",
+"ButtonProps"
+]
+},
+{
+"path": "apps/web/app/page.tsx",
+"lang": "typescript",
+"lines": 20,
+"summary": "",
+"symbols": [
+"Home"
+]
+},
+{
+"path": "packages/ui/src/code.tsx",
+"lang": "typescript",
+"lines": 12,
+"summary": "",
+"symbols": [
+"Code"
+]
+},
+{
+"path": "apps/web/eslint.config.js",
+"lang": "javascript",
+"lines": 5,
+"summary": "@type {import(\"eslint\").Linter.Config}",
+"symbols": []
+},
+{
+"path": "packages/ui/eslint.config.mjs",
+"lang": "javascript",
+"lines": 5,
+"summary": "@type {import(\"eslint\").Linter.Config}",
+"symbols": []
+},
+{
+"path": "packages/eslint-config/README.md",
+"lang": "doc",
+"lines": 4,
+"summary": "`@turbo/eslint-config`",
+"symbols": []
+},
+{
+"path": "packages/prisma/prisma/migrations/20250817103735_create_users_table/migration.sql",
+"lang": "sql",
+"lines": 13,
+"summary": "CreateTable",
+"symbols": []
+}
+]
+}

@@ -1,0 +1,103 @@
+{
+"file_count": 12,
+"raw_tokens": 2485,
+"files": [
+{
+"path": "index.html",
+"lang": "html",
+"lines": 14,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/App.jsx",
+"lang": "javascript",
+"lines": 71,
+"summary": "",
+"symbols": [
+"App"
+],
+"imports": [
+"src/RequestAirdrop.jsx"
+]
+},
+{
+"path": "src/index.css",
+"lang": "css",
+"lines": 3,
+"summary": "",
+"symbols": []
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 38,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/main.jsx",
+"lang": "javascript",
+"lines": 11,
+"summary": "",
+"symbols": [],
+"imports": [
+"src/index.css",
+"src/App.jsx"
+]
+},
+{
+"path": "src/App.css",
+"lang": "css",
+"lines": 1,
+"summary": "",
+"symbols": []
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 13,
+"summary": "React + Vite",
+"symbols": []
+},
+{
+"path": "eslint.config.js",
+"lang": "javascript",
+"lines": 30,
+"summary": "",
+"symbols": []
+},
+{
+"path": "tailwind.config.js",
+"lang": "javascript",
+"lines": 11,
+"summary": "@type {import('tailwindcss').Config}",
+"symbols": []
+},
+{
+"path": "vite.config.js",
+"lang": "javascript",
+"lines": 8,
+"summary": "https://vite.dev/config/",
+"symbols": []
+},
+{
+"path": "postcss.config.js",
+"lang": "javascript",
+"lines": 7,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/RequestAirdrop.jsx",
+"lang": "javascript",
+"lines": 99,
+"summary": "",
+"symbols": [
+"RequestAirdrop",
+"sendToken",
+"signMessage"
+]
+}
+]
+}

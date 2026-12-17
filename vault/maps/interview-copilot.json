@@ -1,0 +1,208 @@
+{
+"file_count": 16,
+"raw_tokens": 26791,
+"files": [
+{
+"path": "Sources/InterviewCopilot/main.swift",
+"lang": "swift",
+"lines": 253,
+"summary": "MARK: - Hidden overlay panel",
+"symbols": [
+"OverlayPanel",
+"AppDelegate",
+"applicationDidFinishLaunching",
+"applicationShouldTerminateAfterLastWindowClosed",
+"setupMainMenu",
+"setupMenuBar",
+"add",
+"startListening",
+"stopListening",
+"showOverlay",
+"hideOverlay",
+"getAnswer",
+"answerScreen",
+"setupHotKeys"
+]
+},
+{
+"path": "Package.swift",
+"lang": "swift",
+"lines": 16,
+"summary": "",
+"symbols": []
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 269,
+"summary": "Interview Copilot for macOS",
+"symbols": []
+},
+{
+"path": "make_icon.swift",
+"lang": "swift",
+"lines": 73,
+"summary": "Turn a raw square art PNG (possibly on a dark background) into a proper macOS",
+"symbols": []
+},
+{
+"path": "build_app.sh",
+"lang": "shell",
+"lines": 73,
+"summary": "Build InterviewCopilot and wrap it in a proper .app bundle so macOS will",
+"symbols": []
+},
+{
+"path": "INSTALL.md",
+"lang": "doc",
+"lines": 77,
+"summary": "Install — Interview Copilot (macOS)",
+"symbols": []
+},
+{
+"path": "package.sh",
+"lang": "shell",
+"lines": 19,
+"summary": "Build the app and produce a distributable zip for a GitHub Release.",
+"symbols": []
+},
+{
+"path": "Sources/InterviewCopilot/AIProvider.swift",
+"lang": "swift",
+"lines": 479,
+"summary": "A single turn of the interview transcript that we send to the model.",
+"symbols": [
+"TranscriptSegment",
+"Speaker",
+"AnswerStyle",
+"AIProvider",
+"AnthropicProvider",
+"OpenAIProvider",
+"GeminiProvider",
+"EchoProvider",
+"streamSuggestion",
+"copilotSystemPrompt",
+"copilotUserPrompt",
+"run"
+]
+},
+{
+"path": "Sources/InterviewCopilot/CopilotViewModel.swift",
+"lang": "swift",
+"lines": 406,
+"summary": "",
+"symbols": [
+"CopilotViewModel",
+"makeEngines",
+"make",
+"toggle",
+"setMic",
+"rebuildProvider",
+"start",
+"isScreenPermissionError",
+"openScreenRecordingSettings",
+"stop",
+"handleInterviewer",
+"handleMe",
+"requestSuggestion",
+"answerFromScreen"
+]
+},
+{
+"path": "Sources/InterviewCopilot/ContentView.swift",
+"lang": "swift",
+"lines": 273,
+"summary": "",
+"symbols": [
+"ContentView",
+"contextEditor",
+"line"
+]
+},
+{
+"path": "Sources/InterviewCopilot/AppSettings.swift",
+"lang": "swift",
+"lines": 233,
+"summary": "Persisted user settings (provider choice, API keys, model). Stored in",
+"symbols": [
+"AppSettings",
+"ProviderKind",
+"TranscriptionEngine",
+"SettingsView",
+"field"
+]
+},
+{
+"path": "Sources/InterviewCopilot/AudioCapture.swift",
+"lang": "swift",
+"lines": 165,
+"summary": "",
+"symbols": [
+"AudioCapture",
+"Once",
+"startSystemAudio",
+"stopSystemAudio",
+"startMic",
+"stopMic",
+"convert",
+"stream",
+"converterForSystem",
+"pcmBuffer"
+]
+},
+{
+"path": "Sources/InterviewCopilot/DeepgramEngine.swift",
+"lang": "swift",
+"lines": 140,
+"summary": "Streaming speech-to-text via Deepgram's realtime WebSocket API. Much more",
+"symbols": [
+"DeepgramEngine",
+"start",
+"receive",
+"handle",
+"append",
+"stop"
+]
+},
+{
+"path": "Sources/InterviewCopilot/Transcriber.swift",
+"lang": "swift",
+"lines": 105,
+"summary": "A streaming speech-to-text engine. We run two instances (interviewer + you),",
+"symbols": [
+"SpeechEngine",
+"Transcriber",
+"start",
+"append",
+"stop",
+"requestAuthorization",
+"restartAfterFinal"
+]
+},
+{
+"path": "Sources/InterviewCopilot/HotKeys.swift",
+"lang": "swift",
+"lines": 77,
+"summary": "System-wide hotkeys via Carbon's RegisterEventHotKey. Unlike NSEvent global",
+"symbols": [
+"HotKeyCenter",
+"Shortcut",
+"Shortcuts",
+"register",
+"installHandlerIfNeeded",
+"fourCharCode"
+]
+},
+{
+"path": "Sources/InterviewCopilot/ScreenGrabber.swift",
+"lang": "swift",
+"lines": 45,
+"summary": "Captures a single still frame of the main display as PNG data, for the",
+"symbols": [
+"ScreenGrabber",
+"capturePNG",
+"png"
+]
+}
+]
+}

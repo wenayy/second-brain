@@ -10,7 +10,8 @@ remote: "https://github.com/wenayy/tRPC-project"
 last_commit: "2025-09-08"
 fingerprint: "733534ffa30ed749"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:44"
+indexed_at: "2026-12-17T23:16:19"
+tags: ["project", "type/backend", "status/paused", "stack/trpc", "stack/typescript"]
 ---
 
 # tRPC-project
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:44"
 > tRPC-project (typescript project).
 
 **Type:** Backend, infra and DevOps · **Status:** paused · **Repo:** https://github.com/wenayy/tRPC-project · **Last commit:** 2025-09-08
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Backend- infra and DevOps]] · [[Tech - trpc]] · [[Tech - typescript]] · code map: [[code/trpc-project|trpc-project code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

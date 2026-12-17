@@ -1,0 +1,336 @@
+{
+"file_count": 26,
+"raw_tokens": 39514,
+"files": [
+{
+"path": "Package.swift",
+"lang": "swift",
+"lines": 21,
+"summary": "",
+"symbols": []
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 156,
+"summary": "",
+"symbols": []
+},
+{
+"path": "SOUNDS-LICENSE.md",
+"lang": "doc",
+"lines": 56,
+"summary": "Sound licenses",
+"symbols": []
+},
+{
+"path": "Sources/OpenThock/MenuView.swift",
+"lang": "swift",
+"lines": 377,
+"summary": "",
+"symbols": [
+"MenuView",
+"PackCategory",
+"Card",
+"SectionTitle",
+"ToggleRow",
+"SwitchRow",
+"SwitchSwatch",
+"TonePadSection",
+"Color"
+]
+},
+{
+"path": "Sources/OpenThock/AppState.swift",
+"lang": "swift",
+"lines": 305,
+"summary": "",
+"symbols": [
+"AppState",
+"startMonitoring",
+"resetPermission",
+"requestPermission",
+"handle",
+"handleDing",
+"playDing",
+"play",
+"reloadPacks",
+"loadSelectedPack",
+"previewPack",
+"preview",
+"openPacksFolder",
+"applyVolume"
+]
+},
+{
+"path": "Sources/OpenThock/Synth.swift",
+"lang": "swift",
+"lines": 288,
+"summary": "Procedurally generated switch sets so the app works out of the box without",
+"symbols": [
+"Synth",
+"Style",
+"Biquad",
+"SplitMix64",
+"ensureBuiltInPacks",
+"generatePack",
+"keySound",
+"jitter",
+"sharedSounds",
+"click",
+"bell",
+"ding",
+"addResonantBurst",
+"fadeOut"
+]
+},
+{
+"path": "Sources/OpenThock/SoundPack.swift",
+"lang": "swift",
+"lines": 279,
+"summary": "`pack.json` beside the audio files. All fields are optional.",
+"symbols": [
+"PackManifest",
+"PackInfo",
+"PackStore",
+"AudioIO",
+"Clip",
+"SoundBank",
+"Entry",
+"StableHash",
+"hash",
+"installBundledPacks",
+"readManifest",
+"writeManifest",
+"list",
+"scanFiles"
+]
+},
+{
+"path": "Sources/OpenThock/Recorder.swift",
+"lang": "swift",
+"lines": 279,
+"summary": "Continuously captures the microphone into a ring buffer addressable by mach host time,",
+"symbols": [
+"MicCapture",
+"TakeExtractor",
+"Take",
+"KeyboardRecorder",
+"Phase",
+"start",
+"stop",
+"append",
+"frame",
+"copy",
+"extract",
+"onset",
+"clip",
+"clear"
+]
+},
+{
+"path": "Sources/OpenThock/KeyMap.swift",
+"lang": "swift",
+"lines": 222,
+"summary": "Families of keys that sound alike. Used for fallbacks and per-group gain.",
+"symbols": [
+"KeyGroup",
+"KeyDef",
+"KeyMap",
+"rows",
+"pan",
+"idForMediaKey",
+"build",
+"row",
+"hidden"
+]
+},
+{
+"path": "Sources/OpenThock/SelfTest.swift",
+"lang": "swift",
+"lines": 156,
+"summary": "`OpenThock --self-test`: headless checks for the parts that don't need a GUI,",
+"symbols": [
+"SelfTest",
+"run",
+"check",
+"renderDemo"
+]
+},
+{
+"path": "Sources/CMixer/cmixer.c",
+"lang": "c",
+"lines": 209,
+"summary": "include \"cmixer.h\"",
+"symbols": []
+},
+{
+"path": "Sources/OpenThock/InputMonitor.swift",
+"lang": "swift",
+"lines": 179,
+"summary": "A physical input worth a sound.",
+"symbols": [
+"InputEvent",
+"InputMonitor",
+"HostClock",
+"requestPermission",
+"start",
+"stop",
+"emit",
+"handle",
+"press",
+"handleModifier",
+"handleSystemDefined",
+"seconds"
+]
+},
+{
+"path": "Sources/OpenThock/AudioOutput.swift",
+"lang": "swift",
+"lines": 149,
+"summary": "",
+"symbols": [
+"OutputDevice",
+"AudioDevices",
+"AudioOutput",
+"address",
+"string",
+"uint32",
+"defaultOutput",
+"all",
+"device",
+"isHeadphones",
+"onChange",
+"use",
+"restart",
+"setLowLatencyBuffer"
+]
+},
+{
+"path": "Sources/OpenThock/RecorderView.swift",
+"lang": "swift",
+"lines": 133,
+"summary": "",
+"symbols": [
+"RecorderView",
+"LevelMeter",
+"keyCap",
+"save"
+]
+},
+{
+"path": "Sources/OpenThock/WelcomeView.swift",
+"lang": "swift",
+"lines": 91,
+"summary": "First-run guide. Shown automatically until Input Monitoring is granted.",
+"symbols": [
+"WelcomeWindow",
+"WelcomeView",
+"Step",
+"show",
+"close"
+]
+},
+{
+"path": "Sources/OpenThock/MechvibesImport.swift",
+"lang": "swift",
+"lines": 86,
+"summary": "Converts a Mechvibes pack (config.json + audio) to OpenThock's layout. Mechvibes keys",
+"symbols": [
+"MechvibesImporter",
+"Config",
+"Define",
+"runPanel",
+"importPack"
+]
+},
+{
+"path": "Sources/OpenThock/SoundPlayer.swift",
+"lang": "swift",
+"lines": 86,
+"summary": "",
+"symbols": [
+"DingStyle",
+"SpatialMode",
+"SoundPlayer",
+"trigger"
+]
+},
+{
+"path": "scripts/import-keyclick-packs.py",
+"lang": "python",
+"lines": 75,
+"summary": "Converts the per-key Mechvibes recordings published by KeyClick",
+"symbols": []
+},
+{
+"path": "scripts/make-icon.swift",
+"lang": "swift",
+"lines": 70,
+"summary": "Renders the OpenThock app icon: swift scripts/make-icon.swift <out.png>",
+"symbols": [
+"color",
+"gradient"
+]
+},
+{
+"path": "scripts/import-kbsim-packs.py",
+"lang": "python",
+"lines": 66,
+"summary": "Imports the MIT-licensed kbsim recordings (https://github.com/tplai/kbsim, by Thomas Lai)",
+"symbols": [
+"sources"
+]
+},
+{
+"path": "Sources/OpenThock/Stats.swift",
+"lang": "swift",
+"lines": 50,
+"summary": "Keystroke counters, persisted to UserDefaults (Klack has a similar \"Stats\" tab).",
+"symbols": [
+"Stats",
+"record",
+"save",
+"dayString"
+]
+},
+{
+"path": "Sources/CMixer/include/cmixer.h",
+"lang": "c",
+"lines": 51,
+"summary": "ifndef CMIXER_H",
+"symbols": []
+},
+{
+"path": "scripts/build-app.sh",
+"lang": "shell",
+"lines": 35,
+"summary": "Builds dist/OpenThock.app (universal, release, ad-hoc signed unless CODESIGN_IDENTITY is set).",
+"symbols": []
+},
+{
+"path": "Sources/OpenThock/OpenThockApp.swift",
+"lang": "swift",
+"lines": 44,
+"summary": "",
+"symbols": [
+"Main",
+"OpenThockApp"
+]
+},
+{
+"path": "scripts/make-dmg.sh",
+"lang": "shell",
+"lines": 15,
+"summary": "Packages dist/OpenThock.app into dist/OpenThock.dmg (drag-to-Applications) and a .zip.",
+"symbols": []
+},
+{
+"path": "docs/REVERSE_ENGINEERING.md",
+"lang": "doc",
+"lines": 134,
+"summary": "How Klack works — reverse-engineering notes",
+"symbols": []
+}
+]
+}

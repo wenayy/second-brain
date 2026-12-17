@@ -9,7 +9,8 @@ remote: "https://github.com/wenayy/livekeep"
 last_commit: "2026-10-15"
 fingerprint: "1373a93a5a37234c"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:42"
+indexed_at: "2026-12-17T23:16:16"
+tags: ["project", "type/browser-extension", "status/paused", "stack/javascript", "topic/youtube"]
 ---
 
 # LiveKeep
@@ -17,6 +18,10 @@ indexed_at: "2026-12-17T23:04:42"
 > One click records the livestream you're watching and saves it to your Google Drive or your computer as it goes.
 
 **Type:** Browser extensions · **Status:** paused · **Repo:** https://github.com/wenayy/livekeep · **Last commit:** 2026-10-15
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Browser extensions]] · [[Tech - javascript]] · [[Topic - YouTube]] · code map: [[code/livekeep|livekeep code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

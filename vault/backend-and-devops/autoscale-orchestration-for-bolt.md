@@ -10,7 +10,8 @@ remote: "https://github.com/wenayy/autoScale-orchestration-for-BOLT"
 last_commit: "2025-08-26"
 fingerprint: "67f42cbf11b053ec"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:40"
+indexed_at: "2026-12-17T23:16:14"
+tags: ["project", "type/backend", "status/paused", "stack/express", "stack/typescript"]
 ---
 
 # autoScale-orchestration-for-BOLT
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:40"
 > Autoscale orchestration of the BOLT type app
 
 **Type:** Backend, infra and DevOps · **Status:** paused · **Repo:** https://github.com/wenayy/autoScale-orchestration-for-BOLT · **Last commit:** 2025-08-26
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Backend- infra and DevOps]] · [[Tech - express]] · [[Tech - typescript]] · code map: [[code/autoscale-orchestration-for-bolt|autoscale-orchestration-for-bolt code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

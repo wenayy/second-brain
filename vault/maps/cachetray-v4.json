@@ -1,0 +1,886 @@
+{
+"file_count": 83,
+"raw_tokens": 206803,
+"files": [
+{
+"path": "popup.css",
+"lang": "css",
+"lines": 2621,
+"summary": "::before,",
+"symbols": []
+},
+{
+"path": "popup.js",
+"lang": "javascript",
+"lines": 2224,
+"summary": "",
+"symbols": [
+"getImageObjectUrl",
+"generateThumb",
+"revokeImgCache",
+"applyCollectionState",
+"imgDbDeleteIfUnreferenced",
+"isLightTheme",
+"linkDisplayName",
+"saveData",
+"seedDemoData",
+"loadData",
+"getTimeStr",
+"copyText",
+"execCopy",
+"getImageSource"
+]
+},
+{
+"path": "transfer-worker/src/index.js",
+"lang": "javascript",
+"lines": 484,
+"summary": "",
+"symbols": [
+"newPairCode",
+"normalizePairCode",
+"cors",
+"bodyJson",
+"authenticate",
+"pairingCount",
+"canUsePhone",
+"pairedMacs",
+"accountStatus",
+"insertPairing",
+"rateLimited",
+"signer",
+"signedUrl",
+"register"
+],
+"imports": [
+"transfer-worker/src/plans.js",
+"transfer-worker/src/billing.js"
+]
+},
+{
+"path": "background.js",
+"lang": "javascript",
+"lines": 716,
+"summary": "",
+"symbols": [
+"seedDemoData",
+"loadData",
+"saveData",
+"compressImageDataUrl",
+"imageNameFromTab",
+"enqueueSave",
+"addStoredNote",
+"ensureOffscreenDocument",
+"readClipboardViaOffscreen",
+"hasHostPermission",
+"registerContentScripts",
+"injectContentScriptIntoOpenTabs",
+"maybeSendCaptureToast",
+"setupContextMenus"
+]
+},
+{
+"path": "cachetraywebsite/index.html",
+"lang": "html",
+"lines": 3378,
+"summary": "",
+"symbols": []
+},
+{
+"path": "popup.html",
+"lang": "html",
+"lines": 268,
+"summary": "",
+"symbols": []
+},
+{
+"path": "mobile/src/App.js",
+"lang": "javascript",
+"lines": 200,
+"summary": "",
+"symbols": [
+"App",
+"login",
+"save",
+"addClip",
+"logout"
+],
+"imports": [
+"mobile/src/firebase.js",
+"mobile/src/cachetrayStore.js",
+"mobile/src/model.js",
+"mobile/src/config.js"
+]
+},
+{
+"path": "cachetraywebsite/blog/index.html",
+"lang": "html",
+"lines": 113,
+"summary": "",
+"symbols": []
+},
+{
+"path": "manifest.json",
+"lang": "config",
+"lines": 71,
+"summary": "",
+"symbols": []
+},
+{
+"path": "mobile/index.js",
+"lang": "javascript",
+"lines": 5,
+"summary": "",
+"symbols": [],
+"imports": [
+"mobile/src/App.js"
+]
+},
+{
+"path": "content-script.js",
+"lang": "javascript",
+"lines": 990,
+"summary": "",
+"symbols": [
+"onFocusIn",
+"normalizeClipboardText",
+"toComparisonKey",
+"imageQuickHash",
+"syncLastStoredFromQuicknotesValue",
+"loadLastStored",
+"showCaptureToast",
+"sendCopiedText",
+"sendCopiedImage",
+"targetLooksLikeImage",
+"requestClipboardImageCheck",
+"readClipboardAfterInteraction",
+"scheduleClipboardRead",
+"onKeydownInteraction"
+]
+},
+{
+"path": "qr-code.js",
+"lang": "javascript",
+"lines": 4,
+"summary": "",
+"symbols": []
+},
+{
+"path": "mobile/package.json",
+"lang": "config",
+"lines": 24,
+"summary": "",
+"symbols": []
+},
+{
+"path": "transfer-worker/package.json",
+"lang": "config",
+"lines": 20,
+"summary": "",
+"symbols": []
+},
+{
+"path": "cloud-sync.js",
+"lang": "javascript",
+"lines": 217,
+"summary": "exported CacheTrayCloud",
+"symbols": [
+"configured",
+"randomId",
+"byteLength",
+"sanitizeForCloud",
+"hasSyncableContent",
+"chooseSyncDirection",
+"mergeCloudWithLocalImages",
+"authBase",
+"tokenBase",
+"firestoreDocumentUrl",
+"parseResponse",
+"authRecord",
+"RestClient"
+]
+},
+{
+"path": "transfer-ui.js",
+"lang": "javascript",
+"lines": 293,
+"summary": "exported CacheTrayTransferUI",
+"symbols": [
+"error",
+"close",
+"call",
+"refresh",
+"refreshState",
+"displayQr",
+"showQr",
+"showPendingQrOrStart",
+"showInstall",
+"send",
+"makeButton",
+"byId"
+]
+},
+{
+"path": "transfer-worker/src/billing.js",
+"lang": "javascript",
+"lines": 182,
+"summary": "",
+"symbols": [
+"dodo",
+"verifyWebhook",
+"effectiveDevice",
+"billingSummary",
+"applySubscription",
+"webhook",
+"checkout",
+"portal",
+"restore",
+"json",
+"fail",
+"sha256",
+"billingConfigured"
+],
+"imports": [
+"transfer-worker/src/plans.js"
+]
+},
+{
+"path": "cachetraywebsite/received.js",
+"lang": "javascript",
+"lines": 736,
+"summary": "",
+"symbols": [
+"setSection",
+"setTabCount",
+"updatePairingStatus",
+"connectionUnavailable",
+"renderConnections",
+"showError",
+"notify",
+"updatePairCode",
+"api",
+"applyDevice",
+"connectFromQr",
+"stopScan",
+"scanConnectId",
+"startScan"
+]
+},
+{
+"path": "mobile/src/model.js",
+"lang": "javascript",
+"lines": 39,
+"summary": "",
+"symbols": [
+"addTextClip",
+"deleteClip",
+"emptyState"
+]
+},
+{
+"path": "shared.js",
+"lang": "javascript",
+"lines": 339,
+"summary": "CacheTray – Shared utilities",
+"symbols": [
+"openImageDb",
+"imgDbStore",
+"imgDbGet",
+"imgDbGetRetry",
+"imgDbDelete",
+"imgDbDeleteIfUnreferenced",
+"normalizeStoredData",
+"looksLikeUrl",
+"toLinkUrl",
+"looksLikeCode",
+"detectType",
+"guessLang",
+"normalizeTextKey",
+"imageComparisonKey"
+]
+},
+{
+"path": "transfer-controller.js",
+"lang": "javascript",
+"lines": 260,
+"summary": "exported CacheTrayTransfer",
+"symbols": [
+"serialized",
+"configured",
+"api",
+"devices",
+"senderIdentity",
+"saveSender",
+"accountStatus",
+"pair",
+"disconnect",
+"startConnect",
+"pendingConnect",
+"clearConnectSession",
+"connectStatus",
+"resumeConnect"
+]
+},
+{
+"path": "billing-ui.js",
+"lang": "javascript",
+"lines": 153,
+"summary": "",
+"symbols": [
+"call",
+"render",
+"load",
+"open",
+"action",
+"byId",
+"close"
+]
+},
+{
+"path": "sidebar.html",
+"lang": "html",
+"lines": 170,
+"summary": "",
+"symbols": []
+},
+{
+"path": "collection-store.js",
+"lang": "javascript",
+"lines": 155,
+"summary": "Shared collection patches. Only the background worker commits collection metadata.",
+"symbols": [
+"normalize",
+"fields",
+"changed",
+"mapWorkspaces",
+"diff",
+"applyFields",
+"apply",
+"Client",
+"clone",
+"equal",
+"safeKey",
+"workspaceId",
+"revision"
+]
+},
+{
+"path": "transfer-worker/src/plans.js",
+"lang": "javascript",
+"lines": 40,
+"summary": "",
+"symbols": [
+"limits",
+"selectClips",
+"imageUsage",
+"reserveImage",
+"positive"
+]
+},
+{
+"path": "offscreen.js",
+"lang": "javascript",
+"lines": 183,
+"summary": "",
+"symbols": [
+"blobToDataUrl",
+"imageHash",
+"textHash",
+"inferTextFromHtml",
+"execCommandPasteRead",
+"readClipboardPayload",
+"readClipboardPayloadLocked",
+"pollClipboard",
+"cleanup",
+"onPaste"
+]
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 113,
+"summary": "",
+"symbols": []
+},
+{
+"path": "cloud-controller.js",
+"lang": "javascript",
+"lines": 143,
+"summary": "exported CacheTrayCloudController",
+"symbols": [
+"getStored",
+"setStatus",
+"getAuth",
+"validAuth",
+"deviceId",
+"status",
+"launchGoogleSignIn",
+"signIn",
+"signOut",
+"syncNow",
+"scheduleUpload"
+]
+},
+{
+"path": "mobile/src/firebase.js",
+"lang": "javascript",
+"lines": 30,
+"summary": "",
+"symbols": [],
+"imports": [
+"mobile/src/config.js"
+]
+},
+{
+"path": "mobile/src/config.js",
+"lang": "javascript",
+"lines": 26,
+"summary": "These are public application identifiers, not secrets. Use the same Firebase",
+"symbols": []
+},
+{
+"path": "cloud-ui.js",
+"lang": "javascript",
+"lines": 98,
+"summary": "",
+"symbols": [
+"message",
+"relativeTime",
+"setHidden",
+"render",
+"refresh",
+"run",
+"byId"
+]
+},
+{
+"path": "image-health.js",
+"lang": "javascript",
+"lines": 57,
+"summary": "",
+"symbols": [
+"mb"
+]
+},
+{
+"path": "injected.js",
+"lang": "javascript",
+"lines": 98,
+"summary": "",
+"symbols": [
+"isDoubleClickCapture",
+"blobToBase64",
+"postToContentScript"
+]
+},
+{
+"path": "generate-icons.html",
+"lang": "html",
+"lines": 58,
+"summary": "",
+"symbols": []
+},
+{
+"path": "image-health.html",
+"lang": "html",
+"lines": 29,
+"summary": "",
+"symbols": []
+},
+{
+"path": "SHARE_PACKAGE_README.txt",
+"lang": "doc",
+"lines": 16,
+"summary": "",
+"symbols": []
+},
+{
+"path": "firebase-config.js",
+"lang": "javascript",
+"lines": 19,
+"summary": "CacheTray cloud-sync configuration.",
+"symbols": []
+},
+{
+"path": "sidebar.css",
+"lang": "css",
+"lines": 32,
+"summary": "Sidebar panel overrides — applied on top of popup.css",
+"symbols": []
+},
+{
+"path": "cachetraywebsite/privacy.html",
+"lang": "html",
+"lines": 317,
+"summary": "",
+"symbols": []
+},
+{
+"path": "offscreen.html",
+"lang": "html",
+"lines": 12,
+"summary": "",
+"symbols": []
+},
+{
+"path": "transfer-config.js",
+"lang": "javascript",
+"lines": 3,
+"summary": "Set this to the deployed transfer Worker URL. No R2 credentials belong in the extension.",
+"symbols": []
+},
+{
+"path": "QR_CODE_LICENSE.txt",
+"lang": "doc",
+"lines": 4,
+"summary": "",
+"symbols": []
+},
+{
+"path": "theme-boot.js",
+"lang": "javascript",
+"lines": 6,
+"summary": "",
+"symbols": []
+},
+{
+"path": "cachetraywebsite/blog/clipboard-manager-ai-workflows.html",
+"lang": "html",
+"lines": 220,
+"summary": "",
+"symbols": []
+},
+{
+"path": "cachetraywebsite/blog/send-code-snippets-to-ai.html",
+"lang": "html",
+"lines": 213,
+"summary": "",
+"symbols": []
+},
+{
+"path": "cachetraywebsite/received.css",
+"lang": "css",
+"lines": 154,
+"summary": "",
+"symbols": []
+},
+{
+"path": "cachetraywebsite/blog/best-ai-clipboard-extension.html",
+"lang": "html",
+"lines": 220,
+"summary": "",
+"symbols": []
+},
+{
+"path": "cachetraywebsite/blog/collect-research-links-for-claude.html",
+"lang": "html",
+"lines": 187,
+"summary": "",
+"symbols": []
+},
+{
+"path": "cachetraywebsite/blog/send-screenshots-to-chatgpt.html",
+"lang": "html",
+"lines": 173,
+"summary": "",
+"symbols": []
+},
+{
+"path": "mobile/src/cachetrayStore.js",
+"lang": "javascript",
+"lines": 37,
+"summary": "",
+"symbols": [
+"loadCachedState",
+"watchCloudState",
+"writeCloudState",
+"cacheKey"
+],
+"imports": [
+"mobile/src/firebase.js",
+"mobile/src/model.js"
+]
+},
+{
+"path": "cachetraywebsite/received.html",
+"lang": "html",
+"lines": 71,
+"summary": "",
+"symbols": []
+},
+{
+"path": "scripts/package-extension.cjs",
+"lang": "javascript",
+"lines": 40,
+"summary": "",
+"symbols": []
+},
+{
+"path": "cachetraywebsite/support.html",
+"lang": "html",
+"lines": 32,
+"summary": "",
+"symbols": []
+},
+{
+"path": "scripts/prepare-pages.cjs",
+"lang": "javascript",
+"lines": 21,
+"summary": "",
+"symbols": [
+"copy"
+]
+},
+{
+"path": "cachetraywebsite/sw.js",
+"lang": "javascript",
+"lines": 18,
+"summary": "",
+"symbols": []
+},
+{
+"path": "cachetraywebsite/billing-return.html",
+"lang": "html",
+"lines": 8,
+"summary": "",
+"symbols": []
+},
+{
+"path": "cachetraywebsite/404.html",
+"lang": "html",
+"lines": 3,
+"summary": "",
+"symbols": []
+},
+{
+"path": "cachetraywebsite/transfer-config.js",
+"lang": "javascript",
+"lines": 3,
+"summary": "Same deployed Worker URL as the extension's transfer-config.js.",
+"symbols": []
+},
+{
+"path": "cachetraywebsite/robots.txt",
+"lang": "doc",
+"lines": 5,
+"summary": "",
+"symbols": []
+},
+{
+"path": "transfer-worker/tools/qr-entry.js",
+"lang": "javascript",
+"lines": 4,
+"summary": "",
+"symbols": []
+},
+{
+"path": "transfer-worker/test/sqlite-env.js",
+"lang": "javascript",
+"lines": 43,
+"summary": "Execute actual migrations and SQL, rather than simulating query text with maps.",
+"symbols": [
+"fakeEnv"
+]
+},
+{
+"path": "tests/browser-release.cjs",
+"lang": "javascript",
+"lines": 170,
+"summary": "",
+"symbols": [
+"clipboardValue"
+]
+},
+{
+"path": "transfer-worker/migrations/0004_billing_and_usage.sql",
+"lang": "sql",
+"lines": 37,
+"summary": "Short-lived reservations prevent concurrent uploads exceeding an inbox limit.",
+"symbols": []
+},
+{
+"path": "transfer-worker/migrations/0001_init.sql",
+"lang": "sql",
+"lines": 40,
+"summary": "",
+"symbols": []
+},
+{
+"path": "transfer-worker/migrations/0002_phone_sync.sql",
+"lang": "sql",
+"lines": 25,
+"summary": "",
+"symbols": []
+},
+{
+"path": "transfer-worker/migrations/0006_billing_environment.sql",
+"lang": "sql",
+"lines": 7,
+"summary": "Historical records were all created in sandbox before live was enabled.",
+"symbols": []
+},
+{
+"path": "transfer-worker/migrations/0005_daily_image_quota.sql",
+"lang": "sql",
+"lines": 8,
+"summary": "",
+"symbols": []
+},
+{
+"path": "transfer-worker/migrations/0003_device_plans.sql",
+"lang": "sql",
+"lines": 3,
+"summary": "Entitlement is server-controlled. Clients cannot set or change it.",
+"symbols": []
+},
+{
+"path": "transfer-worker/migrations/0002_pair_attempts.sql",
+"lang": "sql",
+"lines": 6,
+"summary": "",
+"symbols": []
+},
+{
+"path": "tests/fixtures/offscreen-disabled.js",
+"lang": "javascript",
+"lines": 2,
+"summary": "Isolated browser-test fixture: never read or write the user's system clipboard.",
+"symbols": []
+},
+{
+"path": "transfer-worker/test/billing.test.js",
+"lang": "javascript",
+"lines": 255,
+"summary": "",
+"symbols": [
+"call",
+"paired",
+"signedEvent",
+"image",
+"send"
+],
+"imports": [
+"transfer-worker/src/index.js",
+"transfer-worker/test/sqlite-env.js",
+"transfer-worker/src/billing.js"
+]
+},
+{
+"path": "transfer-worker/test/flow.test.js",
+"lang": "javascript",
+"lines": 175,
+"summary": "",
+"symbols": [
+"call"
+],
+"imports": [
+"transfer-worker/src/index.js",
+"transfer-worker/test/sqlite-env.js"
+]
+},
+{
+"path": "tests/collection-store.test.js",
+"lang": "javascript",
+"lines": 137,
+"summary": "",
+"symbols": [
+"initial"
+]
+},
+{
+"path": "tests/billing-ui.test.js",
+"lang": "javascript",
+"lines": 105,
+"summary": "",
+"symbols": [
+"harness",
+"node"
+]
+},
+{
+"path": "tests/selection-capture.test.js",
+"lang": "javascript",
+"lines": 95,
+"summary": "",
+"symbols": [
+"harness"
+]
+},
+{
+"path": "tests/phone-pairing.test.js",
+"lang": "javascript",
+"lines": 97,
+"summary": "",
+"symbols": [
+"harness"
+]
+},
+{
+"path": "tests/phone-status.test.js",
+"lang": "javascript",
+"lines": 48,
+"summary": "",
+"symbols": [
+"harness",
+"element",
+"node"
+]
+},
+{
+"path": "tests/cloud-sync.test.js",
+"lang": "javascript",
+"lines": 103,
+"summary": "",
+"symbols": [
+"fetchMock"
+],
+"imports": [
+"cloud-sync.js"
+]
+},
+{
+"path": "tests/capture-security.test.js",
+"lang": "javascript",
+"lines": 62,
+"summary": "",
+"symbols": [
+"respond"
+]
+},
+{
+"path": "tests/phone-send-history.test.js",
+"lang": "javascript",
+"lines": 41,
+"summary": "",
+"symbols": [
+"harness"
+]
+},
+{
+"path": "tests/image-storage.test.js",
+"lang": "javascript",
+"lines": 60,
+"summary": "",
+"symbols": [
+"imageDbHarness"
+]
+},
+{
+"path": "tests/background-transfer-errors.test.js",
+"lang": "javascript",
+"lines": 29,
+"summary": "",
+"symbols": []
+},
+{
+"path": "mobile/tests/model.test.js",
+"lang": "javascript",
+"lines": 23,
+"summary": "",
+"symbols": [],
+"imports": [
+"mobile/src/model.js"
+]
+}
+]
+}

@@ -1,0 +1,858 @@
+{
+"file_count": 492,
+"raw_tokens": 160480,
+"files": [
+{
+"path": "medium/3630-total-characters-in-string-after-transformations-ii/README.md",
+"lang": "doc",
+"lines": 90,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/3902-maximize-spanning-tree-stability-with-upgrades/README.md",
+"lang": "doc",
+"lines": 80,
+"summary": "",
+"symbols": []
+},
+{
+"path": "3348-minimum-cost-walk-in-weighted-graph/README.md",
+"lang": "doc",
+"lines": 55,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/36-valid-sudoku/README.md",
+"lang": "doc",
+"lines": 58,
+"summary": "",
+"symbols": []
+},
+{
+"path": "3001-apply-operations-to-maximize-score/apply-operations-to-maximize-score.cpp",
+"lang": "c++",
+"lines": 114,
+"summary": "",
+"symbols": [
+"Solution"
+]
+},
+{
+"path": "medium/3732-calculate-score-after-performing-instructions/README.md",
+"lang": "doc",
+"lines": 94,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/2178-walking-robot-simulation-ii/README.md",
+"lang": "doc",
+"lines": 56,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2220-find-all-possible-recipes-from-given-supplies/README.md",
+"lang": "doc",
+"lines": 52,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/3629-total-characters-in-string-after-transformations-i/README.md",
+"lang": "doc",
+"lines": 80,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/3781-maximize-the-distance-between-points-on-a-square/README.md",
+"lang": "doc",
+"lines": 69,
+"summary": "",
+"symbols": []
+},
+{
+"path": "3657-check-if-grid-can-be-cut-into-sections/README.md",
+"lang": "doc",
+"lines": 68,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2145-grid-game/README.md",
+"lang": "doc",
+"lines": 49,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/3832-minimum-cost-to-reach-every-position/README.md",
+"lang": "doc",
+"lines": 55,
+"summary": "",
+"symbols": []
+},
+{
+"path": "1387-find-elements-in-a-contaminated-binary-tree/README.md",
+"lang": "doc",
+"lines": 76,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/2180-maximum-number-of-tasks-you-can-assign/README.md",
+"lang": "doc",
+"lines": 55,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/3974-xor-after-range-multiplication-queries-i/README.md",
+"lang": "doc",
+"lines": 62,
+"summary": "",
+"symbols": []
+},
+{
+"path": "3001-apply-operations-to-maximize-score/README.md",
+"lang": "doc",
+"lines": 50,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/3819-count-covered-buildings/README.md",
+"lang": "doc",
+"lines": 84,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/1995-finding-pairs-with-a-certain-sum/README.md",
+"lang": "doc",
+"lines": 50,
+"summary": "",
+"symbols": []
+},
+{
+"path": "3434-find-the-number-of-distinct-colors-among-the-balls/README.md",
+"lang": "doc",
+"lines": 59,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2888-minimum-index-of-a-valid-split/README.md",
+"lang": "doc",
+"lines": 55,
+"summary": "",
+"symbols": []
+},
+{
+"path": "1876-map-of-highest-peak/README.md",
+"lang": "doc",
+"lines": 56,
+"summary": "",
+"symbols": []
+},
+{
+"path": "268-missing-number/README.md",
+"lang": "doc",
+"lines": 70,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/3243-count-the-number-of-powerful-integers/README.md",
+"lang": "doc",
+"lines": 46,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/3902-maximize-spanning-tree-stability-with-upgrades/maximize-spanning-tree-stability-with-upgrades.cpp",
+"lang": "c++",
+"lines": 117,
+"summary": "",
+"symbols": [
+"Edge",
+"DSU",
+"Solution"
+]
+},
+{
+"path": "medium/1840-minimize-hamming-distance-after-swap-operations/README.md",
+"lang": "doc",
+"lines": 47,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/3628-find-minimum-time-to-reach-last-room-ii/README.md",
+"lang": "doc",
+"lines": 62,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/2262-solving-questions-with-brainpower/README.md",
+"lang": "doc",
+"lines": 51,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/2915-count-of-interesting-subarrays/README.md",
+"lang": "doc",
+"lines": 56,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/1977-minimum-interval-to-include-each-query/README.md",
+"lang": "doc",
+"lines": 42,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/3241-divide-array-into-arrays-with-max-difference/README.md",
+"lang": "doc",
+"lines": 65,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/443-string-compression/README.md",
+"lang": "doc",
+"lines": 47,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/2199-two-furthest-houses-with-different-colors/README.md",
+"lang": "doc",
+"lines": 47,
+"summary": "",
+"symbols": []
+},
+{
+"path": "1477-product-of-the-last-k-numbers/README.md",
+"lang": "doc",
+"lines": 49,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2090-number-of-ways-to-arrive-at-destination/README.md",
+"lang": "doc",
+"lines": 42,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/237-delete-node-in-a-linked-list/README.md",
+"lang": "doc",
+"lines": 50,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/3627-find-minimum-time-to-reach-last-room-i/README.md",
+"lang": "doc",
+"lines": 61,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2265-partition-array-according-to-given-pivot/README.md",
+"lang": "doc",
+"lines": 46,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/3637-count-number-of-balanced-permutations/README.md",
+"lang": "doc",
+"lines": 62,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/2625-increment-submatrices-by-one/README.md",
+"lang": "doc",
+"lines": 40,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/3793-longest-palindrome-after-substring-concatenation-i/README.md",
+"lang": "doc",
+"lines": 63,
+"summary": "",
+"symbols": []
+},
+{
+"path": "3332-minimum-operations-to-exceed-threshold-value-ii/README.md",
+"lang": "doc",
+"lines": 48,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2793-count-the-number-of-complete-components/README.md",
+"lang": "doc",
+"lines": 41,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2551-apply-operations-to-an-array/README.md",
+"lang": "doc",
+"lines": 49,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/3621-minimum-operations-to-make-array-values-equal-to-k/README.md",
+"lang": "doc",
+"lines": 61,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2434-design-a-number-container-system/README.md",
+"lang": "doc",
+"lines": 45,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/496-next-greater-element-i/README.md",
+"lang": "doc",
+"lines": 42,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2707-merge-two-2d-arrays-by-summing-values/README.md",
+"lang": "doc",
+"lines": 50,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/3656-minimum-number-of-operations-to-make-elements-in-array-distinct/README.md",
+"lang": "doc",
+"lines": 63,
+"summary": "",
+"symbols": []
+},
+{
+"path": "1878-check-if-array-is-sorted-and-rotated/README.md",
+"lang": "doc",
+"lines": 59,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/150-evaluate-reverse-polish-notation/README.md",
+"lang": "doc",
+"lines": 54,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/3750-closest-equal-element-queries/README.md",
+"lang": "doc",
+"lines": 48,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/4119-minimum-distance-between-three-equal-elements-ii/README.md",
+"lang": "doc",
+"lines": 57,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2021-remove-all-occurrences-of-a-substring/README.md",
+"lang": "doc",
+"lines": 45,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/4115-minimum-distance-between-three-equal-elements-i/README.md",
+"lang": "doc",
+"lines": 57,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2588-maximum-number-of-points-from-grid-queries/README.md",
+"lang": "doc",
+"lines": 42,
+"summary": "",
+"symbols": []
+},
+{
+"path": "167-two-sum-ii-input-array-is-sorted/README.md",
+"lang": "doc",
+"lines": 44,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/141-linked-list-cycle/README.md",
+"lang": "doc",
+"lines": 43,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/290-word-pattern/README.md",
+"lang": "doc",
+"lines": 56,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/2415-count-the-number-of-ideal-arrays/README.md",
+"lang": "doc",
+"lines": 49,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/3637-count-number-of-balanced-permutations/count-number-of-balanced-permutations.cpp",
+"lang": "c++",
+"lines": 67,
+"summary": "",
+"symbols": [
+"Solution"
+]
+},
+{
+"path": "medium/1218-lowest-common-ancestor-of-deepest-leaves/README.md",
+"lang": "doc",
+"lines": 48,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/3600-find-the-k-th-character-in-string-game-i/README.md",
+"lang": "doc",
+"lines": 50,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/134-gas-station/README.md",
+"lang": "doc",
+"lines": 45,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/38-count-and-say/README.md",
+"lang": "doc",
+"lines": 50,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/2339-k-divisible-elements-subarrays/README.md",
+"lang": "doc",
+"lines": 50,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2310-minimum-operations-to-halve-array-sum/README.md",
+"lang": "doc",
+"lines": 45,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/3548-find-the-count-of-good-integers/README.md",
+"lang": "doc",
+"lines": 61,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/2358-number-of-ways-to-split-array/README.md",
+"lang": "doc",
+"lines": 44,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/1993-sum-of-all-subset-xor-totals/README.md",
+"lang": "doc",
+"lines": 59,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2665-minimum-time-to-repair-cars/README.md",
+"lang": "doc",
+"lines": 43,
+"summary": "",
+"symbols": []
+},
+{
+"path": "3475-minimum-operations-to-make-binary-array-elements-equal-to-one-i/README.md",
+"lang": "doc",
+"lines": 49,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/2280-count-good-triplets-in-an-array/README.md",
+"lang": "doc",
+"lines": 35,
+"summary": "",
+"symbols": []
+},
+{
+"path": "820-find-eventual-safe-states/README.md",
+"lang": "doc",
+"lines": 38,
+"summary": "",
+"symbols": []
+},
+{
+"path": "1819-construct-the-lexicographically-largest-valid-sequence/construct-the-lexicographically-largest-valid-sequence.cpp",
+"lang": "c++",
+"lines": 71,
+"summary": "",
+"symbols": [
+"Solution"
+]
+},
+{
+"path": "medium/3824-number-of-unique-xor-triplets-i/README.md",
+"lang": "doc",
+"lines": 58,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/2017-minimum-number-of-flips-to-make-the-binary-string-alternating/README.md",
+"lang": "doc",
+"lines": 49,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2685-first-completely-painted-row-or-column/README.md",
+"lang": "doc",
+"lines": 37,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2610-closest-prime-numbers-in-range/README.md",
+"lang": "doc",
+"lines": 45,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/1984-maximum-distance-between-a-pair-of-values/README.md",
+"lang": "doc",
+"lines": 45,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/868-push-dominoes/README.md",
+"lang": "doc",
+"lines": 43,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2793-count-the-number-of-complete-components/count-the-number-of-complete-components.cpp",
+"lang": "c++",
+"lines": 77,
+"summary": "",
+"symbols": [
+"Solution"
+]
+},
+{
+"path": "2160-minimum-operations-to-make-a-uni-value-grid/README.md",
+"lang": "doc",
+"lines": 46,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/940-fruit-into-baskets/README.md",
+"lang": "doc",
+"lines": 47,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/1509-replace-employee-id-with-the-unique-identifier/README.md",
+"lang": "doc",
+"lines": 76,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2536-determine-if-two-events-have-conflict/README.md",
+"lang": "doc",
+"lines": 49,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/2690-house-robber-iv/README.md",
+"lang": "doc",
+"lines": 41,
+"summary": "",
+"symbols": []
+},
+{
+"path": "3227-find-missing-and-repeated-values/README.md",
+"lang": "doc",
+"lines": 32,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/2681-put-marbles-in-bags/README.md",
+"lang": "doc",
+"lines": 43,
+"summary": "",
+"symbols": []
+},
+{
+"path": "1396-count-servers-that-communicate/README.md",
+"lang": "doc",
+"lines": 45,
+"summary": "",
+"symbols": []
+},
+{
+"path": "190-reverse-bits/README.md",
+"lang": "doc",
+"lines": 36,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/1667-find-kth-bit-in-nth-binary-string/README.md",
+"lang": "doc",
+"lines": 47,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/2215-finding-3-digit-even-numbers/README.md",
+"lang": "doc",
+"lines": 49,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/3019-furthest-point-from-origin/README.md",
+"lang": "doc",
+"lines": 44,
+"summary": "",
+"symbols": []
+},
+{
+"path": "3430-count-days-without-meetings/README.md",
+"lang": "doc",
+"lines": 53,
+"summary": "",
+"symbols": []
+},
+{
+"path": "57-insert-interval/README.md",
+"lang": "doc",
+"lines": 36,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/153-find-minimum-in-rotated-sorted-array/README.md",
+"lang": "doc",
+"lines": 49,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/3617-find-the-original-typed-string-i/README.md",
+"lang": "doc",
+"lines": 49,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/2102-find-the-middle-index-in-array/README.md",
+"lang": "doc",
+"lines": 46,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/76-minimum-window-substring/README.md",
+"lang": "doc",
+"lines": 43,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2463-minimum-recolors-to-get-k-consecutive-black-blocks/README.md",
+"lang": "doc",
+"lines": 41,
+"summary": "",
+"symbols": []
+},
+{
+"path": "1819-construct-the-lexicographically-largest-valid-sequence/README.md",
+"lang": "doc",
+"lines": 37,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/724-find-pivot-index/README.md",
+"lang": "doc",
+"lines": 50,
+"summary": "",
+"symbols": []
+},
+{
+"path": "1093-recover-a-tree-from-preorder-traversal/README.md",
+"lang": "doc",
+"lines": 38,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/3859-maximum-product-of-two-digits/README.md",
+"lang": "doc",
+"lines": 62,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/2978-check-if-strings-can-be-made-equal-with-operations-ii/README.md",
+"lang": "doc",
+"lines": 39,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/39-combination-sum/README.md",
+"lang": "doc",
+"lines": 42,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/2138-sum-of-beauty-in-the-array/README.md",
+"lang": "doc",
+"lines": 47,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/2394-count-subarrays-with-score-less-than-k/README.md",
+"lang": "doc",
+"lines": 46,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2614-maximum-count-of-positive-integer-and-negative-integer/README.md",
+"lang": "doc",
+"lines": 45,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/2116-count-number-of-pairs-with-absolute-difference-k/README.md",
+"lang": "doc",
+"lines": 50,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/620-not-boring-movies/README.md",
+"lang": "doc",
+"lines": 50,
+"summary": "",
+"symbols": []
+},
+{
+"path": "889-buddy-strings/README.md",
+"lang": "doc",
+"lines": 41,
+"summary": "",
+"symbols": []
+},
+{
+"path": "1460-number-of-substrings-containing-all-three-characters/README.md",
+"lang": "doc",
+"lines": 36,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2802-find-the-punishment-number-of-an-integer/README.md",
+"lang": "doc",
+"lines": 42,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/1658-minimum-swaps-to-arrange-a-binary-grid/README.md",
+"lang": "doc",
+"lines": 40,
+"summary": "",
+"symbols": []
+},
+{
+"path": "20-valid-parentheses/README.md",
+"lang": "doc",
+"lines": 51,
+"summary": "",
+"symbols": []
+},
+{
+"path": "3429-special-array-i/README.md",
+"lang": "doc",
+"lines": 49,
+"summary": "",
+"symbols": []
+},
+{
+"path": "medium/4168-mirror-distance-of-an-integer/README.md",
+"lang": "doc",
+"lines": 61,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2504-find-all-good-indices/README.md",
+"lang": "doc",
+"lines": 40,
+"summary": "",
+"symbols": []
+}
+]
+}

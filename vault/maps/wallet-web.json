@@ -1,0 +1,90 @@
+{
+"file_count": 10,
+"raw_tokens": 2213,
+"files": [
+{
+"path": "index.html",
+"lang": "html",
+"lines": 14,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/App.jsx",
+"lang": "javascript",
+"lines": 44,
+"summary": "",
+"symbols": [
+"App"
+],
+"imports": [
+"src/App.css",
+"src/Airdrop.jsx"
+]
+},
+{
+"path": "src/index.css",
+"lang": "css",
+"lines": 69,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/App.css",
+"lang": "css",
+"lines": 44,
+"summary": "",
+"symbols": []
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 36,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/main.jsx",
+"lang": "javascript",
+"lines": 11,
+"summary": "",
+"symbols": [],
+"imports": [
+"src/index.css",
+"src/App.jsx"
+]
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 13,
+"summary": "React + Vite",
+"symbols": []
+},
+{
+"path": "eslint.config.js",
+"lang": "javascript",
+"lines": 30,
+"summary": "",
+"symbols": []
+},
+{
+"path": "vite.config.js",
+"lang": "javascript",
+"lines": 10,
+"summary": "vite.config.js",
+"symbols": []
+},
+{
+"path": "src/Airdrop.jsx",
+"lang": "javascript",
+"lines": 75,
+"summary": "",
+"symbols": [
+"Airdrop",
+"sendAirdrop",
+"fetchbalance"
+]
+}
+]
+}

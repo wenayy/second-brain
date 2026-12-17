@@ -1,0 +1,88 @@
+{
+"file_count": 7,
+"raw_tokens": 15413,
+"files": [
+{
+"path": "main.py",
+"lang": "python",
+"lines": 482,
+"summary": "",
+"symbols": [
+"bmi",
+"verdict",
+"load_data",
+"save_data",
+"load_appointments",
+"save_appointments",
+"get_health_category",
+"get_health_recommendations",
+"get_age_group",
+"hello",
+"health_check",
+"about",
+"view_all",
+"view_patient"
+]
+},
+{
+"path": "app.py",
+"lang": "python",
+"lines": 382,
+"summary": "import the ml model",
+"symbols": [
+"bmi",
+"lifestyle_risk",
+"age_group",
+"city_tier",
+"get_bmi_category",
+"calculate_health_score",
+"get_recommendations",
+"load_users",
+"save_users",
+"root",
+"health_check",
+"predict_premium",
+"assess_health",
+"assess_risk"
+]
+},
+{
+"path": "frontend.py",
+"lang": "python",
+"lines": 608,
+"summary": "Page configuration",
+"symbols": [
+"load_cities",
+"load_occupations"
+]
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 217,
+"summary": "🏥 Integrated Healthcare Management System",
+"symbols": []
+},
+{
+"path": "run-patient-api.sh",
+"lang": "shell",
+"lines": 4,
+"summary": "",
+"symbols": []
+},
+{
+"path": "run-insurance-api.sh",
+"lang": "shell",
+"lines": 4,
+"summary": "",
+"symbols": []
+},
+{
+"path": "run-frontend.sh",
+"lang": "shell",
+"lines": 4,
+"summary": "",
+"symbols": []
+}
+]
+}

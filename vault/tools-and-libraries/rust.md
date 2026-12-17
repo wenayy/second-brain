@@ -9,7 +9,8 @@ remote: "https://github.com/wenayy/Rust"
 last_commit: "2025-08-02"
 fingerprint: "34dc3f20cee5e3dc"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:43"
+indexed_at: "2026-12-17T23:16:18"
+tags: ["project", "type/cli-tool", "status/paused", "stack/rust"]
 ---
 
 # Rust
@@ -17,6 +18,10 @@ indexed_at: "2026-12-17T23:04:43"
 > Rust (rust project).
 
 **Type:** Tools and libraries · **Status:** paused · **Repo:** https://github.com/wenayy/Rust · **Last commit:** 2025-08-02
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Tools and libraries]] · [[Tech - rust]] · code map: [[code/rust|rust code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

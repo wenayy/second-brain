@@ -9,7 +9,8 @@ remote: "https://github.com/wenayy/DarkLang-Pro"
 last_commit: "2025-11-29"
 fingerprint: "20e0d5306e1908bd"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:41"
+indexed_at: "2026-12-17T23:16:15"
+tags: ["project", "type/browser-extension", "status/paused", "stack/javascript"]
 ---
 
 # DarkLang-Pro
@@ -17,6 +18,10 @@ indexed_at: "2026-12-17T23:04:41"
 > Auto dark mode and translate websites to Indian regional languages
 
 **Type:** Browser extensions · **Status:** paused · **Repo:** https://github.com/wenayy/DarkLang-Pro · **Last commit:** 2025-11-29
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Browser extensions]] · [[Tech - javascript]] · code map: [[code/darklang-pro|darklang-pro code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

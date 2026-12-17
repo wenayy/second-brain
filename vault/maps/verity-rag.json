@@ -1,0 +1,795 @@
+{
+"file_count": 76,
+"raw_tokens": 43668,
+"files": [
+{
+"path": "src/verity/api/server.py",
+"lang": "python",
+"lines": 145,
+"summary": "FastAPI service.",
+"symbols": [
+"create_app",
+"lifespan",
+"provider_errors",
+"health",
+"ask",
+"ask_stream",
+"worker",
+"events",
+"traces",
+"trace_detail",
+"reindex",
+"index_page",
+"AskRequest"
+],
+"imports": [
+"src/verity/agent/agent.py",
+"src/verity/config.py",
+"src/verity/index/store.py",
+"src/verity/tracing.py",
+"src/verity/llm.py"
+]
+},
+{
+"path": "src/verity/llm.py",
+"lang": "python",
+"lines": 230,
+"summary": "Provider-agnostic LLM client.",
+"symbols": [
+"complete",
+"stream",
+"structured",
+"default_fake_handler",
+"extractive_demo_handler",
+"LLM",
+"OpenAICompatLLM",
+"FakeLLM"
+],
+"imports": [
+"src/verity/tracing.py",
+"src/verity/index/bm25.py"
+]
+},
+{
+"path": "src/verity/cli.py",
+"lang": "python",
+"lines": 145,
+"summary": "Command line: ``verity ingest | ask | chat | eval | serve``.",
+"symbols": [
+"cmd_ingest",
+"cmd_ask",
+"cmd_chat",
+"cmd_eval",
+"cmd_serve"
+],
+"imports": [
+"src/verity/config.py",
+"src/verity/index/store.py",
+"src/verity/tracing.py",
+"src/verity/agent/agent.py",
+"src/verity/eval/__init__.py",
+"src/verity/ingest/loaders.py",
+"src/verity/llm.py"
+]
+},
+{
+"path": "src/verity/tracing.py",
+"lang": "python",
+"lines": 137,
+"summary": "Tiny, dependency-free tracing: nested spans with timings, token usage and cost.",
+"symbols": [
+"set",
+"to_dict",
+"add",
+"get",
+"recent",
+"trace",
+"span",
+"record_usage",
+"current_trace",
+"Span",
+"Usage",
+"Trace",
+"TraceStore"
+]
+},
+{
+"path": "src/verity/index/store.py",
+"lang": "python",
+"lines": 86,
+"summary": "The knowledge index: chunks + BM25 + dense vectors, persisted to a directory.",
+"symbols": [
+"make_embedder",
+"build",
+"from_settings",
+"dense_search",
+"bm25_search",
+"chunks_for_doc",
+"save",
+"load",
+"KnowledgeIndex"
+],
+"imports": [
+"src/verity/config.py",
+"src/verity/ingest/chunking.py",
+"src/verity/ingest/loaders.py",
+"src/verity/tracing.py",
+"src/verity/index/bm25.py",
+"src/verity/index/embeddings.py"
+]
+},
+{
+"path": "src/verity/config.py",
+"lang": "python",
+"lines": 60,
+"summary": "Runtime configuration, read from environment variables (prefix ``VERITY_``) or a .env file.",
+"symbols": [
+"get_settings",
+"Settings"
+]
+},
+{
+"path": "src/verity/ingest/loaders.py",
+"lang": "python",
+"lines": 41,
+"summary": "Load Markdown, plain-text and PDF files into ``Document`` objects.",
+"symbols": [
+"load_file",
+"load_documents",
+"Document"
+]
+},
+{
+"path": "pyproject.toml",
+"lang": "config",
+"lines": 48,
+"summary": "",
+"symbols": []
+},
+{
+"path": "docker-compose.yml",
+"lang": "config",
+"lines": 29,
+"summary": "Option A (cloud LLM):   cp .env.example .env  # set VERITY_LLM_API_KEY",
+"symbols": []
+},
+{
+"path": "Dockerfile",
+"lang": "config",
+"lines": 20,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/verity/agent/agent.py",
+"lang": "python",
+"lines": 261,
+"summary": "The agentic RAG loop: an explicit, inspectable state machine (no framework magic).",
+"symbols": [
+"stream",
+"step",
+"ask",
+"build_agent",
+"Route",
+"Standalone",
+"Grade",
+"Verdict",
+"Event",
+"Citation",
+"AgentAnswer",
+"KnowledgeAgent"
+],
+"imports": [
+"src/verity/__init__.py",
+"src/verity/ingest/chunking.py",
+"src/verity/llm.py",
+"src/verity/retrieval/retriever.py",
+"src/verity/tracing.py",
+"src/verity/config.py",
+"src/verity/index/store.py"
+]
+},
+{
+"path": "src/verity/retrieval/retriever.py",
+"lang": "python",
+"lines": 164,
+"summary": "Hybrid retrieval pipeline.",
+"symbols": [
+"doc_ids",
+"rrf",
+"mmr",
+"expand_query",
+"fuse",
+"llm_rerank",
+"retrieve",
+"Hit",
+"RetrievalResult",
+"ExpandedQueries",
+"RankedIds",
+"HybridRetriever"
+],
+"imports": [
+"src/verity/__init__.py",
+"src/verity/index/store.py",
+"src/verity/ingest/chunking.py",
+"src/verity/llm.py",
+"src/verity/tracing.py"
+]
+},
+{
+"path": "src/verity/ingest/chunking.py",
+"lang": "python",
+"lines": 133,
+"summary": "Chunking strategies.",
+"symbols": [
+"chunk_document",
+"chunk_documents",
+"Chunk"
+],
+"imports": [
+"src/verity/ingest/loaders.py"
+]
+},
+{
+"path": "src/verity/index/embeddings.py",
+"lang": "python",
+"lines": 107,
+"summary": "Embedding providers. All return L2-normalised float32 matrices.",
+"symbols": [
+"fit",
+"embed",
+"save",
+"load",
+"Embedder",
+"LSAEmbedder",
+"HashingEmbedder",
+"OpenAIEmbedder"
+],
+"imports": [
+"src/verity/tracing.py"
+]
+},
+{
+"path": "src/verity/index/bm25.py",
+"lang": "python",
+"lines": 74,
+"summary": "Okapi BM25 over an inverted index, implemented from scratch (no rank_bm25 dependency).",
+"symbols": [
+"tokenize",
+"fit",
+"scores",
+"search",
+"to_dict",
+"from_dict",
+"BM25"
+]
+},
+{
+"path": "src/verity/__init__.py",
+"lang": "python",
+"lines": 1,
+"summary": "",
+"symbols": []
+},
+{
+"path": "scripts/build_corpus.py",
+"lang": "python",
+"lines": 521,
+"summary": "Generate the Helix Freight synthetic knowledge base and its golden eval set.",
+"symbols": [
+"money",
+"write_employee",
+"write_product",
+"write_contract",
+"golden",
+"add",
+"hard_questions",
+"Employee",
+"Product",
+"Contract"
+]
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 163,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/verity/api/static/index.html",
+"lang": "html",
+"lines": 118,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/verity/eval/metrics.py",
+"lang": "python",
+"lines": 39,
+"summary": "Retrieval metrics over document-level rankings.",
+"symbols": [
+"reciprocal_rank",
+"recall_at_k",
+"ndcg_at_k",
+"keyword_coverage"
+]
+},
+{
+"path": "src/verity/eval/runner.py",
+"lang": "python",
+"lines": 178,
+"summary": "Evaluation harness.",
+"symbols": [
+"load_golden",
+"row",
+"eval_retrieval",
+"mean",
+"judge",
+"eval_answers",
+"run_ablation",
+"ablation_markdown",
+"category_markdown",
+"GoldenItem",
+"RetrievalReport",
+"JudgeScore"
+],
+"imports": [
+"src/verity/__init__.py",
+"src/verity/agent/agent.py",
+"src/verity/index/store.py",
+"src/verity/llm.py",
+"src/verity/retrieval/retriever.py",
+"src/verity/tracing.py",
+"src/verity/eval/metrics.py",
+"src/verity/index/embeddings.py"
+]
+},
+{
+"path": "src/verity/eval/__init__.py",
+"lang": "python",
+"lines": 1,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/verity/prompts.py",
+"lang": "python",
+"lines": 59,
+"summary": "All prompts in one place. Each system prompt carries a TASK tag so logs/traces and the",
+"symbols": []
+},
+{
+"path": "evals/results/retrieval.md",
+"lang": "doc",
+"lines": 46,
+"summary": "Retrieval evaluation (k=5)",
+"symbols": []
+},
+{
+"path": "knowledge_base/policies/leave-policy.md",
+"lang": "doc",
+"lines": 9,
+"summary": "Leave and Time Off Policy",
+"symbols": []
+},
+{
+"path": "knowledge_base/policies/security-incident-policy.md",
+"lang": "doc",
+"lines": 9,
+"summary": "Information Security and Incident Response Policy",
+"symbols": []
+},
+{
+"path": "knowledge_base/products/routeiq.md",
+"lang": "doc",
+"lines": 24,
+"summary": "RouteIQ",
+"symbols": []
+},
+{
+"path": "knowledge_base/products/docksense.md",
+"lang": "doc",
+"lines": 24,
+"summary": "DockSense",
+"symbols": []
+},
+{
+"path": "knowledge_base/products/pulse.md",
+"lang": "doc",
+"lines": 24,
+"summary": "Pulse",
+"symbols": []
+},
+{
+"path": "knowledge_base/products/ledgerlink.md",
+"lang": "doc",
+"lines": 24,
+"summary": "LedgerLink",
+"symbols": []
+},
+{
+"path": "knowledge_base/policies/support-sla.md",
+"lang": "doc",
+"lines": 9,
+"summary": "Customer Support Tiers and SLAs",
+"symbols": []
+},
+{
+"path": "knowledge_base/policies/remote-work-policy.md",
+"lang": "doc",
+"lines": 8,
+"summary": "Remote and Hybrid Work Policy",
+"symbols": []
+},
+{
+"path": "knowledge_base/policies/expense-policy.md",
+"lang": "doc",
+"lines": 9,
+"summary": "Travel and Expense Policy",
+"symbols": []
+},
+{
+"path": "knowledge_base/contracts/bharat-steel.md",
+"lang": "doc",
+"lines": 18,
+"summary": "Contract: Bharat Steel Movers",
+"symbols": []
+},
+{
+"path": "knowledge_base/contracts/nordhavn-logistics.md",
+"lang": "doc",
+"lines": 17,
+"summary": "Contract: Nordhavn Logistics",
+"symbols": []
+},
+{
+"path": "knowledge_base/contracts/helvetia-parcel.md",
+"lang": "doc",
+"lines": 18,
+"summary": "Contract: Helvetia Parcel",
+"symbols": []
+},
+{
+"path": "knowledge_base/contracts/kaveri-foods.md",
+"lang": "doc",
+"lines": 18,
+"summary": "Contract: Kaveri Foods",
+"symbols": []
+},
+{
+"path": "knowledge_base/contracts/gulfstar-distribution.md",
+"lang": "doc",
+"lines": 18,
+"summary": "Contract: Gulfstar Distribution",
+"symbols": []
+},
+{
+"path": "knowledge_base/employees/tanvi-joshi.md",
+"lang": "doc",
+"lines": 15,
+"summary": "Tanvi Joshi",
+"symbols": []
+},
+{
+"path": "knowledge_base/contracts/tejas-pharma.md",
+"lang": "doc",
+"lines": 18,
+"summary": "Contract: Tejas Pharma",
+"symbols": []
+},
+{
+"path": "knowledge_base/employees/priya-nair.md",
+"lang": "doc",
+"lines": 15,
+"summary": "Priya Nair",
+"symbols": []
+},
+{
+"path": "knowledge_base/employees/arjun-bhatt.md",
+"lang": "doc",
+"lines": 14,
+"summary": "Arjun Bhatt",
+"symbols": []
+},
+{
+"path": "knowledge_base/employees/meera-iyer.md",
+"lang": "doc",
+"lines": 14,
+"summary": "Meera Iyer",
+"symbols": []
+},
+{
+"path": "knowledge_base/employees/daniel-okoro.md",
+"lang": "doc",
+"lines": 15,
+"summary": "Daniel Okoro",
+"symbols": []
+},
+{
+"path": "knowledge_base/employees/lena-fischer.md",
+"lang": "doc",
+"lines": 15,
+"summary": "Lena Fischer",
+"symbols": []
+},
+{
+"path": "knowledge_base/contracts/lusitania-cold.md",
+"lang": "doc",
+"lines": 17,
+"summary": "Contract: Lusitania Cold Chain",
+"symbols": []
+},
+{
+"path": "knowledge_base/contracts/atlantico-retail.md",
+"lang": "doc",
+"lines": 17,
+"summary": "Contract: Atlantico Retail",
+"symbols": []
+},
+{
+"path": "knowledge_base/contracts/saffron-ecom.md",
+"lang": "doc",
+"lines": 17,
+"summary": "Contract: Saffron eCom",
+"symbols": []
+},
+{
+"path": "knowledge_base/employees/sofia-mendes.md",
+"lang": "doc",
+"lines": 14,
+"summary": "Sofia Mendes",
+"symbols": []
+},
+{
+"path": "knowledge_base/contracts/oasis-mart.md",
+"lang": "doc",
+"lines": 17,
+"summary": "Contract: Oasis Mart",
+"symbols": []
+},
+{
+"path": "knowledge_base/employees/omar-haddad.md",
+"lang": "doc",
+"lines": 15,
+"summary": "Omar Haddad",
+"symbols": []
+},
+{
+"path": "knowledge_base/employees/rhea-kapoor.md",
+"lang": "doc",
+"lines": 15,
+"summary": "Rhea Kapoor",
+"symbols": []
+},
+{
+"path": "knowledge_base/employees/kabir-rao.md",
+"lang": "doc",
+"lines": 15,
+"summary": "Kabir Rao",
+"symbols": []
+},
+{
+"path": "knowledge_base/contracts/medina-trading.md",
+"lang": "doc",
+"lines": 17,
+"summary": "Contract: Medina Trading Co",
+"symbols": []
+},
+{
+"path": "knowledge_base/contracts/deccan-agro.md",
+"lang": "doc",
+"lines": 17,
+"summary": "Contract: Deccan Agro",
+"symbols": []
+},
+{
+"path": "knowledge_base/employees/vikram-sethi.md",
+"lang": "doc",
+"lines": 14,
+"summary": "Vikram Sethi",
+"symbols": []
+},
+{
+"path": "knowledge_base/employees/rohan-das.md",
+"lang": "doc",
+"lines": 14,
+"summary": "Rohan Das",
+"symbols": []
+},
+{
+"path": "knowledge_base/employees/fatima-zahra.md",
+"lang": "doc",
+"lines": 14,
+"summary": "Fatima Zahra",
+"symbols": []
+},
+{
+"path": "knowledge_base/employees/neha-kulkarni.md",
+"lang": "doc",
+"lines": 14,
+"summary": "Neha Kulkarni",
+"symbols": []
+},
+{
+"path": "knowledge_base/employees/joao-pereira.md",
+"lang": "doc",
+"lines": 14,
+"summary": "Joao Pereira",
+"symbols": []
+},
+{
+"path": "knowledge_base/employees/ana-costa.md",
+"lang": "doc",
+"lines": 14,
+"summary": "Ana Costa",
+"symbols": []
+},
+{
+"path": "knowledge_base/employees/ishaan-mehta.md",
+"lang": "doc",
+"lines": 14,
+"summary": "Ishaan Mehta",
+"symbols": []
+},
+{
+"path": "knowledge_base/employees/sara-lindqvist.md",
+"lang": "doc",
+"lines": 14,
+"summary": "Sara Lindqvist",
+"symbols": []
+},
+{
+"path": "src/verity/agent/__init__.py",
+"lang": "python",
+"lines": 1,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/verity/api/__init__.py",
+"lang": "python",
+"lines": 1,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/verity/index/__init__.py",
+"lang": "python",
+"lines": 1,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/verity/ingest/__init__.py",
+"lang": "python",
+"lines": 1,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/verity/retrieval/__init__.py",
+"lang": "python",
+"lines": 1,
+"summary": "",
+"symbols": []
+},
+{
+"path": "knowledge_base/docs/postmortem-2025-03-routeiq-outage.md",
+"lang": "doc",
+"lines": 10,
+"summary": "Postmortem: RouteIQ Solver Outage, 14 March 2025",
+"symbols": []
+},
+{
+"path": "knowledge_base/docs/routeiq-architecture.md",
+"lang": "doc",
+"lines": 8,
+"summary": "RouteIQ Technical Architecture",
+"symbols": []
+},
+{
+"path": "knowledge_base/docs/company-overview.md",
+"lang": "doc",
+"lines": 9,
+"summary": "About Helix Freight",
+"symbols": []
+},
+{
+"path": "knowledge_base/docs/holiday-calendar-2026.md",
+"lang": "doc",
+"lines": 7,
+"summary": "Office Holiday Calendar 2026 (excerpt)",
+"symbols": []
+},
+{
+"path": "tests/conftest.py",
+"lang": "python",
+"lines": 20,
+"summary": "",
+"symbols": [
+"docs",
+"index"
+],
+"imports": [
+"src/verity/index/embeddings.py",
+"src/verity/index/store.py",
+"src/verity/ingest/loaders.py"
+]
+},
+{
+"path": "tests/test_agent_and_api.py",
+"lang": "python",
+"lines": 186,
+"summary": "",
+"symbols": [
+"make_agent",
+"test_happy_path_cites_sources_and_traces",
+"test_corrective_loop_refines_query_when_evidence_is_insufficient",
+"handler",
+"test_ungrounded_answer_is_regenerated",
+"test_router_skips_retrieval_for_small_talk",
+"test_follow_up_is_contextualized",
+"test_structured_output_retries_after_invalid_json",
+"test_eval_answers_smoke",
+"client",
+"test_api_ask_and_traces",
+"test_api_stream_emits_steps_tokens_and_final",
+"test_ui_is_served",
+"test_provider_failure_returns_502"
+],
+"imports": [
+"src/verity/agent/agent.py",
+"src/verity/api/server.py",
+"src/verity/eval/runner.py",
+"src/verity/llm.py",
+"src/verity/retrieval/retriever.py",
+"src/verity/tracing.py",
+"src/verity/config.py"
+]
+},
+{
+"path": "tests/test_retrieval_and_metrics.py",
+"lang": "python",
+"lines": 68,
+"summary": "",
+"symbols": [
+"test_rrf_rewards_agreement",
+"test_mmr_avoids_duplicates",
+"test_metrics_known_values",
+"test_retriever_modes_find_the_right_doc",
+"test_llm_rerank_reorders_candidates",
+"handler",
+"test_query_expansion_is_used"
+],
+"imports": [
+"src/verity/eval/metrics.py",
+"src/verity/llm.py",
+"src/verity/retrieval/retriever.py"
+]
+},
+{
+"path": "tests/test_ingest_and_index.py",
+"lang": "python",
+"lines": 66,
+"summary": "",
+"symbols": [
+"test_loader_ids_titles_and_types",
+"test_fixed_chunks_respect_size_and_overlap",
+"test_recursive_prefers_paragraph_boundaries",
+"test_markdown_chunks_carry_contextual_headers",
+"test_tokenizer_keeps_numbers_and_folds_plurals",
+"test_bm25_ranks_exact_match_first",
+"test_index_roundtrip",
+"test_lsa_dense_search_finds_paraphrase"
+],
+"imports": [
+"src/verity/index/bm25.py",
+"src/verity/index/embeddings.py",
+"src/verity/index/store.py",
+"src/verity/ingest/chunking.py",
+"src/verity/ingest/loaders.py"
+]
+}
+]
+}

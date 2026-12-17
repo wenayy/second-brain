@@ -1,0 +1,101 @@
+{
+"file_count": 10,
+"raw_tokens": 6330,
+"files": [
+{
+"path": "api/main.py",
+"lang": "python",
+"lines": 68,
+"summary": "Stage 4: prediction API.",
+"symbols": [
+"tier_for",
+"health",
+"predict",
+"PredictRequest",
+"PredictResponse"
+]
+},
+{
+"path": "requirements.txt",
+"lang": "doc",
+"lines": 12,
+"summary": "",
+"symbols": []
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 84,
+"summary": "CreditLens",
+"symbols": []
+},
+{
+"path": "sql/features.sql",
+"lang": "sql",
+"lines": 107,
+"summary": "Stage 2: one row per applicant (SK_ID_CURR) with credit-bureau, past-application,",
+"symbols": []
+},
+{
+"path": "pipeline/train.py",
+"lang": "python",
+"lines": 137,
+"summary": "Stage 3: train a logistic regression baseline and an XGBoost default model,",
+"symbols": [
+"load_features",
+"encode",
+"ks_stat",
+"metrics",
+"drift_reference"
+]
+},
+{
+"path": "pipeline/load.py",
+"lang": "python",
+"lines": 90,
+"summary": "Stage 1: raw Home Credit CSVs -> cleaned tables in data/creditlens.db.",
+"symbols": [
+"sha256",
+"clean_application",
+"clean_previous"
+]
+},
+{
+"path": "monitoring/drift.py",
+"lang": "python",
+"lines": 73,
+"summary": "Stage 5: drift monitor.",
+"symbols": [
+"psi",
+"status",
+"drift_report"
+]
+},
+{
+"path": "api/benchmark.py",
+"lang": "python",
+"lines": 34,
+"summary": "Latency benchmark for POST /predict: 500 calls in-process, reports p50/p95/p99.",
+"symbols": []
+},
+{
+"path": "pipeline/features.py",
+"lang": "python",
+"lines": 21,
+"summary": "Stage 2 runner: executes sql/features.sql against data/creditlens.db.",
+"symbols": []
+},
+{
+"path": "tests/test_drift.py",
+"lang": "python",
+"lines": 41,
+"summary": "The drift monitor must stay quiet on an unchanged population and flag a shifted one.",
+"symbols": [
+"batch",
+"status_of",
+"test_unchanged_population_is_stable",
+"test_shifted_population_is_flagged"
+]
+}
+]
+}

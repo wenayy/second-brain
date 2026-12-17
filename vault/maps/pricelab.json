@@ -1,0 +1,101 @@
+{
+"file_count": 9,
+"raw_tokens": 4317,
+"files": [
+{
+"path": "requirements.txt",
+"lang": "doc",
+"lines": 5,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/strategy.py",
+"lang": "python",
+"lines": 116,
+"summary": "Pure functions for a WTI–Brent mean-reversion backtest.",
+"symbols": [
+"build_features",
+"positions_from_zscore",
+"run_backtest",
+"calculate_metrics",
+"StrategyConfig"
+]
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 84,
+"summary": "PriceLab — WTI–Brent Spread Mean-Reversion Study",
+"symbols": []
+},
+{
+"path": "run_analysis.py",
+"lang": "python",
+"lines": 78,
+"summary": "Run the complete PriceLab research pipeline.",
+"symbols": [
+"parse_args"
+],
+"imports": [
+"src/data.py",
+"src/research.py",
+"src/strategy.py"
+]
+},
+{
+"path": "REPORT_TEMPLATE.md",
+"lang": "doc",
+"lines": 52,
+"summary": "PriceLab Research Report",
+"symbols": []
+},
+{
+"path": "src/data.py",
+"lang": "python",
+"lines": 58,
+"summary": "Download and validate the real WTI–Brent daily price dataset.",
+"symbols": [
+"download_latest_prices",
+"load_prices"
+]
+},
+{
+"path": "src/research.py",
+"lang": "python",
+"lines": 34,
+"summary": "Out-of-sample evaluation and deliberately small parameter checks.",
+"symbols": [
+"period_metrics",
+"sensitivity_table"
+],
+"imports": [
+"src/strategy.py"
+]
+},
+{
+"path": "src/__init__.py",
+"lang": "python",
+"lines": 2,
+"summary": "PriceLab strategy package.",
+"symbols": []
+},
+{
+"path": "tests/test_strategy.py",
+"lang": "python",
+"lines": 68,
+"summary": "",
+"symbols": [
+"test_spread_is_wti_minus_brent",
+"test_stateful_entries_and_exits",
+"test_signal_is_lagged_before_earning_pnl",
+"test_cost_is_charged_on_position_change",
+"test_metrics_rebase_an_isolated_period",
+"StrategyTests"
+],
+"imports": [
+"src/strategy.py"
+]
+}
+]
+}

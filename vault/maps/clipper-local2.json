@@ -1,0 +1,1125 @@
+{
+"file_count": 92,
+"raw_tokens": 294041,
+"files": [
+{
+"path": "frontend/src/api.js",
+"lang": "javascript",
+"lines": 378,
+"summary": "Same-origin \"/api\" by default, which is what the dev server proxies and what",
+"symbols": [
+"friendlyMessage",
+"authHeaders",
+"submitJob",
+"uploadJob",
+"getSourcePreview",
+"getClipReframe",
+"getJob",
+"createShare",
+"getShare",
+"clipUrl",
+"getTranscript",
+"rerenderClip",
+"readError",
+"getPlans"
+]
+},
+{
+"path": "frontend/src/App.jsx",
+"lang": "javascript",
+"lines": 1788,
+"summary": "",
+"symbols": [
+"stageState",
+"useReveal",
+"Magnetic",
+"onMove",
+"onLeave",
+"CountUp",
+"SpotlightCard",
+"downloadName",
+"fmtDuration",
+"Elapsed",
+"ProgressRing",
+"friendlyProgress",
+"ProcessingTip",
+"ProcessingStudio"
+],
+"imports": [
+"frontend/src/api.js",
+"frontend/src/LiveEditor.jsx",
+"frontend/src/Dashboard.jsx",
+"frontend/src/Pricing.jsx",
+"frontend/src/AuthModal.jsx",
+"frontend/src/ThemeToggle.jsx",
+"frontend/src/Toast.jsx",
+"frontend/src/StudioWizard.jsx",
+"frontend/src/useTurnstile.js",
+"frontend/src/UpgradeModal.jsx",
+"frontend/src/WelcomeUpgrade.jsx",
+"frontend/src/usePlan.js"
+]
+},
+{
+"path": "backend/app/main.py",
+"lang": "python",
+"lines": 2359,
+"summary": "FastAPI backend for the clipping tool.",
+"symbols": [
+"serve_platform_logo",
+"serve_font",
+"caption_options",
+"health",
+"turnstile_site_key",
+"list_templates",
+"list_gameplay",
+"on_startup",
+"loop",
+"register",
+"login",
+"plans",
+"billing_me",
+"estimate"
+]
+},
+{
+"path": "frontend-premium/src/App.jsx",
+"lang": "javascript",
+"lines": 720,
+"summary": "",
+"symbols": [
+"Glyph",
+"authHeaders",
+"readError",
+"submitJob",
+"getJob",
+"clipUrl",
+"formatDuration",
+"useReveal",
+"useScrollProgress",
+"StageDemo",
+"Hero",
+"Nav",
+"SectionIntro",
+"WorkFlow"
+]
+},
+{
+"path": "backend/worker.py",
+"lang": "python",
+"lines": 139,
+"summary": "The render worker.",
+"symbols": []
+},
+{
+"path": "backend/server.py",
+"lang": "python",
+"lines": 39,
+"summary": "Deployment entrypoint for hosts that route `/api/*` to this service.",
+"symbols": [
+"lifespan",
+"healthz"
+]
+},
+{
+"path": "frontend/index.html",
+"lang": "html",
+"lines": 20,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/main.jsx",
+"lang": "javascript",
+"lines": 21,
+"summary": "/s/<token> is the only public path, so it is resolved here rather than by",
+"symbols": [],
+"imports": [
+"frontend/src/App.jsx",
+"frontend/src/Toast.jsx",
+"frontend/src/SharePage.jsx",
+"frontend/src/styles.css",
+"frontend/src/polish.css",
+"frontend/src/wizard.css"
+]
+},
+{
+"path": "frontend-premium/index.html",
+"lang": "html",
+"lines": 17,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend-premium/src/main.jsx",
+"lang": "javascript",
+"lines": 11,
+"summary": "",
+"symbols": [],
+"imports": [
+"frontend-premium/src/App.jsx",
+"frontend-premium/src/styles.css"
+]
+},
+{
+"path": "frontend/src/LiveEditor.jsx",
+"lang": "javascript",
+"lines": 1945,
+"summary": "",
+"symbols": [
+"groupWords",
+"strokeShadow",
+"previewWordStyle",
+"contentHeightFrac",
+"fmt",
+"wordsForRange",
+"planTightSegments",
+"buildTimelineMap",
+"sourceToOutput",
+"outputToSource",
+"nextSource",
+"ColourRow",
+"LiveEditor",
+"selectOverlay"
+],
+"imports": [
+"frontend/src/api.js",
+"frontend/src/CaptionToolbar.jsx",
+"frontend/src/useEditHistory.js",
+"frontend/src/EditorPresets.jsx",
+"frontend/src/TimelineTracks.jsx",
+"frontend/src/CaptionPresets.jsx",
+"frontend/src/Toast.jsx"
+]
+},
+{
+"path": "frontend/src/styles.css",
+"lang": "css",
+"lines": 5399,
+"summary": "",
+"symbols": []
+},
+{
+"path": "deploy/aws/docker-compose.yml",
+"lang": "config",
+"lines": 85,
+"summary": "KlipCut on a single EC2 box: Postgres + API + N workers, one command.",
+"symbols": []
+},
+{
+"path": "backend/requirements.txt",
+"lang": "doc",
+"lines": 53,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/package.json",
+"lang": "config",
+"lines": 22,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend-premium/package.json",
+"lang": "config",
+"lines": 20,
+"summary": "",
+"symbols": []
+},
+{
+"path": "backend/app/pipeline/render.py",
+"lang": "python",
+"lines": 1068,
+"summary": "Cuts a clip from the source video, reframes it to 9:16 without cropping",
+"symbols": [
+"probe_dimensions",
+"caption_margin_from_position",
+"caption_margin_v",
+"content_height",
+"blur_filter",
+"fit_filter",
+"podcast_filter",
+"podcast_caption_margin_v",
+"smart_caption_margin_v",
+"smart_filter",
+"remap_reframe_plan",
+"fit_caption_margin_v",
+"fill_filter",
+"split_filter"
+]
+},
+{
+"path": "backend/app/pipeline/subtitles.py",
+"lang": "python",
+"lines": 1053,
+"summary": "Builds short-form captions as an ASS subtitle file with word-by-word highlighting.",
+"symbols": [
+"animation_tags",
+"emoji_font",
+"devanagari_font",
+"font_entry",
+"resolve_font",
+"emoji_spans",
+"flush_emoji",
+"emoji_tail",
+"group_words",
+"title_look",
+"build_ass",
+"first_meaningful_word_time",
+"build_ass_lines"
+]
+},
+{
+"path": "backend/app/pipeline/analyzer.py",
+"lang": "python",
+"lines": 898,
+"summary": "Picks the best clip-worthy moments.",
+"symbols": [
+"model_for",
+"tiers",
+"pick_clips",
+"resolve_clip_times"
+]
+},
+{
+"path": "frontend/src/Toast.jsx",
+"lang": "javascript",
+"lines": 64,
+"summary": "Toasts, because failures used to render as a red block next to whatever",
+"symbols": [
+"useToast",
+"Toast",
+"ToastProvider"
+]
+},
+{
+"path": "frontend/src/StudioWizard.jsx",
+"lang": "javascript",
+"lines": 535,
+"summary": "The studio, as three deliberate steps.",
+"symbols": [
+"LockIcon",
+"ToggleChip",
+"StepRail",
+"Row",
+"ChoiceButtons",
+"StudioWizard",
+"next"
+],
+"imports": [
+"frontend/src/CaptionPresets.jsx"
+]
+},
+{
+"path": "frontend-premium/src/styles.css",
+"lang": "css",
+"lines": 1346,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/polish.css",
+"lang": "css",
+"lines": 672,
+"summary": "=========================================================================",
+"symbols": []
+},
+{
+"path": "frontend/src/wizard.css",
+"lang": "css",
+"lines": 687,
+"summary": "=========================================================================",
+"symbols": []
+},
+{
+"path": "frontend/src/CaptionPresets.jsx",
+"lang": "javascript",
+"lines": 166,
+"summary": "The caption preset picker.",
+"symbols": [
+"wordStyle",
+"PresetCard",
+"useCaptionPresets",
+"CaptionPresetPicker"
+],
+"imports": [
+"frontend/src/api.js"
+]
+},
+{
+"path": "backend/app/pipeline/reframe.py",
+"lang": "python",
+"lines": 727,
+"summary": "Face-aware reframing for podcast footage.",
+"symbols": [
+"detect_faces",
+"build_tracks",
+"smooth",
+"co_occurrence",
+"primary_timeline",
+"portrait_window",
+"stacked_windows",
+"stabilize_layouts",
+"tile_window",
+"expr",
+"plan"
+]
+},
+{
+"path": "frontend/src/EditorPresets.jsx",
+"lang": "javascript",
+"lines": 100,
+"summary": "Platform handle presets, caption animations, speed and background.",
+"symbols": [
+"platformOverlay",
+"logoSrc"
+]
+},
+{
+"path": "backend/app/pipeline/downloader.py",
+"lang": "python",
+"lines": 654,
+"summary": "Fetches source media with yt-dlp.",
+"symbols": [
+"cookie_source",
+"refresh_cookies_from_browser",
+"watchdog",
+"estimate_video_bytes",
+"inspect_url",
+"download_audio",
+"download_video",
+"extract_audio"
+]
+},
+{
+"path": "frontend/src/Pricing.jsx",
+"lang": "javascript",
+"lines": 338,
+"summary": "",
+"symbols": [
+"ModalPlanCard",
+"Pricing",
+"choose",
+"showPlan"
+],
+"imports": [
+"frontend/src/api.js"
+]
+},
+{
+"path": "frontend/src/ThemeToggle.jsx",
+"lang": "javascript",
+"lines": 59,
+"summary": "Theme lives on <html data-theme>, not in React state alone, so the editor",
+"symbols": [
+"initial",
+"useTheme",
+"ThemeToggle"
+]
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 93,
+"summary": "KlipCut",
+"symbols": []
+},
+{
+"path": "frontend/src/CaptionToolbar.jsx",
+"lang": "javascript",
+"lines": 302,
+"summary": "Only the \"keep the style's font\" entry is fixed. Everything else is whatever",
+"symbols": [
+"installFontFaces",
+"useFonts",
+"useTitleStyles",
+"titleLookCss",
+"useOutsideClose",
+"FontPicker",
+"SizePicker",
+"LanguagePicker",
+"down",
+"key",
+"clamp"
+],
+"imports": [
+"frontend/src/api.js"
+]
+},
+{
+"path": "frontend/src/Dashboard.jsx",
+"lang": "javascript",
+"lines": 237,
+"summary": "",
+"symbols": [
+"when",
+"sourceLabel",
+"expiresIn",
+"Dashboard",
+"buy"
+],
+"imports": [
+"frontend/src/api.js"
+]
+},
+{
+"path": "backend/app/editing.py",
+"lang": "python",
+"lines": 402,
+"summary": "Re-cutting an already-rendered clip to new in/out points.",
+"symbols": [
+"words_in_range",
+"ensure_source",
+"words_from_lines",
+"tightened_duration",
+"rerender_clip"
+]
+},
+{
+"path": "backend/app/pipeline/caption_presets.py",
+"lang": "python",
+"lines": 391,
+"summary": "The caption preset registry -- one definition per look, used by both sides.",
+"symbols": [
+"get",
+"ass_to_css",
+"css_to_ass",
+"web_presets"
+]
+},
+{
+"path": "backend/app/billing.py",
+"lang": "python",
+"lines": 469,
+"summary": "Plans, credit pricing, and metering.",
+"symbols": [
+"retention_hours_for",
+"is_admin",
+"entitlements_for",
+"limits_for",
+"allows",
+"credits_for_clips",
+"credits_for_job",
+"cost_breakdown",
+"get_plan",
+"get_tier",
+"balance",
+"charge",
+"refund",
+"refund_job"
+]
+},
+{
+"path": "backend/app/models.py",
+"lang": "python",
+"lines": 420,
+"summary": "Persistent schema: users, jobs, clips.",
+"symbols": [
+"to_dict",
+"User",
+"Job",
+"CreditLedger",
+"PolarWebhookEvent",
+"PolarOrderGrant",
+"PolarSubscription",
+"DodoWebhookEvent",
+"DodoGrant",
+"DodoSubscription",
+"FreeEditorExport",
+"QueuedJob",
+"Share",
+"Clip"
+]
+},
+{
+"path": "frontend/src/TimelineTracks.jsx",
+"lang": "javascript",
+"lines": 145,
+"summary": "Layered timeline: one row per kind of thing in the clip.",
+"symbols": [
+"fmt",
+"TimelineTracks",
+"move",
+"pct",
+"up"
+],
+"imports": [
+"frontend/src/EditorPresets.jsx"
+]
+},
+{
+"path": "frontend/src/useTurnstile.js",
+"lang": "javascript",
+"lines": 120,
+"summary": "Cloudflare Turnstile as a VISIBLE checkbox the caller places with <Turnstile/>.",
+"symbols": [
+"useTurnstile",
+"tryMount"
+],
+"imports": [
+"frontend/src/api.js"
+]
+},
+{
+"path": "frontend/src/WelcomeUpgrade.jsx",
+"lang": "javascript",
+"lines": 133,
+"summary": "",
+"symbols": [
+"PaymentProcessing",
+"WelcomeUpgrade"
+]
+},
+{
+"path": "frontend/src/useEditHistory.js",
+"lang": "javascript",
+"lines": 128,
+"summary": "Undo/redo over the whole edit recipe.",
+"symbols": [
+"useEditHistory",
+"onKey",
+"bump"
+]
+},
+{
+"path": "frontend/src/SharePage.jsx",
+"lang": "javascript",
+"lines": 118,
+"summary": "The public page for one clip.",
+"symbols": [
+"shareToken",
+"SharePage"
+],
+"imports": [
+"frontend/src/api.js",
+"frontend/src/ThemeToggle.jsx"
+]
+},
+{
+"path": "frontend/src/UpgradeModal.jsx",
+"lang": "javascript",
+"lines": 67,
+"summary": "The upgrade prompt.",
+"symbols": [
+"UpgradeModal"
+]
+},
+{
+"path": "frontend/src/usePlan.js",
+"lang": "javascript",
+"lines": 60,
+"summary": "What this visitor can reach, in one object.",
+"symbols": [
+"usePlan",
+"can"
+],
+"imports": [
+"frontend/src/api.js"
+]
+},
+{
+"path": "frontend/src/AuthModal.jsx",
+"lang": "javascript",
+"lines": 86,
+"summary": "Sign in / sign up. Kept to email + password -- anything more is friction",
+"symbols": [
+"AuthModal",
+"submit"
+],
+"imports": [
+"frontend/src/api.js"
+]
+},
+{
+"path": "backend/app/dodo_payments.py",
+"lang": "python",
+"lines": 356,
+"summary": "Dodo Payments checkout creation and signed, idempotent webhook fulfillment.",
+"symbols": [
+"create_subscription_checkout",
+"create_topup_checkout",
+"validate_webhook",
+"delivery_id",
+"handle_event",
+"DodoConfigurationError"
+]
+},
+{
+"path": "frontend/src/ClipEditor.jsx",
+"lang": "javascript",
+"lines": 386,
+"summary": "",
+"symbols": [
+"fmt",
+"ClipEditor",
+"timeAt",
+"onMove",
+"onUp",
+"save",
+"seekTo",
+"pct"
+],
+"imports": [
+"frontend/src/api.js"
+]
+},
+{
+"path": "backend/app/queue.py",
+"lang": "python",
+"lines": 290,
+"summary": "The job queue: what is waiting, who is running it, and what to do when a",
+"symbols": [
+"worker_name",
+"enqueue",
+"claim",
+"complete",
+"fail",
+"retry",
+"release_stale",
+"abandoned_job_ids",
+"position",
+"stats"
+]
+},
+{
+"path": "backend/app/pipeline/platform_logos.py",
+"lang": "python",
+"lines": 248,
+"summary": "Platform logos as PNG assets, generated once from vector paths.",
+"symbols": [
+"brand_logo",
+"logo_path",
+"compose_handle",
+"expand_handle"
+]
+},
+{
+"path": "backend/app/storage.py",
+"lang": "python",
+"lines": 268,
+"summary": "Where rendered media lives, and how it reaches a browser.",
+"symbols": [
+"path",
+"put",
+"download",
+"exists",
+"size",
+"url",
+"delete_prefix",
+"job_key",
+"publish",
+"ensure_local",
+"LocalDriver",
+"R2Driver"
+]
+},
+{
+"path": "backend/app/pipeline/overlays.py",
+"lang": "python",
+"lines": 204,
+"summary": "Burning text and image overlays into a clip -- handles, logos, callouts.",
+"symbols": [
+"text_filter",
+"build"
+]
+},
+{
+"path": "deploy/aws/README.md",
+"lang": "doc",
+"lines": 169,
+"summary": "Deploying KlipCut on AWS ($200-credit friendly)",
+"symbols": []
+},
+{
+"path": "backend/app/pipeline/energy.py",
+"lang": "python",
+"lines": 209,
+"summary": "Prosody signal: how something is SAID, not just what is said.",
+"symbols": [
+"analyze",
+"summarize"
+]
+},
+{
+"path": "backend/app/jobs.py",
+"lang": "python",
+"lines": 197,
+"summary": "Job persistence.",
+"symbols": [
+"create_job",
+"update_job",
+"get_job",
+"retention_deadline",
+"expire_due_jobs",
+"extend_user_retention",
+"list_jobs",
+"get_job_transcript"
+]
+},
+{
+"path": "backend/app/workspace.py",
+"lang": "python",
+"lines": 172,
+"summary": "Disk hygiene for job working directories.",
+"symbols": [
+"free_bytes",
+"human",
+"ensure_space",
+"clear_intermediates",
+"purge_old_jobs"
+]
+},
+{
+"path": "backend/app/pipeline/pacing.py",
+"lang": "python",
+"lines": 156,
+"summary": "Tightening dead air out of a clip.",
+"symbols": [
+"max_pause_for_frame",
+"plan_segments",
+"remap_time",
+"remap_words",
+"removed_seconds",
+"tighten"
+]
+},
+{
+"path": "backend/app/pipeline/caption_emoji.py",
+"lang": "python",
+"lines": 147,
+"summary": "Chooses emoji for caption cues, using the model to judge relevance.",
+"symbols": [
+"plan"
+]
+},
+{
+"path": "backend/DEPLOY.md",
+"lang": "doc",
+"lines": 141,
+"summary": "Deploying KlipCut",
+"symbols": []
+},
+{
+"path": "backend/seed_demo.py",
+"lang": "python",
+"lines": 116,
+"summary": "Seeds a fake finished job so the editor can be exercised without API keys.",
+"symbols": [
+"build_transcript",
+"make_video"
+]
+},
+{
+"path": "backend/DOWNLOADS.md",
+"lang": "doc",
+"lines": 109,
+"summary": "Fetching source video",
+"symbols": []
+},
+{
+"path": "backend/make_previews.py",
+"lang": "python",
+"lines": 121,
+"summary": "Renders one short preview clip per template, for the UI's template picker.",
+"symbols": [
+"build_words"
+]
+},
+{
+"path": "backend/app/pipeline/transcriber.py",
+"lang": "python",
+"lines": 114,
+"summary": "Transcribes audio with Deepgram, preserving word-level timestamps.",
+"symbols": [
+"transcribe",
+"get_utterances",
+"build_numbered_transcript"
+]
+},
+{
+"path": "backend/verify_r2.py",
+"lang": "python",
+"lines": 118,
+"summary": "Proves the app can really use your Cloudflare R2 bucket.",
+"symbols": []
+},
+{
+"path": "backend/app/dodo_catalog.py",
+"lang": "python",
+"lines": 93,
+"summary": "Products sold by KlipCut through Dodo Payments.",
+"symbols": [
+"grant_credits",
+"subscription_product",
+"product_by_id",
+"DodoProduct"
+]
+},
+{
+"path": "backend/app/pipeline/translation.py",
+"lang": "python",
+"lines": 93,
+"summary": "Subtitle translation: original audio, captions in another language.",
+"symbols": [
+"translate_lines"
+]
+},
+{
+"path": "backend/app/runner.py",
+"lang": "python",
+"lines": 71,
+"summary": "One step of work, shared by the standalone worker and the inline dev worker.",
+"symbols": [
+"work_once"
+]
+},
+{
+"path": "backend/STORAGE.md",
+"lang": "doc",
+"lines": 91,
+"summary": "Where media lives",
+"symbols": []
+},
+{
+"path": "deploy/kubernetes-learning/README.md",
+"lang": "doc",
+"lines": 76,
+"summary": "KlipCut Kubernetes learning deployment",
+"symbols": []
+},
+{
+"path": "backend/app/pipeline/censor.py",
+"lang": "python",
+"lines": 84,
+"summary": "Auto-censor: mute profanity in the audio and star it in the captions.",
+"symbols": [
+"is_profane",
+"mask",
+"apply"
+]
+},
+{
+"path": "backend/try_storage_locally.py",
+"lang": "python",
+"lines": 82,
+"summary": "Exercises the R2 storage path with a FAKE S3 server -- no real account,",
+"symbols": []
+},
+{
+"path": "backend/app/auth.py",
+"lang": "python",
+"lines": 75,
+"summary": "Accounts: password hashing, JWT issuing, and request authentication.",
+"symbols": [
+"hash_password",
+"verify_password",
+"create_token",
+"current_user_optional",
+"current_user_required"
+]
+},
+{
+"path": "backend/app/pipeline/scoring.py",
+"lang": "python",
+"lines": 63,
+"summary": "Turning the model's raw rubric ratings into the number a user sees.",
+"symbols": [
+"presentation_score"
+]
+},
+{
+"path": "backend/app/pipeline/voiceover.py",
+"lang": "python",
+"lines": 52,
+"summary": "Optional AI narration. Off by default -- most of the time you want the",
+"symbols": [
+"write_narration_script",
+"generate_voiceover_audio"
+]
+},
+{
+"path": "backend/app/env.py",
+"lang": "python",
+"lines": 48,
+"summary": "Loads backend/.env into the environment, once, before anything reads keys.",
+"symbols": [
+"load"
+]
+},
+{
+"path": "backend/app/db.py",
+"lang": "python",
+"lines": 52,
+"summary": "Database engine and session handling.",
+"symbols": [
+"get_session",
+"init_db",
+"Base"
+]
+},
+{
+"path": "backend/app/turnstile.py",
+"lang": "python",
+"lines": 43,
+"summary": "Cloudflare Turnstile verification.",
+"symbols": [
+"is_enabled",
+"verify"
+]
+},
+{
+"path": "backend/refresh-cookies.sh",
+"lang": "shell",
+"lines": 24,
+"summary": "Refreshes the YouTube session used for downloads.",
+"symbols": []
+},
+{
+"path": "frontend/vite.config.js",
+"lang": "javascript",
+"lines": 27,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend-premium/vite.config.js",
+"lang": "javascript",
+"lines": 17,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/public/previews/manifest.json",
+"lang": "config",
+"lines": 23,
+"summary": "",
+"symbols": []
+},
+{
+"path": "backend/requirements-added.txt",
+"lang": "doc",
+"lines": 11,
+"summary": "",
+"symbols": []
+},
+{
+"path": "backend/app/__init__.py",
+"lang": "python",
+"lines": 1,
+"summary": "",
+"symbols": []
+},
+{
+"path": "backend/app/pipeline/__init__.py",
+"lang": "python",
+"lines": 1,
+"summary": "",
+"symbols": []
+},
+{
+"path": "docs/SCALING_KUBERNETES_KAFKA.md",
+"lang": "doc",
+"lines": 1039,
+"summary": "Scaling KlipCut: from one process to Kubernetes and Kafka",
+"symbols": []
+},
+{
+"path": "docs/KUBERNETES_DEEP_DIVE.md",
+"lang": "doc",
+"lines": 1173,
+"summary": "KlipCut on Kubernetes: a detailed, end-to-end walkthrough",
+"symbols": []
+},
+{
+"path": "backend/assets/models/README.md",
+"lang": "doc",
+"lines": 32,
+"summary": "Detection models",
+"symbols": []
+},
+{
+"path": "backend/tests/test_wizard_share_watermark.py",
+"lang": "python",
+"lines": 228,
+"summary": "Backend tests for the wizard/plan bifurcation, share pages, watermark, and timestamp fix.",
+"symbols": [
+"admin_client",
+"free_client",
+"test_admin_gets_pro_entitlements_and_limits",
+"test_free_limits",
+"test_plans_endpoint_public",
+"test_jobs_created_at_has_utc_offset",
+"test_free_n_clips_over_limit_gets_402",
+"test_free_tighten_pauses_gets_402",
+"test_free_multilingual_gets_402",
+"test_free_gameplay_template_gets_402",
+"test_admin_gates_pass_validation",
+"test_free_share_denied_402",
+"test_admin_share_mint_and_idempotent",
+"test_other_users_job_gets_403"
+]
+},
+{
+"path": "backend/tests/test_editor_backend.py",
+"lang": "python",
+"lines": 130,
+"summary": "Backend tests for the editor colour + captions_on refinement pass.",
+"symbols": [
+"client",
+"test_caption_options_categories_and_count",
+"test_job_exists",
+"test_edit_accepts_new_fields",
+"test_export_captions_on_recolours_ass",
+"test_export_captions_off_writes_no_ass",
+"test_register_user"
+]
+},
+{
+"path": "backend/tests/test_podcast_reframe.py",
+"lang": "python",
+"lines": 141,
+"summary": "",
+"symbols": [
+"test_plan_changes_layout_per_camera_shot",
+"test_one_sample_second_face_does_not_duplicate_speaker",
+"test_no_face_scene_uses_wide_fallback",
+"test_dominant_speaker_gets_larger_reaction_panel",
+"test_close_pair_stays_in_one_natural_frame",
+"test_adaptive_filter_concatenates_scenes"
+]
+},
+{
+"path": "backend/tests/test_polar_payments.py",
+"lang": "python",
+"lines": 71,
+"summary": "",
+"symbols": [
+"test_checkout_link_is_bound_to_signed_in_user",
+"test_yearly_subscription_grants_twelve_months_of_credits",
+"test_paid_order_grants_once_even_with_a_new_delivery_id"
+]
+},
+{
+"path": "backend/tests/test_analyzer_intent.py",
+"lang": "python",
+"lines": 66,
+"summary": "",
+"symbols": [
+"test_intent_keeps_one_match_and_one_stronger_general_moment",
+"test_intent_adds_a_strong_match_when_comparison_missed_it",
+"test_pick_clips_returns_highest_score_first"
+]
+},
+{
+"path": "backend/tests/test_podcast_pacing.py",
+"lang": "python",
+"lines": 37,
+"summary": "",
+"symbols": [
+"test_podcast_profile_keeps_conversational_pauses",
+"test_original_pacing_is_a_true_no_cut_timeline"
+]
+}
+]
+}

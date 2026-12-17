@@ -11,7 +11,8 @@ last_commit: "2026-11-19"
 related: ["agora-trading-floor", "clipgenerator", "verity-rag"]
 fingerprint: "bf816be31078fc66"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:42"
+indexed_at: "2026-12-17T23:16:16"
+tags: ["project", "type/ai-agent", "status/active", "stack/pydantic", "stack/openai", "stack/fastapi", "stack/python"]
 ---
 
 # Meridian
@@ -19,6 +20,10 @@ indexed_at: "2026-12-17T23:04:42"
 > Meridian: an autonomous deep-research multi-agent system that produces cited, fact-checked reports.
 
 **Type:** AI, agents and RAG · **Status:** active · **Repo:** https://github.com/wenayy/meridian-research · **Last commit:** 2026-11-19
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - AI- agents and RAG]] · [[Tech - pydantic]] · [[Tech - openai]] · [[Tech - fastapi]] · [[Tech - python]] · code map: [[code/meridian-research|meridian-research code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

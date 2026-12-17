@@ -10,7 +10,8 @@ last_commit: "2026-11-05"
 related: ["pluck", "the-long-train", "tweetvault-3", "x-reply-helper"]
 fingerprint: "4ebc03620a4260e5"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:44"
+indexed_at: "2026-12-17T23:16:19"
+tags: ["project", "type/browser-extension", "status/active", "stack/javascript", "topic/x-twitter"]
 ---
 
 # X Space Alert
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:44"
 > Email + notification when someone you follow on X starts or joins a Space.
 
 **Type:** Browser extensions · **Status:** active · **Repo:** https://github.com/wenayy/twitter-live-alert · **Last commit:** 2026-11-05
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Browser extensions]] · [[Tech - javascript]] · [[Topic - X - Twitter]] · code map: [[code/twitter-live-alert|twitter-live-alert code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

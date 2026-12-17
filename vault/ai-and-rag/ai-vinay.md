@@ -10,7 +10,8 @@ remote: "https://github.com/wenayy/ai-vinay"
 last_commit: "2026-10-05"
 fingerprint: "dc757fae9764c16f"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:40"
+indexed_at: "2026-12-17T23:16:14"
+tags: ["project", "type/ai-agent", "status/paused", "stack/pydantic", "stack/fastapi", "stack/python", "stack/javascript"]
 ---
 
 # AI Vinay
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:40"
 > Local AI voice proxy and owner dashboard
 
 **Type:** AI, agents and RAG · **Status:** paused · **Repo:** https://github.com/wenayy/ai-vinay · **Last commit:** 2026-10-05
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - AI- agents and RAG]] · [[Tech - pydantic]] · [[Tech - fastapi]] · [[Tech - python]] · [[Tech - javascript]] · code map: [[code/ai-vinay|ai-vinay code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

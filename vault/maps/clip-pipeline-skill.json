@@ -1,0 +1,27 @@
+{
+"file_count": 3,
+"raw_tokens": 4901,
+"files": [
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 88,
+"summary": "Clip Pipeline — a Claude skill",
+"symbols": []
+},
+{
+"path": "clip-pipeline/SKILL.md",
+"lang": "doc",
+"lines": 195,
+"summary": "",
+"symbols": []
+},
+{
+"path": "clip-pipeline/references/clip-selection.md",
+"lang": "doc",
+"lines": 100,
+"summary": "Clip Selection — deep dive",
+"symbols": []
+}
+]
+}

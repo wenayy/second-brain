@@ -7,7 +7,8 @@ one_liner: "interviewie (code project)."
 remote: "https://github.com/wenayy/interviewie"
 fingerprint: "e3b0c44298fc1c14"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:42"
+indexed_at: "2026-12-17T23:16:16"
+tags: ["project", "type/other", "status/experiment", "topic/interviews"]
 ---
 
 # interviewie
@@ -15,6 +16,10 @@ indexed_at: "2026-12-17T23:04:42"
 > interviewie (code project).
 
 **Type:** Other · **Status:** experiment · **Repo:** https://github.com/wenayy/interviewie
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Other]] · [[Topic - interviews]] · code map: [[code/interviewie|interviewie code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

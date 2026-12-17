@@ -1,0 +1,98 @@
+{
+"file_count": 11,
+"raw_tokens": 1468,
+"files": [
+{
+"path": "index.html",
+"lang": "html",
+"lines": 14,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/index.css",
+"lang": "css",
+"lines": 69,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/App.jsx",
+"lang": "javascript",
+"lines": 73,
+"summary": "",
+"symbols": [
+"Decrease",
+"Increase",
+"Current",
+"Counter",
+"App"
+],
+"imports": [
+"src/recoil/state.js"
+]
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 29,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/main.jsx",
+"lang": "javascript",
+"lines": 15,
+"summary": "",
+"symbols": [],
+"imports": [
+"src/index.css",
+"src/App.jsx"
+]
+},
+{
+"path": "src/App.css",
+"lang": "css",
+"lines": 1,
+"summary": "",
+"symbols": []
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 13,
+"summary": "React + Vite",
+"symbols": []
+},
+{
+"path": "eslint.config.js",
+"lang": "javascript",
+"lines": 30,
+"summary": "",
+"symbols": []
+},
+{
+"path": "vite.config.js",
+"lang": "javascript",
+"lines": 8,
+"summary": "https://vite.dev/config/",
+"symbols": []
+},
+{
+"path": "src/recoil/state.js",
+"lang": "javascript",
+"lines": 25,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/Memofunction.jsx",
+"lang": "javascript",
+"lines": 9,
+"summary": "",
+"symbols": [
+"Memofunction"
+]
+}
+]
+}

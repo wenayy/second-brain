@@ -1,0 +1,141 @@
+{
+"file_count": 18,
+"raw_tokens": 2092,
+"files": [
+{
+"path": "src/index.ts",
+"lang": "typescript",
+"lines": 9,
+"summary": "",
+"symbols": [
+"Sum",
+"multiply"
+]
+},
+{
+"path": "tsconfig.json",
+"lang": "config",
+"lines": 46,
+"summary": "",
+"symbols": []
+},
+{
+"path": "vitest-testing/src/index.ts",
+"lang": "typescript",
+"lines": 57,
+"summary": "",
+"symbols": [],
+"imports": [
+"vitest-testing/src/db.ts"
+]
+},
+{
+"path": "express-app-2-supertest/src/index.ts",
+"lang": "typescript",
+"lines": 22,
+"summary": "",
+"symbols": []
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 20,
+"summary": "",
+"symbols": []
+},
+{
+"path": "express-app-2-supertest/tsconfig.json",
+"lang": "config",
+"lines": 45,
+"summary": "",
+"symbols": []
+},
+{
+"path": "express-app-2-supertest/package.json",
+"lang": "config",
+"lines": 27,
+"summary": "",
+"symbols": []
+},
+{
+"path": "vitest-testing/package.json",
+"lang": "config",
+"lines": 26,
+"summary": "",
+"symbols": []
+},
+{
+"path": "vitest-testing/tsconfig.json",
+"lang": "config",
+"lines": 14,
+"summary": "",
+"symbols": []
+},
+{
+"path": "jest.config.js",
+"lang": "javascript",
+"lines": 13,
+"summary": "jest.config.js",
+"symbols": []
+},
+{
+"path": "how_to_install.txt",
+"lang": "doc",
+"lines": 4,
+"summary": "",
+"symbols": []
+},
+{
+"path": "vitest-testing/src/db.ts",
+"lang": "typescript",
+"lines": 5,
+"summary": "",
+"symbols": []
+},
+{
+"path": "express-app-2-supertest/jest.config.js",
+"lang": "javascript",
+"lines": 13,
+"summary": "jest.config.js",
+"symbols": []
+},
+{
+"path": "express-app-2-supertest/src/bin.ts",
+"lang": "typescript",
+"lines": 4,
+"summary": "",
+"symbols": []
+},
+{
+"path": "vitest-testing/src/bin.ts",
+"lang": "typescript",
+"lines": 4,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/test/index.test.ts",
+"lang": "typescript",
+"lines": 34,
+"summary": "jest goes to all the codebase and search for the whole .test.js files you can put it anywhere",
+"symbols": [],
+"imports": [
+"src/index.ts"
+]
+},
+{
+"path": "express-app-2-supertest/src/tests/index.test.ts",
+"lang": "typescript",
+"lines": 32,
+"summary": "axios.post(\"link\") you can test it like that also just like postman",
+"symbols": []
+},
+{
+"path": "vitest-testing/src/test/index.test.ts",
+"lang": "typescript",
+"lines": 26,
+"summary": "",
+"symbols": []
+}
+]
+}

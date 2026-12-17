@@ -10,7 +10,8 @@ last_commit: "2025-09-05"
 related: ["chatty-draft1"]
 fingerprint: "3100b0e6e0545dec"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:40"
+indexed_at: "2026-12-17T23:16:14"
+tags: ["project", "type/web-app", "status/paused", "stack/javascript"]
 ---
 
 # chatty
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:40"
 > chatty (javascript, css, html project).
 
 **Type:** Web apps · **Status:** paused · **Repo:** https://github.com/wenayy/chatty · **Last commit:** 2025-09-05
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Web apps]] · [[Tech - javascript]] · code map: [[code/chatty|chatty code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

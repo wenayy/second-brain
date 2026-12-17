@@ -11,7 +11,8 @@ last_commit: "2025-09-01"
 related: ["wallet-web", "web3-wallet-adapters"]
 fingerprint: "c75fcd56a6b66e0c"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:41"
+indexed_at: "2026-12-17T23:16:15"
+tags: ["project", "type/web3", "status/paused", "stack/solana", "stack/react", "stack/tailwind", "stack/javascript"]
 ---
 
 # dapp
@@ -19,6 +20,10 @@ indexed_at: "2026-12-17T23:04:41"
 > dapp (javascript, css, html project).
 
 **Type:** Web3 and blockchain · **Status:** paused · **Repo:** https://github.com/wenayy/dapp · **Last commit:** 2025-09-01
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Web3 and blockchain]] · [[Tech - solana]] · [[Tech - react]] · [[Tech - tailwind]] · [[Tech - javascript]] · code map: [[code/dapp|dapp code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

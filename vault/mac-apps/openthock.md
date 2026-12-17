@@ -9,7 +9,8 @@ remote: "https://github.com/wenayy/OpenThock"
 last_commit: "2026-10-27"
 fingerprint: "673d9fc6a9e717f2"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:43"
+indexed_at: "2026-12-17T23:16:17"
+tags: ["project", "type/macos-app", "status/active", "stack/swift", "stack/c", "stack/python"]
 ---
 
 # OpenThock
@@ -17,6 +18,10 @@ indexed_at: "2026-12-17T23:04:43"
 > Satisfying mechanical keyboard sounds for every keystroke on your Mac.
 
 **Type:** macOS and iOS apps · **Status:** active · **Repo:** https://github.com/wenayy/OpenThock · **Last commit:** 2026-10-27
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - macOS and iOS apps]] · [[Tech - swift]] · [[Tech - c]] · [[Tech - python]] · code map: [[code/openthock|openthock code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

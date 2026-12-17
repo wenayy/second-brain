@@ -1,0 +1,301 @@
+{
+"file_count": 31,
+"raw_tokens": 5892,
+"files": [
+{
+"path": "frontend/src/App.jsx",
+"lang": "javascript",
+"lines": 53,
+"summary": "import { axiosInstance } from \"./lib/axios\"",
+"symbols": [
+"App"
+],
+"imports": [
+"frontend/src/components/Navbar.jsx",
+"frontend/src/Pages/Homepage.jsx",
+"frontend/src/Pages/Login.jsx",
+"frontend/src/Pages/Profile.jsx",
+"frontend/src/Pages/Signup.jsx",
+"frontend/src/store/useAuthStore.js",
+"frontend/src/lib/axios.js"
+]
+},
+{
+"path": "frontend/src/index.css",
+"lang": "css",
+"lines": 3,
+"summary": "",
+"symbols": []
+},
+{
+"path": "backend/src/index.js",
+"lang": "javascript",
+"lines": 30,
+"summary": "",
+"symbols": [],
+"imports": [
+"backend/src/routes/auth.route.js",
+"backend/src/routes/message.route.js",
+"backend/src/lib/db.js"
+]
+},
+{
+"path": "frontend/src/main.jsx",
+"lang": "javascript",
+"lines": 16,
+"summary": "",
+"symbols": [],
+"imports": [
+"frontend/src/App.jsx",
+"frontend/src/index.css"
+]
+},
+{
+"path": "frontend/index.html",
+"lang": "html",
+"lines": 14,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/App.css",
+"lang": "css",
+"lines": 1,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/package.json",
+"lang": "config",
+"lines": 40,
+"summary": "",
+"symbols": []
+},
+{
+"path": "backend/package.json",
+"lang": "config",
+"lines": 29,
+"summary": "",
+"symbols": []
+},
+{
+"path": "backend/src/middlewares/auth.middleware.js",
+"lang": "javascript",
+"lines": 25,
+"summary": "",
+"symbols": [
+"protectRoute"
+],
+"imports": [
+"backend/src/models/user.model.js"
+]
+},
+{
+"path": "backend/src/models/user.model.js",
+"lang": "javascript",
+"lines": 31,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/store/useAuthStore.js",
+"lang": "javascript",
+"lines": 38,
+"summary": "",
+"symbols": [],
+"imports": [
+"frontend/src/lib/axios.js"
+]
+},
+{
+"path": "frontend/src/lib/axios.js",
+"lang": "javascript",
+"lines": 6,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/Pages/Signup.jsx",
+"lang": "javascript",
+"lines": 168,
+"summary": "",
+"symbols": [
+"Signup",
+"validate",
+"handle"
+],
+"imports": [
+"frontend/src/store/useAuthStore.js",
+"frontend/src/components/AuthImagePatter.jsx"
+]
+},
+{
+"path": "backend/src/controllers/auth.controller.js",
+"lang": "javascript",
+"lines": 129,
+"summary": "",
+"symbols": [
+"signup",
+"login",
+"logout",
+"updateProfile",
+"check"
+],
+"imports": [
+"backend/src/lib/utils.js",
+"backend/src/models/user.model.js",
+"backend/src/middlewares/auth.middleware.js",
+"backend/src/lib/cloudnary.js"
+]
+},
+{
+"path": "backend/src/controllers/message.controller.js",
+"lang": "javascript",
+"lines": 69,
+"summary": "",
+"symbols": [
+"getuser",
+"getMessages",
+"sendmessage"
+],
+"imports": [
+"backend/src/models/message.model.js",
+"backend/src/models/user.model.js"
+]
+},
+{
+"path": "frontend/src/components/AuthImagePatter.jsx",
+"lang": "javascript",
+"lines": 23,
+"summary": "",
+"symbols": [
+"AuthImagePattern"
+]
+},
+{
+"path": "backend/src/models/message.model.js",
+"lang": "javascript",
+"lines": 26,
+"summary": "",
+"symbols": []
+},
+{
+"path": "backend/src/routes/auth.route.js",
+"lang": "javascript",
+"lines": 16,
+"summary": "",
+"symbols": [],
+"imports": [
+"backend/src/middlewares/auth.middleware.js",
+"backend/src/controllers/auth.controller.js"
+]
+},
+{
+"path": "backend/src/routes/message.route.js",
+"lang": "javascript",
+"lines": 13,
+"summary": "",
+"symbols": [],
+"imports": [
+"backend/src/middlewares/auth.middleware.js",
+"backend/src/controllers/message.controller.js"
+]
+},
+{
+"path": "backend/src/lib/utils.js",
+"lang": "javascript",
+"lines": 19,
+"summary": "",
+"symbols": [
+"generateToken"
+]
+},
+{
+"path": "backend/src/lib/db.js",
+"lang": "javascript",
+"lines": 12,
+"summary": "",
+"symbols": [
+"connectDB"
+]
+},
+{
+"path": "backend/src/lib/cloudnary.js",
+"lang": "javascript",
+"lines": 11,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/Pages/Homepage.jsx",
+"lang": "javascript",
+"lines": 9,
+"summary": "",
+"symbols": [
+"Homepage"
+]
+},
+{
+"path": "frontend/src/Pages/Profile.jsx",
+"lang": "javascript",
+"lines": 9,
+"summary": "",
+"symbols": [
+"Profile"
+]
+},
+{
+"path": "frontend/src/components/Navbar.jsx",
+"lang": "javascript",
+"lines": 9,
+"summary": "",
+"symbols": [
+"Navbar"
+]
+},
+{
+"path": "frontend/src/Pages/Login.jsx",
+"lang": "javascript",
+"lines": 9,
+"summary": "",
+"symbols": [
+"Login"
+]
+},
+{
+"path": "frontend/README.md",
+"lang": "doc",
+"lines": 13,
+"summary": "React + Vite",
+"symbols": []
+},
+{
+"path": "frontend/eslint.config.js",
+"lang": "javascript",
+"lines": 30,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/tailwind.config.js",
+"lang": "javascript",
+"lines": 14,
+"summary": "@type {import('tailwindcss').Config}",
+"symbols": []
+},
+{
+"path": "frontend/vite.config.js",
+"lang": "javascript",
+"lines": 8,
+"summary": "https://vite.dev/config/",
+"symbols": []
+},
+{
+"path": "frontend/postcss.config.js",
+"lang": "javascript",
+"lines": 7,
+"summary": "",
+"symbols": []
+}
+]
+}

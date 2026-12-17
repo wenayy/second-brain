@@ -9,7 +9,8 @@ remote: "https://github.com/wenayy/hotstar-rewind"
 last_commit: "2026-05-11"
 fingerprint: "d7662e053aa8a5b0"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:42"
+indexed_at: "2026-12-17T23:16:16"
+tags: ["project", "type/web-app", "status/paused"]
 ---
 
 # hotstar-rewind
@@ -17,6 +18,10 @@ indexed_at: "2026-12-17T23:04:42"
 > hotstar-rewind (html project).
 
 **Type:** Web apps · **Status:** paused · **Repo:** https://github.com/wenayy/hotstar-rewind · **Last commit:** 2026-05-11
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Web apps]] · code map: [[code/hotstar-rewind|hotstar-rewind code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

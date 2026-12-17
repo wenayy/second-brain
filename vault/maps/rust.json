@@ -1,0 +1,35 @@
+{
+"file_count": 2,
+"raw_tokens": 1621,
+"files": [
+{
+"path": "src/main.rs",
+"lang": "rust",
+"lines": 299,
+"summary": "",
+"symbols": [
+"getword",
+"change",
+"changestring",
+"update",
+"area",
+"calculate_area",
+"summarize",
+"longest",
+"User",
+"Color",
+"Marker",
+"Rect",
+"Directions",
+"Shape"
+]
+},
+{
+"path": "Cargo.toml",
+"lang": "config",
+"lines": 8,
+"summary": "",
+"symbols": []
+}
+]
+}

@@ -1,0 +1,71 @@
+---
+project: "leetcode-solutions"
+tags: ["code-map"]
+files: 492
+raw_tokens: 160480
+---
+
+# leetcode-solutions: code map
+
+Project card: [[leetcode-solutions]]. The most important files first. Reading all 492 files would cost about 160480 tokens; this page lets an AI open only the ones it needs.
+
+- `medium/3630-total-characters-in-string-after-transformations-ii/README.md` (90 lines)
+- `medium/3902-maximize-spanning-tree-stability-with-upgrades/README.md` (80 lines)
+- `3348-minimum-cost-walk-in-weighted-graph/README.md` (55 lines)
+- `medium/36-valid-sudoku/README.md` (58 lines)
+- `3001-apply-operations-to-maximize-score/apply-operations-to-maximize-score.cpp` (114 lines) · defines `Solution`
+- `medium/3732-calculate-score-after-performing-instructions/README.md` (94 lines)
+- `medium/2178-walking-robot-simulation-ii/README.md` (56 lines)
+- `2220-find-all-possible-recipes-from-given-supplies/README.md` (52 lines)
+- `medium/3629-total-characters-in-string-after-transformations-i/README.md` (80 lines)
+- `medium/3781-maximize-the-distance-between-points-on-a-square/README.md` (69 lines)
+- `3657-check-if-grid-can-be-cut-into-sections/README.md` (68 lines)
+- `2145-grid-game/README.md` (49 lines)
+- `medium/3832-minimum-cost-to-reach-every-position/README.md` (55 lines)
+- `1387-find-elements-in-a-contaminated-binary-tree/README.md` (76 lines)
+- `medium/2180-maximum-number-of-tasks-you-can-assign/README.md` (55 lines)
+- `medium/3974-xor-after-range-multiplication-queries-i/README.md` (62 lines)
+- `3001-apply-operations-to-maximize-score/README.md` (50 lines)
+- `medium/3819-count-covered-buildings/README.md` (84 lines)
+- `medium/1995-finding-pairs-with-a-certain-sum/README.md` (50 lines)
+- `3434-find-the-number-of-distinct-colors-among-the-balls/README.md` (59 lines)
+- `2888-minimum-index-of-a-valid-split/README.md` (55 lines)
+- `1876-map-of-highest-peak/README.md` (56 lines)
+- `268-missing-number/README.md` (70 lines)
+- `medium/3243-count-the-number-of-powerful-integers/README.md` (46 lines)
+- `medium/3902-maximize-spanning-tree-stability-with-upgrades/maximize-spanning-tree-stability-with-upgrades.cpp` (117 lines) · defines `Edge`, `DSU`, `Solution`
+- `medium/1840-minimize-hamming-distance-after-swap-operations/README.md` (47 lines)
+- `medium/3628-find-minimum-time-to-reach-last-room-ii/README.md` (62 lines)
+- `medium/2262-solving-questions-with-brainpower/README.md` (51 lines)
+- `medium/2915-count-of-interesting-subarrays/README.md` (56 lines)
+- `medium/1977-minimum-interval-to-include-each-query/README.md` (42 lines)
+- `medium/3241-divide-array-into-arrays-with-max-difference/README.md` (65 lines)
+- `medium/443-string-compression/README.md` (47 lines)
+- `medium/2199-two-furthest-houses-with-different-colors/README.md` (47 lines)
+- `1477-product-of-the-last-k-numbers/README.md` (49 lines)
+- `2090-number-of-ways-to-arrive-at-destination/README.md` (42 lines)
+- `medium/237-delete-node-in-a-linked-list/README.md` (50 lines)
+- `medium/3627-find-minimum-time-to-reach-last-room-i/README.md` (61 lines)
+- `2265-partition-array-according-to-given-pivot/README.md` (46 lines)
+- `medium/3637-count-number-of-balanced-permutations/README.md` (62 lines)
+- `medium/2625-increment-submatrices-by-one/README.md` (40 lines)
+- `medium/3793-longest-palindrome-after-substring-concatenation-i/README.md` (63 lines)
+- `3332-minimum-operations-to-exceed-threshold-value-ii/README.md` (48 lines)
+- `2793-count-the-number-of-complete-components/README.md` (41 lines)
+- `2551-apply-operations-to-an-array/README.md` (49 lines)
+- `medium/3621-minimum-operations-to-make-array-values-equal-to-k/README.md` (61 lines)
+- `2434-design-a-number-container-system/README.md` (45 lines)
+- `medium/496-next-greater-element-i/README.md` (42 lines)
+- `2707-merge-two-2d-arrays-by-summing-values/README.md` (50 lines)
+- `medium/3656-minimum-number-of-operations-to-make-elements-in-array-distinct/README.md` (63 lines)
+- `1878-check-if-array-is-sorted-and-rotated/README.md` (59 lines)
+- `medium/150-evaluate-reverse-polish-notation/README.md` (54 lines)
+- `medium/3750-closest-equal-element-queries/README.md` (48 lines)
+- `medium/4119-minimum-distance-between-three-equal-elements-ii/README.md` (57 lines)
+- `2021-remove-all-occurrences-of-a-substring/README.md` (45 lines)
+- `medium/4115-minimum-distance-between-three-equal-elements-i/README.md` (57 lines)
+- `2588-maximum-number-of-points-from-grid-queries/README.md` (42 lines)
+- `167-two-sum-ii-input-array-is-sorted/README.md` (44 lines)
+- `medium/141-linked-list-cycle/README.md` (43 lines)
+- `medium/290-word-pattern/README.md` (56 lines)
+- `medium/2415-count-the-number-of-ideal-arrays/README.md` (49 lines)

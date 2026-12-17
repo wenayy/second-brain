@@ -1,0 +1,360 @@
+{
+"file_count": 27,
+"raw_tokens": 20087,
+"files": [
+{
+"path": "config/settings.py",
+"lang": "python",
+"lines": 78,
+"summary": "Central config. Loads .env once and exposes a typed Settings object.",
+"symbols": [
+"has",
+"load_model_costs",
+"load_preset",
+"Settings"
+]
+},
+{
+"path": "app/types.py",
+"lang": "python",
+"lines": 87,
+"summary": "Shared data shapes. Everything downstream speaks these, not provider JSON.",
+"symbols": [
+"duration",
+"to_json",
+"from_json",
+"save",
+"load",
+"Scene",
+"VideoPlan",
+"VoiceResult",
+"AlignedWord",
+"Cost"
+]
+},
+{
+"path": "requirements.txt",
+"lang": "doc",
+"lines": 16,
+"summary": "AI Video Lab — Milestone 1 dependencies.",
+"symbols": []
+},
+{
+"path": "app/ffmpeg_util.py",
+"lang": "python",
+"lines": 31,
+"summary": "Thin wrappers around the ffmpeg / ffprobe binaries.",
+"symbols": [
+"run",
+"probe_duration",
+"FFmpegError"
+]
+},
+{
+"path": "app/generation.py",
+"lang": "python",
+"lines": 232,
+"summary": "Orchestrator — the director. Runs the pipeline stage by stage into an",
+"symbols": [
+"new_generation_dir",
+"run_generation",
+"set_stage",
+"timed",
+"do_stt",
+"GenerationRequest"
+],
+"imports": [
+"app/__init__.py",
+"app/creative/planner.py",
+"app/providers/images.py",
+"app/providers/llm.py",
+"app/providers/timestamps.py",
+"app/providers/video.py",
+"app/providers/voice.py",
+"app/types.py",
+"config/settings.py"
+]
+},
+{
+"path": "app/providers/replicate_util.py",
+"lang": "python",
+"lines": 100,
+"summary": "Shared Replicate runner: paced create + self-polling + throttle-aware retry.",
+"symbols": [
+"run",
+"download",
+"ReplicateRunner"
+],
+"imports": [
+"config/settings.py"
+]
+},
+{
+"path": "app/providers/images.py",
+"lang": "python",
+"lines": 76,
+"summary": "ImageProvider — Replicate (FLUX by default), with a graceful stub.",
+"symbols": [
+"generate",
+"ImageUsage",
+"ImageProvider"
+],
+"imports": [
+"app/providers/replicate_util.py",
+"config/settings.py",
+"app/ffmpeg_util.py"
+]
+},
+{
+"path": "app/providers/llm.py",
+"lang": "python",
+"lines": 72,
+"summary": "LLMProvider — OpenAI wrapper for structured creative work.",
+"symbols": [
+"client",
+"complete_json",
+"LLMUsage",
+"LLMProvider"
+],
+"imports": [
+"config/settings.py"
+]
+},
+{
+"path": "app/providers/video.py",
+"lang": "python",
+"lines": 68,
+"summary": "VideoProvider — Replicate image-to-video / text-to-video (Milestone 2).",
+"symbols": [
+"image_to_video",
+"text_to_video",
+"VideoUsage",
+"VideoProvider"
+],
+"imports": [
+"app/providers/replicate_util.py",
+"config/settings.py"
+]
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 61,
+"summary": "AI Video Lab",
+"symbols": []
+},
+{
+"path": "run.py",
+"lang": "python",
+"lines": 47,
+"summary": "AI Video Lab — CLI entrypoint. One command -> one generation.",
+"symbols": [],
+"imports": [
+"app/generation.py"
+]
+},
+{
+"path": "app/providers/voice.py",
+"lang": "python",
+"lines": 108,
+"summary": "VoiceProvider — TTS abstraction.",
+"symbols": [
+"synthesize",
+"get_voice_provider",
+"VoiceProvider",
+"DeepgramVoiceProvider",
+"ElevenLabsVoiceProvider",
+"StubVoiceProvider"
+],
+"imports": [
+"app/ffmpeg_util.py",
+"app/types.py",
+"config/settings.py"
+]
+},
+{
+"path": "app/creative/planner.py",
+"lang": "python",
+"lines": 77,
+"summary": "The creative engine: topic -> angle -> script -> punch-up -> scene plan.",
+"symbols": [
+"scene_count_for",
+"build_plan"
+],
+"imports": [
+"app/creative/__init__.py",
+"app/providers/llm.py",
+"app/types.py"
+]
+},
+{
+"path": "app/providers/timestamps.py",
+"lang": "python",
+"lines": 58,
+"summary": "TimestampProvider — Deepgram STT, the canonical timing source.",
+"symbols": [
+"transcribe",
+"DeepgramTimestampProvider"
+],
+"imports": [
+"config/settings.py"
+]
+},
+{
+"path": "app/__init__.py",
+"lang": "python",
+"lines": 1,
+"summary": "",
+"symbols": []
+},
+{
+"path": "app/creative/__init__.py",
+"lang": "python",
+"lines": 1,
+"summary": "",
+"symbols": []
+},
+{
+"path": "app/web_index.html",
+"lang": "html",
+"lines": 212,
+"summary": "",
+"symbols": []
+},
+{
+"path": "app/scenes.py",
+"lang": "python",
+"lines": 138,
+"summary": "Scene assets: per scene, get a visual and turn it into a motion clip.",
+"symbols": [
+"generate_scene",
+"generate_all",
+"work"
+],
+"imports": [
+"app/ffmpeg_util.py",
+"app/providers/images.py",
+"app/providers/video.py",
+"app/types.py"
+]
+},
+{
+"path": "app/align.py",
+"lang": "python",
+"lines": 130,
+"summary": "Alignment: the ORIGINAL script is the source of truth for what's DISPLAYED;",
+"symbols": [
+"align_script",
+"set_scene_spans"
+],
+"imports": [
+"app/types.py"
+]
+},
+{
+"path": "app/creative/prompts.py",
+"lang": "python",
+"lines": 125,
+"summary": "Prompt assembly. Presets are DATA; these functions turn them into prompts.",
+"symbols": [
+"language_directive",
+"writing_system",
+"angles_user",
+"select_angle_user",
+"script_user",
+"punchup_user",
+"scene_plan_user"
+]
+},
+{
+"path": "app/web.py",
+"lang": "python",
+"lines": 145,
+"summary": "One-screen AI Video Lab. A thin FastAPI wrapper over run_generation.",
+"symbols": [
+"presets",
+"generate",
+"collect",
+"worker",
+"status",
+"read_json",
+"video",
+"index",
+"GenerateBody"
+],
+"imports": [
+"app/generation.py",
+"config/settings.py"
+]
+},
+{
+"path": "app/captions.py",
+"lang": "python",
+"lines": 110,
+"summary": "Captions: aligned words -> one strong short-form ASS style.",
+"symbols": [
+"build_ass",
+"word_text"
+],
+"imports": [
+"app/types.py"
+]
+},
+{
+"path": "app/costs.py",
+"lang": "python",
+"lines": 76,
+"summary": "Cost estimation + budget guard. Prices live in config/model_costs.json only.",
+"symbols": [
+"image_unit_cost",
+"video_unit_cost",
+"estimate_image_spend",
+"estimate_run_spend",
+"guard",
+"summarize",
+"BudgetExceeded"
+],
+"imports": [
+"config/settings.py"
+]
+},
+{
+"path": "app/render.py",
+"lang": "python",
+"lines": 44,
+"summary": "Final assembly with ffmpeg: concat scene clips, burn captions, mux voice.",
+"symbols": [
+"concat_scenes",
+"finalize"
+],
+"imports": [
+"app/ffmpeg_util.py"
+]
+},
+{
+"path": "app/cache.py",
+"lang": "python",
+"lines": 20,
+"summary": "Reuse strategy.",
+"symbols": [
+"scene_assets_exist"
+]
+},
+{
+"path": "app/audio.py",
+"lang": "python",
+"lines": 15,
+"summary": "Audio mixing. M1: the voiceover IS the audio track (muxed in render.finalize).",
+"symbols": [
+"mix"
+]
+},
+{
+"path": "app/providers/__init__.py",
+"lang": "python",
+"lines": 1,
+"summary": "",
+"symbols": []
+}
+]
+}

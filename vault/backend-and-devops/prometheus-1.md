@@ -10,7 +10,8 @@ remote: "https://github.com/wenayy/Prometheus-1"
 last_commit: "2025-09-07"
 fingerprint: "0a3e91f2a8c95b37"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:43"
+indexed_at: "2026-12-17T23:16:17"
+tags: ["project", "type/backend", "status/paused", "stack/express", "stack/typescript"]
 ---
 
 # Prometheus-1
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:43"
 > Prometheus-1 (typescript project).
 
 **Type:** Backend, infra and DevOps · **Status:** paused · **Repo:** https://github.com/wenayy/Prometheus-1 · **Last commit:** 2025-09-07
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Backend- infra and DevOps]] · [[Tech - express]] · [[Tech - typescript]] · code map: [[code/prometheus-1|prometheus-1 code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

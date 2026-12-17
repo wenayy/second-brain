@@ -8,7 +8,8 @@ remote: "https://github.com/wenayy/claudesign"
 related: ["cliffcut", "clip-pipeline-skill"]
 fingerprint: "e3b0c44298fc1c14"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:41"
+indexed_at: "2026-12-17T23:16:14"
+tags: ["project", "type/ai-agent", "status/experiment", "topic/claude-chatgpt"]
 ---
 
 # claudesign
@@ -16,6 +17,10 @@ indexed_at: "2026-12-17T23:04:41"
 > claudesign (code project).
 
 **Type:** AI, agents and RAG · **Status:** experiment · **Repo:** https://github.com/wenayy/claudesign
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - AI- agents and RAG]] · [[Topic - Claude - ChatGPT]] · code map: [[code/claudesign|claudesign code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

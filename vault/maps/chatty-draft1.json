@@ -1,0 +1,484 @@
+{
+"file_count": 46,
+"raw_tokens": 15523,
+"files": [
+{
+"path": "frontend/src/App.jsx",
+"lang": "javascript",
+"lines": 53,
+"summary": "",
+"symbols": [
+"App"
+],
+"imports": [
+"frontend/src/components/Navbar.jsx",
+"frontend/src/pages/HomePage.jsx",
+"frontend/src/pages/SignUpPage.jsx",
+"frontend/src/pages/LoginPage.jsx",
+"frontend/src/pages/SettingsPage.jsx",
+"frontend/src/pages/ProfilePage.jsx",
+"frontend/src/store/useAuthStore.js",
+"frontend/src/store/useThemeStore.js"
+]
+},
+{
+"path": "frontend/src/constants/index.js",
+"lang": "javascript",
+"lines": 35,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/index.css",
+"lang": "css",
+"lines": 4,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/store/useAuthStore.js",
+"lang": "javascript",
+"lines": 106,
+"summary": "",
+"symbols": [],
+"imports": [
+"frontend/src/lib/axios.js"
+]
+},
+{
+"path": "frontend/src/store/useChatStore.js",
+"lang": "javascript",
+"lines": 69,
+"summary": "",
+"symbols": [],
+"imports": [
+"frontend/src/lib/axios.js",
+"frontend/src/store/useAuthStore.js"
+]
+},
+{
+"path": "backend/src/index.js",
+"lang": "javascript",
+"lines": 43,
+"summary": "",
+"symbols": [],
+"imports": [
+"backend/src/lib/db.js",
+"backend/src/routes/auth.route.js",
+"backend/src/routes/message.route.js",
+"backend/src/lib/socket.js"
+]
+},
+{
+"path": "frontend/index.html",
+"lang": "html",
+"lines": 14,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/main.jsx",
+"lang": "javascript",
+"lines": 15,
+"summary": "",
+"symbols": [],
+"imports": [
+"frontend/src/index.css",
+"frontend/src/App.jsx"
+]
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 14,
+"summary": "",
+"symbols": []
+},
+{
+"path": "backend/src/models/user.model.js",
+"lang": "javascript",
+"lines": 30,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/package.json",
+"lang": "config",
+"lines": 39,
+"summary": "",
+"symbols": []
+},
+{
+"path": "backend/package.json",
+"lang": "config",
+"lines": 29,
+"summary": "",
+"symbols": []
+},
+{
+"path": "backend/src/lib/socket.js",
+"lang": "javascript",
+"lines": 38,
+"summary": "",
+"symbols": [
+"getReceiverSocketId"
+]
+},
+{
+"path": "backend/src/middleware/auth.middleware.js",
+"lang": "javascript",
+"lines": 32,
+"summary": "",
+"symbols": [
+"protectRoute"
+],
+"imports": [
+"backend/src/models/user.model.js"
+]
+},
+{
+"path": "frontend/src/components/AuthImagePattern.jsx",
+"lang": "javascript",
+"lines": 23,
+"summary": "",
+"symbols": [
+"AuthImagePattern"
+]
+},
+{
+"path": "backend/src/lib/db.js",
+"lang": "javascript",
+"lines": 11,
+"summary": "",
+"symbols": [
+"connectDB"
+]
+},
+{
+"path": "backend/src/lib/cloudinary.js",
+"lang": "javascript",
+"lines": 14,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/store/useThemeStore.js",
+"lang": "javascript",
+"lines": 10,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/src/lib/axios.js",
+"lang": "javascript",
+"lines": 7,
+"summary": "",
+"symbols": []
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 41,
+"summary": "✨ Full Stack Realtime Chat App ✨",
+"symbols": []
+},
+{
+"path": "frontend/src/pages/SignUpPage.jsx",
+"lang": "javascript",
+"lines": 155,
+"summary": "",
+"symbols": [
+"SignUpPage",
+"validateForm",
+"handleSubmit"
+],
+"imports": [
+"frontend/src/store/useAuthStore.js",
+"frontend/src/components/AuthImagePattern.jsx"
+]
+},
+{
+"path": "frontend/src/pages/SettingsPage.jsx",
+"lang": "javascript",
+"lines": 117,
+"summary": "",
+"symbols": [
+"SettingsPage"
+],
+"imports": [
+"frontend/src/constants/index.js",
+"frontend/src/store/useThemeStore.js"
+]
+},
+{
+"path": "frontend/src/pages/LoginPage.jsx",
+"lang": "javascript",
+"lines": 120,
+"summary": "",
+"symbols": [
+"LoginPage",
+"handleSubmit"
+],
+"imports": [
+"frontend/src/store/useAuthStore.js",
+"frontend/src/components/AuthImagePattern.jsx"
+]
+},
+{
+"path": "frontend/src/pages/ProfilePage.jsx",
+"lang": "javascript",
+"lines": 105,
+"summary": "",
+"symbols": [
+"ProfilePage",
+"handleImageUpload"
+],
+"imports": [
+"frontend/src/store/useAuthStore.js"
+]
+},
+{
+"path": "backend/src/controllers/auth.controller.js",
+"lang": "javascript",
+"lines": 119,
+"summary": "",
+"symbols": [
+"signup",
+"login",
+"logout",
+"updateProfile",
+"checkAuth"
+],
+"imports": [
+"backend/src/lib/utils.js",
+"backend/src/models/user.model.js",
+"backend/src/lib/cloudinary.js"
+]
+},
+{
+"path": "frontend/src/components/Sidebar.jsx",
+"lang": "javascript",
+"lines": 88,
+"summary": "",
+"symbols": [
+"Sidebar"
+],
+"imports": [
+"frontend/src/store/useChatStore.js",
+"frontend/src/store/useAuthStore.js",
+"frontend/src/components/skeletons/SidebarSkeleton.jsx"
+]
+},
+{
+"path": "frontend/src/components/MessageInput.jsx",
+"lang": "javascript",
+"lines": 110,
+"summary": "",
+"symbols": [
+"MessageInput",
+"handleImageChange",
+"removeImage",
+"handleSendMessage"
+],
+"imports": [
+"frontend/src/store/useChatStore.js"
+]
+},
+{
+"path": "frontend/src/components/ChatContainer.jsx",
+"lang": "javascript",
+"lines": 93,
+"summary": "",
+"symbols": [
+"ChatContainer"
+],
+"imports": [
+"frontend/src/store/useChatStore.js",
+"frontend/src/components/ChatHeader.jsx",
+"frontend/src/components/MessageInput.jsx",
+"frontend/src/components/skeletons/MessageSkeleton.jsx",
+"frontend/src/store/useAuthStore.js",
+"frontend/src/lib/utils.js"
+]
+},
+{
+"path": "backend/src/controllers/message.controller.js",
+"lang": "javascript",
+"lines": 71,
+"summary": "",
+"symbols": [
+"getUsersForSidebar",
+"getMessages",
+"sendMessage"
+],
+"imports": [
+"backend/src/models/user.model.js",
+"backend/src/models/message.model.js",
+"backend/src/lib/cloudinary.js",
+"backend/src/lib/socket.js"
+]
+},
+{
+"path": "frontend/src/components/Navbar.jsx",
+"lang": "javascript",
+"lines": 56,
+"summary": "",
+"symbols": [
+"Navbar"
+],
+"imports": [
+"frontend/src/store/useAuthStore.js"
+]
+},
+{
+"path": "frontend/src/components/skeletons/SidebarSkeleton.jsx",
+"lang": "javascript",
+"lines": 42,
+"summary": "",
+"symbols": [
+"SidebarSkeleton"
+]
+},
+{
+"path": "frontend/src/components/ChatHeader.jsx",
+"lang": "javascript",
+"lines": 38,
+"summary": "",
+"symbols": [
+"ChatHeader"
+],
+"imports": [
+"frontend/src/store/useAuthStore.js",
+"frontend/src/store/useChatStore.js"
+]
+},
+{
+"path": "frontend/src/components/NoChatSelected.jsx",
+"lang": "javascript",
+"lines": 30,
+"summary": "",
+"symbols": [
+"NoChatSelected"
+]
+},
+{
+"path": "frontend/src/components/skeletons/MessageSkeleton.jsx",
+"lang": "javascript",
+"lines": 29,
+"summary": "",
+"symbols": [
+"MessageSkeleton"
+]
+},
+{
+"path": "frontend/src/pages/HomePage.jsx",
+"lang": "javascript",
+"lines": 25,
+"summary": "",
+"symbols": [
+"HomePage"
+],
+"imports": [
+"frontend/src/store/useChatStore.js",
+"frontend/src/components/Sidebar.jsx",
+"frontend/src/components/NoChatSelected.jsx",
+"frontend/src/components/ChatContainer.jsx"
+]
+},
+{
+"path": "backend/src/models/message.model.js",
+"lang": "javascript",
+"lines": 28,
+"summary": "",
+"symbols": []
+},
+{
+"path": "backend/src/lib/utils.js",
+"lang": "javascript",
+"lines": 17,
+"summary": "",
+"symbols": [
+"generateToken"
+]
+},
+{
+"path": "backend/src/routes/auth.route.js",
+"lang": "javascript",
+"lines": 16,
+"summary": "",
+"symbols": [],
+"imports": [
+"backend/src/controllers/auth.controller.js",
+"backend/src/middleware/auth.middleware.js"
+]
+},
+{
+"path": "backend/src/routes/message.route.js",
+"lang": "javascript",
+"lines": 13,
+"summary": "",
+"symbols": [],
+"imports": [
+"backend/src/middleware/auth.middleware.js",
+"backend/src/controllers/message.controller.js"
+]
+},
+{
+"path": "frontend/src/lib/utils.js",
+"lang": "javascript",
+"lines": 8,
+"summary": "",
+"symbols": [
+"formatMessageTime"
+]
+},
+{
+"path": "backend/src/seeds/user.seed.js",
+"lang": "javascript",
+"lines": 116,
+"summary": "",
+"symbols": [
+"seedDatabase"
+],
+"imports": [
+"backend/src/lib/db.js",
+"backend/src/models/user.model.js"
+]
+},
+{
+"path": "frontend/eslint.config.js",
+"lang": "javascript",
+"lines": 37,
+"summary": "",
+"symbols": []
+},
+{
+"path": "frontend/tailwind.config.js",
+"lang": "javascript",
+"lines": 47,
+"summary": "@type {import('tailwindcss').Config}",
+"symbols": []
+},
+{
+"path": "frontend/README.md",
+"lang": "doc",
+"lines": 9,
+"summary": "React + Vite",
+"symbols": []
+},
+{
+"path": "frontend/vite.config.js",
+"lang": "javascript",
+"lines": 8,
+"summary": "https://vite.dev/config/",
+"symbols": []
+},
+{
+"path": "frontend/postcss.config.js",
+"lang": "javascript",
+"lines": 7,
+"summary": "",
+"symbols": []
+}
+]
+}

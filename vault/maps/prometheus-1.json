@@ -1,0 +1,39 @@
+{
+"file_count": 4,
+"raw_tokens": 1033,
+"files": [
+{
+"path": "src/index.ts",
+"lang": "typescript",
+"lines": 93,
+"summary": "",
+"symbols": [
+"Prometheusmiddleware",
+"Input"
+]
+},
+{
+"path": "tsconfig.json",
+"lang": "config",
+"lines": 49,
+"summary": "",
+"symbols": []
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 26,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/middleware.ts",
+"lang": "typescript",
+"lines": 8,
+"summary": "",
+"symbols": [
+"middleware"
+]
+}
+]
+}

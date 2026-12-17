@@ -10,7 +10,8 @@ last_commit: "2026-11-21"
 related: ["claudesign", "clip-pipeline-skill"]
 fingerprint: "b23471f2493b9142"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:41"
+indexed_at: "2026-12-17T23:16:15"
+tags: ["project", "type/ai-agent", "status/active", "stack/python", "stack/typescript", "topic/claude-chatgpt"]
 ---
 
 # cliffcut
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:41"
 > Finds the promos in a microdrama's scripts: the hook, the cliffhanger, and a clean cut.
 
 **Type:** AI, agents and RAG · **Status:** active · **Repo:** https://github.com/wenayy/cliffcut · **Last commit:** 2026-11-21
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - AI- agents and RAG]] · [[Tech - python]] · [[Tech - typescript]] · [[Topic - Claude - ChatGPT]] · code map: [[code/cliffcut|cliffcut code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

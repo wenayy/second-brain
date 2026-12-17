@@ -9,7 +9,8 @@ remote: "https://github.com/wenayy/MyToolbox"
 last_commit: "2026-11-07"
 fingerprint: "92b87ccb365ee0fc"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:42"
+indexed_at: "2026-12-17T23:16:17"
+tags: ["project", "type/macos-app", "status/active", "stack/swift", "topic/video-clips"]
 ---
 
 # MyToolbox
@@ -17,6 +18,10 @@ indexed_at: "2026-12-17T23:04:42"
 > 97 everyday tools in one native Mac app.
 
 **Type:** macOS and iOS apps · **Status:** active · **Repo:** https://github.com/wenayy/MyToolbox · **Last commit:** 2026-11-07
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - macOS and iOS apps]] · [[Tech - swift]] · [[Topic - video clips]] · code map: [[code/mytoolbox|mytoolbox code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

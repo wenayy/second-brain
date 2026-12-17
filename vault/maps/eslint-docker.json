@@ -1,0 +1,141 @@
+{
+"file_count": 18,
+"raw_tokens": 2584,
+"files": [
+{
+"path": "2-react-eslint/src/index.css",
+"lang": "css",
+"lines": 69,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2-react-eslint/src/App.tsx",
+"lang": "typescript",
+"lines": 36,
+"summary": "",
+"symbols": [
+"App"
+],
+"imports": [
+"2-react-eslint/src/App.css"
+]
+},
+{
+"path": "2-react-eslint/src/App.css",
+"lang": "css",
+"lines": 43,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2-react-eslint/index.html",
+"lang": "html",
+"lines": 14,
+"summary": "",
+"symbols": []
+},
+{
+"path": "express-eslint/src/index.ts",
+"lang": "typescript",
+"lines": 18,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2-react-eslint/src/main.tsx",
+"lang": "typescript",
+"lines": 11,
+"summary": "",
+"symbols": [],
+"imports": [
+"2-react-eslint/src/index.css",
+"2-react-eslint/src/App.tsx"
+]
+},
+{
+"path": "express-eslint/tsconfig.json",
+"lang": "config",
+"lines": 49,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2-react-eslint/package.json",
+"lang": "config",
+"lines": 36,
+"summary": "",
+"symbols": []
+},
+{
+"path": "express-eslint/package.json",
+"lang": "config",
+"lines": 27,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2-react-eslint/vite.config.ts",
+"lang": "typescript",
+"lines": 8,
+"summary": "https://vite.dev/config/",
+"symbols": []
+},
+{
+"path": "express-eslint/Dockerfile",
+"lang": "config",
+"lines": 15,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2-react-eslint/tsconfig.json",
+"lang": "config",
+"lines": 8,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2-react-eslint/README.md",
+"lang": "doc",
+"lines": 70,
+"summary": "React + TypeScript + Vite",
+"symbols": []
+},
+{
+"path": "2-react-eslint/eslint.config.js",
+"lang": "javascript",
+"lines": 26,
+"summary": "",
+"symbols": []
+},
+{
+"path": "express-eslint/eslint.config.js",
+"lang": "javascript",
+"lines": 8,
+"summary": "",
+"symbols": []
+},
+{
+"path": "express-eslint/eslint.config.ts",
+"lang": "typescript",
+"lines": 9,
+"summary": "",
+"symbols": []
+},
+{
+"path": "express-eslint/eslint.config.d.ts",
+"lang": "typescript",
+"lines": 3,
+"summary": "",
+"symbols": []
+},
+{
+"path": "2-react-eslint/src/vite-env.d.ts",
+"lang": "typescript",
+"lines": 2,
+"summary": "<reference types=\"vite/client\" />",
+"symbols": []
+}
+]
+}

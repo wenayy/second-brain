@@ -10,7 +10,8 @@ last_commit: "2026-11-16"
 related: ["pricelab"]
 fingerprint: "fac02ce0f58f1b82"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:44"
+indexed_at: "2026-12-17T23:16:18"
+tags: ["project", "type/data", "status/active", "stack/typescript", "topic/trading-and-markets"]
 ---
 
 # SIP Watch worker
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:44"
 > Free nightly mail for three SIPs.
 
 **Type:** Data, ML and finance · **Status:** active · **Repo:** https://github.com/wenayy/sip-watch · **Last commit:** 2026-11-16
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Data- ML and finance]] · [[Tech - typescript]] · [[Topic - trading and markets]] · code map: [[code/sip-watch|sip-watch code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

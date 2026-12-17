@@ -1,0 +1,27 @@
+{
+"file_count": 3,
+"raw_tokens": 835,
+"files": [
+{
+"path": "Readme.md",
+"lang": "doc",
+"lines": 35,
+"summary": "Minor Project — AI-Assisted Engineering Solutions",
+"symbols": []
+},
+{
+"path": "q5_alternative_energy.py",
+"lang": "python",
+"lines": 34,
+"summary": "Q5 runner: AI selection of an alternative energy source.",
+"symbols": []
+},
+{
+"path": "q4_heat_transfer_fluid.py",
+"lang": "python",
+"lines": 33,
+"summary": "Q4 runner: AI-assisted design of a heat-transfer fluid.",
+"symbols": []
+}
+]
+}

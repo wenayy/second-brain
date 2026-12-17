@@ -9,7 +9,8 @@ remote: "https://github.com/wenayy/mynotch"
 last_commit: "2026-12-18"
 fingerprint: "a4768b1e276fe81b"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:42"
+indexed_at: "2026-12-17T23:16:17"
+tags: ["project", "type/macos-app", "status/active", "stack/swift", "stack/objective-c", "topic/claude-chatgpt", "topic/mac-menu-bar-notch"]
 ---
 
 # mynotch
@@ -17,6 +18,10 @@ indexed_at: "2026-12-17T23:04:42"
 > Your MacBook notch, turned into a command center.
 
 **Type:** macOS and iOS apps · **Status:** active · **Repo:** https://github.com/wenayy/mynotch · **Last commit:** 2026-12-18
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - macOS and iOS apps]] · [[Tech - swift]] · [[Tech - objective-c]] · [[Topic - Claude - ChatGPT]] · [[Topic - Mac menu bar - notch]] · code map: [[code/mynotch|mynotch code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

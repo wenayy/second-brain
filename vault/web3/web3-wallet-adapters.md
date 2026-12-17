@@ -11,7 +11,8 @@ last_commit: "2025-08-01"
 related: ["dapp", "wallet-web"]
 fingerprint: "241e58c6ccc87fb0"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:45"
+indexed_at: "2026-12-17T23:16:19"
+tags: ["project", "type/web3", "status/paused", "stack/solana", "stack/react", "stack/javascript"]
 ---
 
 # web3-wallet-adapters
@@ -19,6 +20,10 @@ indexed_at: "2026-12-17T23:04:45"
 > web3-wallet-adapters (javascript, css, html project).
 
 **Type:** Web3 and blockchain · **Status:** paused · **Repo:** https://github.com/wenayy/web3-wallet-adapters · **Last commit:** 2025-08-01
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Web3 and blockchain]] · [[Tech - solana]] · [[Tech - react]] · [[Tech - javascript]] · code map: [[code/web3-wallet-adapters|web3-wallet-adapters code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

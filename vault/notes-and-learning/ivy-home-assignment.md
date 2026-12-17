@@ -10,7 +10,8 @@ remote: "https://github.com/wenayy/ivy_home_assignment"
 last_commit: "2026-09-12"
 fingerprint: "a9cfb01eddd6df6b"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:42"
+indexed_at: "2026-12-17T23:16:16"
+tags: ["project", "type/notes", "status/learning", "stack/next-js", "stack/react", "stack/tailwind", "stack/javascript", "topic/trading-and-markets"]
 ---
 
 # Ivy Lens
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:42"
 > Ivy Lens is a production-style Bangalore property browser built for the Ivy Homes internship challenge.
 
 **Type:** Notes, study and practice · **Status:** learning · **Repo:** https://github.com/wenayy/ivy_home_assignment · **Last commit:** 2026-09-12
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Notes- study and practice]] · [[Tech - next.js]] · [[Tech - react]] · [[Tech - tailwind]] · [[Tech - javascript]] · [[Topic - trading and markets]] · code map: [[code/ivy-home-assignment|ivy-home-assignment code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

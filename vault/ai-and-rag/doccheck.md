@@ -11,7 +11,8 @@ last_commit: "2026-10-30"
 related: ["subycontacts-prod", "subycrm"]
 fingerprint: "4b9e862d4b3da414"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:41"
+indexed_at: "2026-12-17T23:16:15"
+tags: ["project", "type/ai-agent", "status/active", "stack/next-js", "stack/react", "stack/tailwind", "stack/typescript", "stack/javascript", "topic/loans-and-credit"]
 ---
 
 # DocCheck
@@ -19,6 +20,10 @@ indexed_at: "2026-12-17T23:04:41"
 > AI pre-disbursal document verification for loan applications. Upload KYC and income documents.
 
 **Type:** AI, agents and RAG · **Status:** active · **Repo:** https://github.com/wenayy/doccheck · **Last commit:** 2026-10-30
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - AI- agents and RAG]] · [[Tech - next.js]] · [[Tech - react]] · [[Tech - tailwind]] · [[Tech - typescript]] · [[Tech - javascript]] · [[Topic - loans and credit]] · code map: [[code/doccheck|doccheck code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

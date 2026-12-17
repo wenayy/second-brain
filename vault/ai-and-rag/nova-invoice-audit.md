@@ -9,7 +9,8 @@ remote: "https://github.com/wenayy/nova-invoice-audit"
 last_commit: "2026-11-18"
 fingerprint: "0cb55af2847ea6c1"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:43"
+indexed_at: "2026-12-17T23:16:17"
+tags: ["project", "type/ai-agent", "status/active", "stack/python"]
 ---
 
 # Nova
@@ -17,6 +18,10 @@ indexed_at: "2026-12-17T23:04:43"
 > A multi-agent harness for accounts payable.
 
 **Type:** AI, agents and RAG · **Status:** active · **Repo:** https://github.com/wenayy/nova-invoice-audit · **Last commit:** 2026-11-18
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - AI- agents and RAG]] · [[Tech - python]] · code map: [[code/nova-invoice-audit|nova-invoice-audit code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

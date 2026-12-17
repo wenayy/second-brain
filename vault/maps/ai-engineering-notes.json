@@ -1,0 +1,383 @@
+{
+"file_count": 45,
+"raw_tokens": 83360,
+"files": [
+{
+"path": "tools/video/src/index.ts",
+"lang": "typescript",
+"lines": 4,
+"summary": "",
+"symbols": [],
+"imports": [
+"tools/video/src/Root.tsx"
+]
+},
+{
+"path": "tools/video/package.json",
+"lang": "config",
+"lines": 19,
+"summary": "",
+"symbols": []
+},
+{
+"path": "tools/video/src/Story.tsx",
+"lang": "typescript",
+"lines": 362,
+"summary": "---------- locked style system (explainer-video skill: one type scale, one colour grammar, one easing) ----------",
+"symbols": [
+"col",
+"useEnter",
+"geom",
+"at",
+"side",
+"Word",
+"Scene",
+"StoryProps",
+"Actor"
+],
+"imports": [
+"tools/video/src/icons.tsx"
+]
+},
+{
+"path": "tools/video/prod_specs.py",
+"lang": "python",
+"lines": 267,
+"summary": "Explainer videos for Ed Donner's AI in Production course (production / cyber / alex repos).",
+"symbols": []
+},
+{
+"path": "tools/video/story_specs.py",
+"lang": "python",
+"lines": 219,
+"summary": "Scripts + storyboards. Skill rules: one core idea, one analogy ridden through the whole video,",
+"symbols": []
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 49,
+"summary": "AI Engineering Notes",
+"symbols": []
+},
+{
+"path": "tools/video/src/icons.tsx",
+"lang": "typescript",
+"lines": 75,
+"summary": "Simple flat line icons in a 100x100 box. Colour = meaning (set by the caller).",
+"symbols": [
+"S",
+"F",
+"P"
+]
+},
+{
+"path": "tools/gifs/prod_gifs.py",
+"lang": "python",
+"lines": 311,
+"summary": "",
+"symbols": [
+"want"
+]
+},
+{
+"path": "tools/video/src/Root.tsx",
+"lang": "typescript",
+"lines": 19,
+"summary": "",
+"symbols": [],
+"imports": [
+"tools/video/src/Story.tsx"
+]
+},
+{
+"path": "ai-in-production/week-4.md",
+"lang": "doc",
+"lines": 153,
+"summary": "Week 4 · Alex part 2: Aurora → agent orchestra → frontend → enterprise grade",
+"symbols": []
+},
+{
+"path": "ai-in-production/week-2.md",
+"lang": "doc",
+"lines": 154,
+"summary": "Week 2 · The Digital Twin: serverless AWS → Bedrock → Terraform → CI/CD",
+"symbols": []
+},
+{
+"path": "ai-in-production/week-3.md",
+"lang": "doc",
+"lines": 154,
+"summary": "Week 3 · Multi-cloud (Azure + GCP) → Alex part 1: SageMaker, S3 Vectors, Researcher",
+"symbols": []
+},
+{
+"path": "ai-in-production/iam-deep-dive.md",
+"lang": "doc",
+"lines": 166,
+"summary": "⭐ Deep dive · AWS IAM (Identity and Access Management)",
+"symbols": []
+},
+{
+"path": "ai-in-production/week-1.md",
+"lang": "doc",
+"lines": 178,
+"summary": "Week 1 · Ship a SaaS: Vercel → Clerk → MediNotes → one container on AWS Lambda",
+"symbols": []
+},
+{
+"path": "ai-in-production/terraform-deep-dive.md",
+"lang": "doc",
+"lines": 156,
+"summary": "⭐ Deep dive · Terraform (Infrastructure as Code)",
+"symbols": []
+},
+{
+"path": "tools/video/story_build.py",
+"lang": "python",
+"lines": 193,
+"summary": "Explainer-video pipeline (iart-ai explainer-video skill):",
+"symbols": [
+"tts",
+"trim",
+"sentences",
+"norm",
+"build",
+"at_frame",
+"ts"
+]
+},
+{
+"path": "tools/gifs/svgmovie.py",
+"lang": "python",
+"lines": 184,
+"summary": "Animated SVG output for anim.Scene (SMIL). Same API as Movie: hold / move / move_many / save.",
+"symbols": [
+"rgb",
+"esc",
+"hold",
+"move",
+"move_many",
+"save",
+"SvgMovie"
+]
+},
+{
+"path": "tools/gifs/svg_gif2.py",
+"lang": "python",
+"lines": 122,
+"summary": "",
+"symbols": [
+"vis",
+"lab"
+]
+},
+{
+"path": "tools/gifs/anim.py",
+"lang": "python",
+"lines": 188,
+"summary": "Tiny diagram + GIF engine: named boxes, arrows, a moving token, captions.",
+"symbols": [
+"font",
+"box",
+"edge",
+"path",
+"find_edge",
+"render",
+"hold",
+"move",
+"move_many",
+"save",
+"Scene",
+"Movie"
+]
+},
+{
+"path": "tools/gifs/gif2.py",
+"lang": "python",
+"lines": 115,
+"summary": "",
+"symbols": [
+"mem_frame",
+"lab"
+]
+},
+{
+"path": "agentic-ai/week-2.md",
+"lang": "doc",
+"lines": 133,
+"summary": "Week 2 · OpenAI Agents SDK — Agent, Runner, tools, handoffs, guardrails, Deep Research",
+"symbols": []
+},
+{
+"path": "agentic-ai/week-1.md",
+"lang": "doc",
+"lines": 140,
+"summary": "Week 1 · Foundations — LLM APIs, tools and the hand-built agent loop",
+"symbols": []
+},
+{
+"path": "tools/gifs/svg_gif4.py",
+"lang": "python",
+"lines": 88,
+"summary": "",
+"symbols": []
+},
+{
+"path": "tools/gifs/gif4.py",
+"lang": "python",
+"lines": 87,
+"summary": "",
+"symbols": []
+},
+{
+"path": "tools/gifs/svg_gif3.py",
+"lang": "python",
+"lines": 86,
+"summary": "",
+"symbols": []
+},
+{
+"path": "tools/gifs/gif3.py",
+"lang": "python",
+"lines": 86,
+"summary": "",
+"symbols": []
+},
+{
+"path": "ai-in-production/linux.md",
+"lang": "doc",
+"lines": 141,
+"summary": "🐧 Linux & the command line: remembering notes",
+"symbols": []
+},
+{
+"path": "ai-in-production/dictionary.md",
+"lang": "doc",
+"lines": 70,
+"summary": "📖 Production dictionary: English root → picture → meaning",
+"symbols": []
+},
+{
+"path": "agentic-ai/week-4.md",
+"lang": "doc",
+"lines": 121,
+"summary": "Week 4 · LangChain & LangGraph — 4 layers, graphs, create_agent, Deep Agents, Sidekick",
+"symbols": []
+},
+{
+"path": "agentic-ai/week-3.md",
+"lang": "doc",
+"lines": 134,
+"summary": "Week 3 · CrewAI — agents, tasks, crews (YAML + crew.py)",
+"symbols": []
+},
+{
+"path": "agentic-ai/week-6.md",
+"lang": "doc",
+"lines": 102,
+"summary": "Week 6 · MCP — using servers, building your own, context engineering, Autonomous Traders",
+"symbols": []
+},
+{
+"path": "ai-in-production/interview-questions.md",
+"lang": "doc",
+"lines": 68,
+"summary": "🎤 Production interview questions (answer from the course)",
+"symbols": []
+},
+{
+"path": "agentic-ai/cheat-sheet.md",
+"lang": "doc",
+"lines": 115,
+"summary": "⭐ Syntax cheat-sheet — Agentic AI",
+"symbols": []
+},
+{
+"path": "agentic-ai/week-5.md",
+"lang": "doc",
+"lines": 74,
+"summary": "Week 5 · Agent Frameworks — ADK, A2A, Strands, Pydantic AI, MAF, Agno, Mastra + the Agent Loop",
+"symbols": []
+},
+{
+"path": "ai-in-production/finale.md",
+"lang": "doc",
+"lines": 100,
+"summary": "Finale · Amazon Bedrock AgentCore + Strands Agents",
+"symbols": []
+},
+{
+"path": "ai-in-production/README.md",
+"lang": "doc",
+"lines": 58,
+"summary": "AI in Production (Ed Donner) — study notes",
+"symbols": []
+},
+{
+"path": "tools/gifs/coursemap.py",
+"lang": "python",
+"lines": 57,
+"summary": "Course map, built with the diagram-animation skill's rules: nodes -> edges -> labels, flowing connectors, reduced-motion fallback",
+"symbols": [
+"c"
+]
+},
+{
+"path": "ai-in-production/cheat-sheet.md",
+"lang": "doc",
+"lines": 88,
+"summary": "⚡ AI in Production · command cheat sheet",
+"symbols": []
+},
+{
+"path": "ai-in-production/changes-since-videos.md",
+"lang": "doc",
+"lines": 21,
+"summary": "🔄 Changes since the videos (read before you follow a lecture)",
+"symbols": []
+},
+{
+"path": "tools/gifs/gif1.py",
+"lang": "python",
+"lines": 25,
+"summary": "",
+"symbols": []
+},
+{
+"path": "agentic-ai/build-your-own.md",
+"lang": "doc",
+"lines": 45,
+"summary": "🛠️ Build your own agent — a playbook from the course's lessons",
+"symbols": []
+},
+{
+"path": "tools/gifs/svg_gif1.py",
+"lang": "python",
+"lines": 26,
+"summary": "",
+"symbols": []
+},
+{
+"path": "tools/README.md",
+"lang": "doc",
+"lines": 26,
+"summary": "Tooling",
+"symbols": []
+},
+{
+"path": "agentic-ai/README.md",
+"lang": "doc",
+"lines": 17,
+"summary": "Agentic AI Engineering — Course Notes",
+"symbols": []
+},
+{
+"path": "tools/video/check_specs.py",
+"lang": "python",
+"lines": 15,
+"summary": "",
+"symbols": []
+}
+]
+}

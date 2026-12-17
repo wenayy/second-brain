@@ -1,0 +1,278 @@
+{
+"file_count": 19,
+"raw_tokens": 49689,
+"files": [
+{
+"path": "Sources/InterviewCopilot/main.swift",
+"lang": "swift",
+"lines": 501,
+"summary": "MARK: - Hidden overlay panel",
+"symbols": [
+"OverlayPanel",
+"AppDelegate",
+"sendEvent",
+"becomeKey",
+"enableCursorRects",
+"resetCursorRects",
+"invalidateCursorRects",
+"zoom",
+"toggleFullScreen",
+"setFrame",
+"keepingLockedSize",
+"applicationDidFinishLaunching",
+"moveOverlay",
+"resizeOverlay"
+]
+},
+{
+"path": "Package.swift",
+"lang": "swift",
+"lines": 16,
+"summary": "",
+"symbols": []
+},
+{
+"path": "Sources/InterviewCopilot/AIProvider.swift",
+"lang": "swift",
+"lines": 931,
+"summary": "A single turn of the interview transcript that we send to the model.",
+"symbols": [
+"TranscriptSegment",
+"Speaker",
+"SessionMemory",
+"Event",
+"Kind",
+"AnswerStyle",
+"CaptureKind",
+"AIProvider",
+"CopilotPrompt",
+"AnthropicProvider",
+"OpenAIProvider",
+"OpenAICompatibleProvider",
+"DeepSeekProvider",
+"GeminiProvider"
+]
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 345,
+"summary": "Interview Copilot for macOS",
+"symbols": []
+},
+{
+"path": "Sources/InterviewCopilot/CopilotViewModel.swift",
+"lang": "swift",
+"lines": 730,
+"summary": "",
+"symbols": [
+"CopilotViewModel",
+"makeEngines",
+"make",
+"toggle",
+"setMic",
+"rebuildProvider",
+"makeProvider",
+"setProvider",
+"setScreenChoice",
+"hasKey",
+"modelName",
+"start",
+"isScreenPermissionError",
+"openScreenRecordingSettings"
+]
+},
+{
+"path": "build_app.sh",
+"lang": "shell",
+"lines": 108,
+"summary": "Build InterviewCopilot and wrap it in a proper .app bundle so macOS will",
+"symbols": []
+},
+{
+"path": "INSTALL.md",
+"lang": "doc",
+"lines": 57,
+"summary": "Installing Interview Copilot",
+"symbols": []
+},
+{
+"path": "package.sh",
+"lang": "shell",
+"lines": 22,
+"summary": "Build a universal (Apple Silicon + Intel) finder.app and zip it for",
+"symbols": []
+},
+{
+"path": "Sources/InterviewCopilot/ContentView.swift",
+"lang": "swift",
+"lines": 506,
+"summary": "",
+"symbols": [
+"ContentView",
+"content",
+"header",
+"rowLabel",
+"actionButton",
+"contextEditor",
+"line"
+]
+},
+{
+"path": "Sources/InterviewCopilot/AppSettings.swift",
+"lang": "swift",
+"lines": 356,
+"summary": "Persisted user settings (provider choice, API keys, model). Stored in",
+"symbols": [
+"AppSettings",
+"ProviderKind",
+"ScreenProvider",
+"TranscriptionEngine",
+"SettingsView",
+"key",
+"model",
+"field"
+]
+},
+{
+"path": "Sources/InterviewCopilot/DeepgramEngine.swift",
+"lang": "swift",
+"lines": 229,
+"summary": "Streaming speech-to-text via Deepgram's realtime WebSocket API. Much more",
+"symbols": [
+"DeepgramEngine",
+"start",
+"openConnection",
+"receive",
+"scheduleReconnect",
+"startKeepAlive",
+"stopKeepAlive",
+"handle",
+"append",
+"stop"
+]
+},
+{
+"path": "Sources/InterviewCopilot/ScrollCapture.swift",
+"lang": "swift",
+"lines": 210,
+"summary": "Scrolling screenshot: drag out a region, then scroll it yourself while we",
+"symbols": [
+"ScreenRegion",
+"RegionPicker",
+"KeyableWindow",
+"RegionSelectView",
+"ScrollCaptureSession",
+"pick",
+"finish",
+"draw",
+"mouseDown",
+"mouseDragged",
+"mouseUp",
+"rightMouseDown",
+"keyDown",
+"start"
+]
+},
+{
+"path": "Sources/InterviewCopilot/HotKeys.swift",
+"lang": "swift",
+"lines": 147,
+"summary": "System-wide hotkeys via Carbon's RegisterEventHotKey. Unlike NSEvent global",
+"symbols": [
+"HotKeyCenter",
+"Shortcut",
+"Shortcuts",
+"register",
+"repeatTick",
+"stopRepeat",
+"installHandlerIfNeeded",
+"fourCharCode"
+]
+},
+{
+"path": "Sources/InterviewCopilot/AudioCapture.swift",
+"lang": "swift",
+"lines": 165,
+"summary": "",
+"symbols": [
+"AudioCapture",
+"Once",
+"startSystemAudio",
+"stopSystemAudio",
+"startMic",
+"stopMic",
+"convert",
+"stream",
+"converterForSystem",
+"pcmBuffer"
+]
+},
+{
+"path": "Sources/InterviewCopilot/AnswerView.swift",
+"lang": "swift",
+"lines": 138,
+"summary": "Renders an answer for a quick glance instead of showing raw markdown:",
+"symbols": [
+"AnswerView",
+"AnswerBlock",
+"view",
+"inline",
+"parse",
+"flush"
+]
+},
+{
+"path": "Sources/InterviewCopilot/ScreenGrabber.swift",
+"lang": "swift",
+"lines": 104,
+"summary": "Captures a single still frame of the main display as PNG data, for the",
+"symbols": [
+"ScreenGrabber",
+"RegionShot",
+"capturePNG",
+"captureRegion",
+"fingerprint",
+"difference",
+"png"
+]
+},
+{
+"path": "Sources/InterviewCopilot/Transcriber.swift",
+"lang": "swift",
+"lines": 105,
+"summary": "A streaming speech-to-text engine. We run two instances (interviewer + you),",
+"symbols": [
+"SpeechEngine",
+"Transcriber",
+"start",
+"append",
+"stop",
+"requestAuthorization",
+"restartAfterFinal"
+]
+},
+{
+"path": "Sources/InterviewCopilot/ScreenOCR.swift",
+"lang": "swift",
+"lines": 56,
+"summary": "On-device text recognition (Apple Vision) for captured screens. Free and",
+"symbols": [
+"ScreenOCR",
+"text",
+"recognize"
+]
+},
+{
+"path": "Sources/InterviewCopilot/SessionStore.swift",
+"lang": "swift",
+"lines": 29,
+"summary": "Saves the current session's memory to",
+"symbols": [
+"SessionStore",
+"load",
+"save"
+]
+}
+]
+}

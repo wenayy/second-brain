@@ -11,7 +11,8 @@ last_commit: "2026-11-19"
 related: ["agora-trading-floor", "clipgenerator", "meridian-research"]
 fingerprint: "35b84b888dea22f6"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:44"
+indexed_at: "2026-12-17T23:16:19"
+tags: ["project", "type/ai-agent", "status/active", "stack/numpy", "stack/scikit-learn", "stack/pydantic", "stack/openai", "stack/fastapi", "stack/python"]
 ---
 
 # Verity
@@ -19,6 +20,10 @@ indexed_at: "2026-12-17T23:04:44"
 > Verity: a self-verifying agentic RAG engine with hybrid retrieval, corrective retrieval loop and an evaluation harness.
 
 **Type:** AI, agents and RAG · **Status:** active · **Repo:** https://github.com/wenayy/verity-rag · **Last commit:** 2026-11-19
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - AI- agents and RAG]] · [[Tech - numpy]] · [[Tech - scikit-learn]] · [[Tech - pydantic]] · [[Tech - openai]] · [[Tech - fastapi]] · [[Tech - python]] · code map: [[code/verity-rag|verity-rag code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

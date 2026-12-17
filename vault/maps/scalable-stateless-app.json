@@ -1,0 +1,27 @@
+{
+"file_count": 3,
+"raw_tokens": 342,
+"files": [
+{
+"path": "tsconfig.json",
+"lang": "config",
+"lines": 45,
+"summary": "",
+"symbols": []
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 14,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/index.ts",
+"lang": "typescript",
+"lines": 1,
+"summary": "",
+"symbols": []
+}
+]
+}

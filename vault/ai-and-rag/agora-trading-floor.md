@@ -11,7 +11,8 @@ last_commit: "2026-11-19"
 related: ["clipgenerator", "groupmeal", "meridian-research", "swiggy-broke-student", "verity-rag"]
 fingerprint: "3b86fb9f150d7255"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:40"
+indexed_at: "2026-12-17T23:16:14"
+tags: ["project", "type/ai-agent", "status/active", "stack/pydantic", "stack/openai", "stack/fastapi", "stack/python", "stack/typescript", "topic/mcp", "topic/trading-and-markets"]
 ---
 
 # Agora
@@ -19,6 +20,10 @@ indexed_at: "2026-12-17T23:04:40"
 > Agora: an autonomous paper-trading floor where LLM trader agents operate through MCP servers, with hard risk limits, a market simulator and a backtest harness.
 
 **Type:** AI, agents and RAG · **Status:** active · **Repo:** https://github.com/wenayy/agora-trading-floor · **Last commit:** 2026-11-19
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - AI- agents and RAG]] · [[Tech - pydantic]] · [[Tech - openai]] · [[Tech - fastapi]] · [[Tech - python]] · [[Tech - typescript]] · [[Topic - MCP]] · [[Topic - trading and markets]] · code map: [[code/agora-trading-floor|agora-trading-floor code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

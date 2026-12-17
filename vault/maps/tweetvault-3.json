@@ -1,0 +1,121 @@
+{
+"file_count": 11,
+"raw_tokens": 13335,
+"files": [
+{
+"path": "background.js",
+"lang": "javascript",
+"lines": 118,
+"summary": "TweetVault Background — intercepts Twitter's own API responses",
+"symbols": [
+"handleWebRequest",
+"getTweets",
+"sortTweets"
+]
+},
+{
+"path": "popup/popup.html",
+"lang": "html",
+"lines": 140,
+"summary": "",
+"symbols": []
+},
+{
+"path": "popup/popup.js",
+"lang": "javascript",
+"lines": 135,
+"summary": "TweetVault Popup v3 — shows captured tweet count, launches results tab",
+"symbols": [
+"populateYears",
+"getSort",
+"restoreState",
+"autoDetect",
+"checkCaptureStatus",
+"launch",
+"setStatus",
+"debounce",
+"$"
+]
+},
+{
+"path": "content/content.js",
+"lang": "javascript",
+"lines": 96,
+"summary": "TweetVault Content Script",
+"symbols": [
+"showCaptureIndicator"
+]
+},
+{
+"path": "manifest.json",
+"lang": "config",
+"lines": 53,
+"summary": "",
+"symbols": []
+},
+{
+"path": "content/content.css",
+"lang": "css",
+"lines": 5,
+"summary": "TweetVault Content Styles",
+"symbols": []
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 81,
+"summary": "📼 TweetVault — Twitter Time Machine Extension",
+"symbols": []
+},
+{
+"path": "results/results.css",
+"lang": "css",
+"lines": 342,
+"summary": ", *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }",
+"symbols": []
+},
+{
+"path": "results/results.js",
+"lang": "javascript",
+"lines": 270,
+"summary": "TweetVault Results Page v3 — shows real intercepted tweets",
+"symbols": [
+"setupSidebarControls",
+"populateYears",
+"applyParamsToControls",
+"loadTweets",
+"sortTweets",
+"applyFilter",
+"renderTweets",
+"renderMore",
+"makeTweetCard",
+"updateSidebarStats",
+"updateTitle",
+"showLiveCaptureBadge",
+"clearData",
+"showState"
+]
+},
+{
+"path": "content/interceptor.js",
+"lang": "javascript",
+"lines": 163,
+"summary": "TweetVault Interceptor — runs in PAGE context (not isolated content script world)",
+"symbols": [
+"isTargetUrl",
+"HookedXHR",
+"processTweetData",
+"extractUsernameFromData",
+"parseTweetObject",
+"walkObject"
+]
+},
+{
+"path": "results/results.html",
+"lang": "html",
+"lines": 121,
+"summary": "",
+"symbols": []
+}
+]
+}

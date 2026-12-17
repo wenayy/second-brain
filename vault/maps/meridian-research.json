@@ -1,0 +1,448 @@
+{
+"file_count": 30,
+"raw_tokens": 30271,
+"files": [
+{
+"path": "src/meridian/api/server.py",
+"lang": "python",
+"lines": 118,
+"summary": "FastAPI service with a live research console.",
+"symbols": [
+"create_app",
+"lifespan",
+"health",
+"research",
+"emit",
+"worker",
+"stream",
+"report_md",
+"report_html",
+"trace",
+"index",
+"ResearchRequest"
+],
+"imports": [
+"src/meridian/config.py",
+"src/meridian/orchestrator.py",
+"src/meridian/report.py",
+"src/meridian/tracing.py",
+"src/meridian/llm.py"
+]
+},
+{
+"path": "src/meridian/orchestrator.py",
+"lang": "python",
+"lines": 307,
+"summary": "The research orchestrator: a planner/worker/editor multi-agent pipeline.",
+"symbols": [
+"exceeded",
+"pmap",
+"register",
+"add_evidence",
+"research_sub_question",
+"read",
+"run",
+"finalize",
+"renum",
+"build_orchestrator",
+"Blocked",
+"Budget",
+"ResearchRun",
+"Researcher"
+],
+"imports": [
+"src/meridian/agents/__init__.py",
+"src/meridian/config.py",
+"src/meridian/credibility.py",
+"src/meridian/llm.py",
+"src/meridian/models.py",
+"src/meridian/tools/fetch.py",
+"src/meridian/tools/search.py",
+"src/meridian/tracing.py",
+"src/meridian/tools/cache.py"
+]
+},
+{
+"path": "src/meridian/llm.py",
+"lang": "python",
+"lines": 160,
+"summary": "Provider-agnostic LLM client.",
+"symbols": [
+"complete",
+"stream",
+"structured",
+"default_fake_handler",
+"LLM",
+"OpenAICompatLLM",
+"FakeLLM"
+],
+"imports": [
+"src/meridian/tracing.py",
+"src/meridian/fakes.py"
+]
+},
+{
+"path": "src/meridian/cli.py",
+"lang": "python",
+"lines": 113,
+"summary": "Command line: ``meridian research | bench | serve``.",
+"symbols": [
+"cmd_research",
+"cmd_bench",
+"cmd_serve"
+],
+"imports": [
+"src/meridian/config.py",
+"src/meridian/orchestrator.py",
+"src/meridian/report.py",
+"src/meridian/llm.py",
+"src/meridian/eval/bench.py"
+]
+},
+{
+"path": "src/meridian/tracing.py",
+"lang": "python",
+"lines": 134,
+"summary": "Tiny, dependency-free tracing: nested spans with timings, token usage and cost.",
+"symbols": [
+"set",
+"to_dict",
+"add",
+"get",
+"recent",
+"trace",
+"span",
+"record_usage",
+"current_trace",
+"Span",
+"Usage",
+"Trace",
+"TraceStore"
+]
+},
+{
+"path": "src/meridian/models.py",
+"lang": "python",
+"lines": 111,
+"summary": "Typed contracts passed between agents. Every LLM output is validated against one of these.",
+"symbols": [
+"markdown",
+"SubQuestion",
+"ResearchPlan",
+"GuardrailVerdict",
+"Source",
+"ExtractedClaim",
+"Extraction",
+"Evidence",
+"Conflict",
+"Review",
+"OutlineSection",
+"Outline",
+"SectionDraft",
+"Summary"
+],
+"imports": [
+"src/meridian/report.py"
+]
+},
+{
+"path": "src/meridian/config.py",
+"lang": "python",
+"lines": 45,
+"summary": "Configuration from environment variables (prefix ``MERIDIAN_``) or a .env file.",
+"symbols": [
+"get_settings",
+"Settings"
+]
+},
+{
+"path": "pyproject.toml",
+"lang": "config",
+"lines": 47,
+"summary": "",
+"symbols": []
+},
+{
+"path": "Dockerfile",
+"lang": "config",
+"lines": 13,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/meridian/report.py",
+"lang": "python",
+"lines": 96,
+"summary": "Render a Report to Markdown or standalone HTML.",
+"symbols": [
+"render_markdown",
+"markdown_to_html",
+"render_html"
+],
+"imports": [
+"src/meridian/models.py"
+]
+},
+{
+"path": "src/meridian/tools/cache.py",
+"lang": "python",
+"lines": 42,
+"summary": "A tiny SQLite key-value cache with TTL, shared by search and fetch tools.",
+"symbols": [
+"key",
+"get",
+"set",
+"Cache"
+]
+},
+{
+"path": "src/meridian/tools/search.py",
+"lang": "python",
+"lines": 184,
+"summary": "Pluggable web search.",
+"symbols": [
+"search",
+"page",
+"make_search",
+"SearchResult",
+"SearchProvider",
+"TavilySearch",
+"BraveSearch",
+"SerperSearch",
+"DuckDuckGoSearch",
+"LocalCorpus",
+"CachedSearch"
+],
+"imports": [
+"src/meridian/tracing.py",
+"src/meridian/tools/cache.py"
+]
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 140,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/meridian/fakes.py",
+"lang": "python",
+"lines": 87,
+"summary": "A deterministic, rule-based model that plays every agent role.",
+"symbols": [
+"scripted_handler"
+]
+},
+{
+"path": "src/meridian/api/static/index.html",
+"lang": "html",
+"lines": 115,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/meridian/eval/bench.py",
+"lang": "python",
+"lines": 76,
+"summary": "Benchmark harness for research quality on the offline synthetic web.",
+"symbols": [
+"contains",
+"score",
+"run_benchmark",
+"markdown_table"
+],
+"imports": [
+"src/meridian/models.py",
+"src/meridian/orchestrator.py"
+]
+},
+{
+"path": "src/meridian/credibility.py",
+"lang": "python",
+"lines": 72,
+"summary": "Source credibility scoring and near-duplicate detection.",
+"symbols": [
+"domain_of",
+"score_source",
+"shingles",
+"jaccard",
+"is_near_duplicate"
+]
+},
+{
+"path": "src/meridian/tools/fetch.py",
+"lang": "python",
+"lines": 77,
+"summary": "Fetch a URL and extract the readable main text (boilerplate stripped), with caching.",
+"symbols": [
+"extract_text",
+"fetch",
+"Fetcher"
+],
+"imports": [
+"src/meridian/tracing.py",
+"src/meridian/tools/cache.py",
+"src/meridian/tools/search.py"
+]
+},
+{
+"path": "src/meridian/agents/__init__.py",
+"lang": "python",
+"lines": 1,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/meridian/agents/roles.py",
+"lang": "python",
+"lines": 198,
+"summary": "The agent roles. Each is a small function around one structured LLM call, so it can be tested",
+"symbols": [
+"check_input",
+"plan",
+"quote_in_text",
+"extract",
+"format_evidence",
+"review",
+"outline",
+"write_section",
+"summarize",
+"verify_section"
+],
+"imports": [
+"src/meridian/__init__.py",
+"src/meridian/llm.py",
+"src/meridian/models.py",
+"src/meridian/tracing.py"
+]
+},
+{
+"path": "src/meridian/__init__.py",
+"lang": "python",
+"lines": 1,
+"summary": "",
+"symbols": []
+},
+{
+"path": "scripts/build_benchmark.py",
+"lang": "python",
+"lines": 147,
+"summary": "Generate the offline benchmark: a small *synthetic web* about a FICTIONAL grid-scale sodium-ion",
+"symbols": []
+},
+{
+"path": "src/meridian/prompts.py",
+"lang": "python",
+"lines": 56,
+"summary": "Prompts for every agent role. The TASK tag at the top of each system prompt identifies the role",
+"symbols": []
+},
+{
+"path": "src/meridian/api/__init__.py",
+"lang": "python",
+"lines": 1,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/meridian/eval/__init__.py",
+"lang": "python",
+"lines": 1,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/meridian/tools/__init__.py",
+"lang": "python",
+"lines": 1,
+"summary": "",
+"symbols": []
+},
+{
+"path": "tests/conftest.py",
+"lang": "python",
+"lines": 24,
+"summary": "",
+"symbols": [
+"settings",
+"make_orch"
+],
+"imports": [
+"src/meridian/config.py",
+"src/meridian/llm.py",
+"src/meridian/orchestrator.py"
+]
+},
+{
+"path": "tests/test_pipeline.py",
+"lang": "python",
+"lines": 159,
+"summary": "",
+"symbols": [
+"test_end_to_end_report_is_cited_and_renumbered",
+"test_most_credible_sources_are_read_first",
+"test_syndicated_copy_is_flagged_as_near_duplicate",
+"test_review_gaps_trigger_a_second_round_on_gaps_only",
+"handler",
+"test_conflicts_are_reported_with_renumbered_sources",
+"test_budget_stop_still_produces_a_report",
+"test_guardrail_regex_blocks_without_llm_call",
+"test_guardrail_llm_layer",
+"test_citation_audit_removes_unsupported_and_bogus_citations",
+"test_benchmark_scoring_ignores_traps_inside_disagreement_section",
+"test_html_render_has_footnote_links",
+"client",
+"test_api_streams_events_and_serves_report"
+],
+"imports": [
+"src/meridian/agents/__init__.py",
+"src/meridian/api/server.py",
+"src/meridian/eval/bench.py",
+"src/meridian/fakes.py",
+"src/meridian/llm.py",
+"src/meridian/models.py",
+"src/meridian/orchestrator.py",
+"src/meridian/report.py"
+]
+},
+{
+"path": "tests/test_tools.py",
+"lang": "python",
+"lines": 84,
+"summary": "",
+"symbols": [
+"test_credibility_ordering_and_reasons",
+"test_near_duplicate_detection",
+"test_extract_text_strips_boilerplate",
+"test_quote_verification_catches_fabrication",
+"test_cache_and_cached_search",
+"test_local_corpus_ranks_relevant_page_first",
+"test_pmap_preserves_order_and_trace_context",
+"work"
+],
+"imports": [
+"src/meridian/agents/roles.py",
+"src/meridian/credibility.py",
+"src/meridian/orchestrator.py",
+"src/meridian/tools/cache.py",
+"src/meridian/tools/fetch.py",
+"src/meridian/tools/search.py",
+"src/meridian/tracing.py"
+]
+},
+{
+"path": "tests/test_api.py",
+"lang": "python",
+"lines": 13,
+"summary": "",
+"symbols": [
+"test_demo_mode_runs_offline_with_local_search"
+],
+"imports": [
+"src/meridian/api/server.py",
+"src/meridian/config.py"
+]
+}
+]
+}

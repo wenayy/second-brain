@@ -10,7 +10,8 @@ remote: "https://github.com/wenayy/docker-compose"
 last_commit: "2025-08-26"
 fingerprint: "929fc26b05884005"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:41"
+indexed_at: "2026-12-17T23:16:15"
+tags: ["project", "type/backend", "status/paused", "stack/prisma", "stack/express", "stack/sql", "stack/typescript"]
 ---
 
 # docker-compose
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:41"
 > docker-compose (sql, typescript project).
 
 **Type:** Backend, infra and DevOps · **Status:** paused · **Repo:** https://github.com/wenayy/docker-compose · **Last commit:** 2025-08-26
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Backend- infra and DevOps]] · [[Tech - prisma]] · [[Tech - express]] · [[Tech - sql]] · [[Tech - typescript]] · code map: [[code/docker-compose|docker-compose code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

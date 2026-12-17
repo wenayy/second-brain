@@ -1,0 +1,758 @@
+{
+"file_count": 41,
+"raw_tokens": 141825,
+"files": [
+{
+"path": "Package.swift",
+"lang": "swift",
+"lines": 24,
+"summary": "",
+"symbols": []
+},
+{
+"path": "Sources/MyNotch/App/main.swift",
+"lang": "swift",
+"lines": 8,
+"summary": "",
+"symbols": []
+},
+{
+"path": "Sources/MyNotch/Tools/ShelfClipboardViews.swift",
+"lang": "swift",
+"lines": 623,
+"summary": "MARK: - Shelf",
+"symbols": [
+"ShelfView",
+"ShelfTile",
+"Paster",
+"ClipboardView",
+"Filter",
+"ClipTile",
+"ClipRow",
+"Color",
+"PhoneDropPanel",
+"paste",
+"tap",
+"toggle",
+"preview",
+"previewItem"
+]
+},
+{
+"path": "Sources/MyNotch/Services/PhoneDrop.swift",
+"lang": "swift",
+"lines": 533,
+"summary": "Drop from iPhone: a tiny HTTP server on the local network. The phone scans a QR code, opens",
+"symbols": [
+"PhoneDrop",
+"Outgoing",
+"Client",
+"PhonePage",
+"start",
+"listen",
+"stop",
+"localHostName",
+"lanIPv4",
+"qrImage",
+"accept",
+"send",
+"unsend",
+"clearOutbox"
+]
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 132,
+"summary": "",
+"symbols": []
+},
+{
+"path": "Sources/MyNotch/Settings/SettingsViews.swift",
+"lang": "swift",
+"lines": 511,
+"summary": "",
+"symbols": [
+"SettingsRootView",
+"Section",
+"GeneralSettings",
+"AppearanceSettings",
+"ToolsSettings",
+"LiveSettings",
+"AISettings",
+"AppsSettings",
+"ClipboardSettings",
+"TimersWeatherSettings",
+"AutomationSettings",
+"AboutSettings",
+"ShortcutRecorder",
+"start"
+]
+},
+{
+"path": "Sources/MyNotch/Views/NotchViews.swift",
+"lang": "swift",
+"lines": 583,
+"summary": "",
+"symbols": [
+"NotchRootView",
+"NotchBody",
+"NotchBackground",
+"ClosedNotchView",
+"LeftWing",
+"RightWing",
+"TickerView",
+"PeekView",
+"OpenNotchView",
+"HeaderBar",
+"ToolContainer",
+"DropZones",
+"ZoneDrop",
+"TabButton"
+]
+},
+{
+"path": "Sources/MyNotch/Tools/AIUsageView.swift",
+"lang": "swift",
+"lines": 519,
+"summary": "",
+"symbols": [
+"AIUsageView",
+"Page",
+"ProviderHeader",
+"WindowRing",
+"StatLine",
+"ClaudeCard",
+"CodexCard",
+"SessionsList",
+"SessionRow",
+"HistoryPage",
+"Heatmap",
+"MiniTrend",
+"ApprovalCard",
+"jump"
+]
+},
+{
+"path": "Sources/MyNotch/Tools/ProductivityViews.swift",
+"lang": "swift",
+"lines": 511,
+"summary": "MARK: - Calendar",
+"symbols": [
+"CalendarView",
+"EventRow",
+"TimersView",
+"StatsView",
+"Page",
+"NotesView",
+"Field",
+"NoteRow",
+"KeepAwakeControl",
+"stopwatchText",
+"gauge",
+"save",
+"load"
+]
+},
+{
+"path": "Sources/MyNotch/Tools/ExtraViews.swift",
+"lang": "swift",
+"lines": 461,
+"summary": "MARK: - Weather",
+"symbols": [
+"WeatherView",
+"LinksView",
+"InlineSearch",
+"InlineResults",
+"WebResults",
+"Coordinator",
+"UnitsView",
+"Category",
+"SoundsView",
+"SoundTile",
+"CameraView",
+"CameraPreview",
+"PreviewHost",
+"search"
+]
+},
+{
+"path": "Sources/MyNotch/Services/Converter.swift",
+"lang": "swift",
+"lines": 448,
+"summary": "File converter: images ⇄ JPG/PNG/HEIC/TIFF, images → PDF, PDF → images, merge PDFs.",
+"symbols": [
+"ConvertFormat",
+"ConvertDestination",
+"ConvertResult",
+"ConverterStore",
+"Job",
+"isDocument",
+"add",
+"remove",
+"clear",
+"isSupported",
+"isPDF",
+"documentPDF",
+"plain",
+"htmlAttributed"
+]
+},
+{
+"path": "Sources/MyNotch/Settings/AppSettings.swift",
+"lang": "swift",
+"lines": 382,
+"summary": "MARK: - Tools",
+"symbols": [
+"ToolKind",
+"Pin",
+"Kind",
+"KeyCombo",
+"OpenTrigger",
+"DisplayChoice",
+"PanelSize",
+"NotchTheme",
+"AccentChoice",
+"HUDMode",
+"HotKeyPreset",
+"TemperatureUnit",
+"AppSettings",
+"Notification"
+]
+},
+{
+"path": "Sources/MyNotch/Services/ClaudeService.swift",
+"lang": "swift",
+"lines": 374,
+"summary": "",
+"symbols": [
+"ClaudeLimits",
+"Share",
+"ClaudeService",
+"FetchError",
+"start",
+"refreshNow",
+"fetchLimitsIfDue",
+"readCredentials",
+"fetchLimits",
+"parse",
+"window",
+"applyAlerts",
+"pollSessions",
+"readSessions"
+]
+},
+{
+"path": "Sources/MyNotch/Services/TranscriptScanner.swift",
+"lang": "swift",
+"lines": 427,
+"summary": "Fast, incremental readers for the JSONL transcripts Claude Code and Codex write to disk.",
+"symbols": [
+"ByteLine",
+"LocalDay",
+"FileCursor",
+"ClaudeTranscriptIndex",
+"Entry",
+"CodexTranscriptIndex",
+"LatestLimits",
+"State",
+"Active",
+"Result",
+"find",
+"contains",
+"findLast",
+"occurrences"
+]
+},
+{
+"path": "Sources/MyNotch/Services/ShelfClipboard.swift",
+"lang": "swift",
+"lines": 382,
+"summary": "MARK: - Shelf",
+"symbols": [
+"ShelfItem",
+"ShelfStore",
+"ClipItem",
+"Kind",
+"ClipboardService",
+"save",
+"add",
+"remove",
+"clear",
+"airDrop",
+"thumbnail",
+"accept",
+"uniqueURL",
+"stamp"
+]
+},
+{
+"path": "Sources/MyNotch/Tools/AppsView.swift",
+"lang": "swift",
+"lines": 390,
+"summary": "",
+"symbols": [
+"AppsView",
+"PinIcon",
+"RunningAppIcon",
+"AddPinButton",
+"MenuHandler",
+"MenuBarExtraIcon",
+"loadExtras",
+"refreshRunning",
+"refresh",
+"open",
+"openWith",
+"move",
+"showMenu",
+"choose"
+]
+},
+{
+"path": "Sources/MyNotch/App/AppDelegate.swift",
+"lang": "swift",
+"lines": 350,
+"summary": "",
+"symbols": [
+"AppDelegate",
+"URLRouter",
+"StatusItemController",
+"HotKeyCenter",
+"LaunchAtLogin",
+"applicationDidFinishLaunching",
+"installMainMenu",
+"openSettingsFromMenu",
+"applicationWillTerminate",
+"application",
+"applicationShouldHandleReopen",
+"showSettings",
+"handle",
+"q"
+]
+},
+{
+"path": "Sources/MyNotch/Tools/HomeMedia.swift",
+"lang": "swift",
+"lines": 367,
+"summary": "MARK: - Home",
+"symbols": [
+"HomeView",
+"AIMiniCard",
+"AIUsageCenter",
+"DockRow",
+"MiniPlayer",
+"Artwork",
+"Controls",
+"PressStyle",
+"ProgressLine",
+"MediaView",
+"OtherPlayerChip",
+"relative",
+"batterySymbol",
+"mini"
+]
+},
+{
+"path": "Sources/MyNotch/Services/MiscServices.swift",
+"lang": "swift",
+"lines": 361,
+"summary": "MARK: - Notes",
+"symbols": [
+"Note",
+"NotesStore",
+"WeatherNow",
+"WeatherHour",
+"WeatherDay",
+"WeatherService",
+"CameraService",
+"CurrencyRates",
+"Cache",
+"update",
+"add",
+"addThought",
+"delete",
+"save"
+]
+},
+{
+"path": "Sources/MyNotch/Services/NowPlayingService.swift",
+"lang": "swift",
+"lines": 328,
+"summary": "One app with a media session (Safari tab, Chrome video, Spotify…).",
+"symbols": [
+"MediaPlayer",
+"NowPlayingService",
+"position",
+"start",
+"stop",
+"consume",
+"handle",
+"handleClients",
+"rememberActive",
+"resolveApp",
+"send",
+"togglePlayPause",
+"next",
+"toggle"
+]
+},
+{
+"path": "Sources/MyNotch/Services/SystemStats.swift",
+"lang": "swift",
+"lines": 316,
+"summary": "",
+"symbols": [
+"SystemStats",
+"ScreenTime",
+"Day",
+"watchResources",
+"alert",
+"start",
+"attach",
+"detach",
+"sample",
+"readCPU",
+"readMemory",
+"readDisk",
+"readNetwork",
+"delta"
+]
+},
+{
+"path": "Bridge/MediaBridge.m",
+"lang": "objective-c",
+"lines": 302,
+"summary": "MediaBridge — streams \"Now Playing\" state from the private MediaRemote framework.",
+"symbols": []
+},
+{
+"path": "Sources/MyNotch/Services/CodexService.swift",
+"lang": "swift",
+"lines": 311,
+"summary": "",
+"symbols": [
+"CodexLimits",
+"CodexService",
+"AIUsageCenter",
+"Activity",
+"start",
+"refreshNow",
+"fetchIfDue",
+"applyFallback",
+"readViaAppServer",
+"send",
+"window",
+"parseCamel",
+"parseSnake",
+"scan"
+]
+},
+{
+"path": "Sources/MyNotch/Views/Components.swift",
+"lang": "swift",
+"lines": 345,
+"summary": "",
+"symbols": [
+"Theme",
+"NotchShape",
+"Card",
+"Ring",
+"UsageRing",
+"LinearMeter",
+"IconButton",
+"PillButton",
+"SectionLabel",
+"EmptyState",
+"AudioBars",
+"SparkIcon",
+"HoverRow",
+"FileIcon"
+]
+},
+{
+"path": "Sources/MyNotch/Util/Utilities.swift",
+"lang": "swift",
+"lines": 327,
+"summary": "MARK: - Paths",
+"symbols": [
+"Paths",
+"Store",
+"Debouncer",
+"Shell",
+"Fmt",
+"DateParse",
+"Color",
+"NSImage",
+"AppInfo",
+"View",
+"StableHash",
+"dir",
+"load",
+"save"
+]
+},
+{
+"path": "Sources/MyNotch/Services/AgentApprovals.swift",
+"lang": "swift",
+"lines": 264,
+"summary": "\"Ask me in the notch\": Claude Code's PermissionRequest hook posts each permission prompt to",
+"symbols": [
+"AgentApprovals",
+"Request",
+"Decision",
+"HookClient",
+"readSettings",
+"writeSettings",
+"strip",
+"hookInstalled",
+"setEnabled",
+"startListener",
+"stopListener",
+"resolve",
+"summarize",
+"start"
+]
+},
+{
+"path": "Sources/MyNotch/Services/HUDService.swift",
+"lang": "swift",
+"lines": 278,
+"summary": "Volume & brightness levels shown in the notch.",
+"symbols": [
+"HUDService",
+"Kind",
+"Event",
+"apply",
+"teardown",
+"show",
+"defaultOutputDevice",
+"setVolume",
+"setMuted",
+"installVolumeListener",
+"bindVolume",
+"unbindVolume",
+"setBrightness",
+"startBrightnessPolling"
+]
+},
+{
+"path": "Sources/MyNotch/Notch/NotchViewModel.swift",
+"lang": "swift",
+"lines": 318,
+"summary": "What the closed notch shows in its \"wings\".",
+"symbols": [
+"LiveActivity",
+"NotchViewModel",
+"State",
+"rect",
+"handle",
+"updateHover",
+"updateMouseCapture",
+"scheduleOpen",
+"cancelOpen",
+"scheduleClose",
+"cancelClose",
+"open",
+"close",
+"toggle"
+]
+},
+{
+"path": "Sources/MyNotch/Tools/ConvertView.swift",
+"lang": "swift",
+"lines": 208,
+"summary": "",
+"symbols": [
+"ConvertView",
+"InputTile",
+"resultView"
+]
+},
+{
+"path": "Sources/MyNotch/Services/CalendarTimers.swift",
+"lang": "swift",
+"lines": 290,
+"summary": "MARK: - Calendar",
+"symbols": [
+"AgendaEvent",
+"CalendarService",
+"Countdown",
+"TimerEngine",
+"PomodoroPhase",
+"start",
+"requestAccess",
+"reload",
+"events",
+"meetingURL",
+"isMeeting",
+"stopwatchElapsed",
+"ensureTicking",
+"step"
+]
+},
+{
+"path": "Sources/MyNotch/Notch/NotchCore.swift",
+"lang": "swift",
+"lines": 227,
+"summary": "MARK: - Geometry",
+"symbols": [
+"NotchGeometry",
+"NotchPanel",
+"Peek",
+"Style",
+"PeekCenter",
+"MouseKind",
+"MouseMonitor",
+"FullscreenWatcher",
+"Haptics",
+"of",
+"constrainFrameRect",
+"post",
+"dismiss",
+"show"
+]
+},
+{
+"path": "Sources/MyNotch/Notch/NotchManager.swift",
+"lang": "swift",
+"lines": 188,
+"summary": "One borderless panel per display, hosting the SwiftUI notch.",
+"symbols": [
+"NotchWindowController",
+"NotchManager",
+"frame",
+"update",
+"teardown",
+"start",
+"targetScreens",
+"rebuild",
+"toggle",
+"open",
+"closeAll",
+"presentDialog",
+"handleKey",
+"quickJot"
+]
+},
+{
+"path": "Sources/MyNotch/Services/PerAppMedia.swift",
+"lang": "swift",
+"lines": 141,
+"summary": "Controls one specific app's playback.",
+"symbols": [
+"PerAppMedia",
+"Action",
+"Outcome",
+"Browser",
+"canControl",
+"perform",
+"run",
+"osa",
+"probe",
+"settingHint"
+]
+},
+{
+"path": "Sources/MyNotch/Services/AmbientEngine.swift",
+"lang": "swift",
+"lines": 188,
+"summary": "Procedurally generated ambient soundscapes — nothing to download and nothing ever loops.",
+"symbols": [
+"AmbientSound",
+"Voice",
+"AmbientEngine",
+"sample",
+"setVolume",
+"toggle",
+"stopAll",
+"startEngine",
+"scheduleStop"
+]
+},
+{
+"path": "Sources/MyNotch/Views/PreviewOverlay.swift",
+"lang": "swift",
+"lines": 156,
+"summary": "Large in-notch preview (the notch grows taller while it's showing).",
+"symbols": [
+"PreviewItem",
+"Kind",
+"PreviewCenter",
+"PreviewOverlay",
+"PreviewContent",
+"show",
+"close",
+"step",
+"arrow",
+"copy",
+"load"
+]
+},
+{
+"path": "scripts/make_icon.swift",
+"lang": "swift",
+"lines": 94,
+"summary": "Renders the MyNotch app icon → <outdir>/AppIcon.icns",
+"symbols": [
+"render",
+"ring"
+]
+},
+{
+"path": "scripts/build.sh",
+"lang": "shell",
+"lines": 88,
+"summary": "Builds MyNotch.app (no Xcode needed — Command Line Tools are enough).",
+"symbols": []
+},
+{
+"path": "Sources/MyNotch/Services/MenuBarExtras.swift",
+"lang": "swift",
+"lines": 86,
+"summary": "Menu bar extras (the status icons on the right of the menu bar) of every running app.",
+"symbols": [
+"MenuBarExtra",
+"MenuBarExtras",
+"requestAccess",
+"load",
+"open",
+"string",
+"frame"
+]
+},
+{
+"path": "Sources/MyNotch/Services/UsageModels.swift",
+"lang": "swift",
+"lines": 112,
+"summary": "One rate-limit window (e.g. Claude's 5-hour session or a weekly cap).",
+"symbols": [
+"UsageWindow",
+"DayUsage",
+"TokenBreakdown",
+"LocalStats",
+"AgentStatus",
+"AgentSession",
+"Source",
+"label"
+]
+},
+{
+"path": "Sources/MyNotch/Services/KeepAwake.swift",
+"lang": "swift",
+"lines": 38,
+"summary": "Keep Mac Awake: holds a display-sleep assertion (which also keeps the system awake) until",
+"symbols": [
+"KeepAwake",
+"turnOn",
+"turnOff"
+]
+},
+{
+"path": "scripts/package.sh",
+"lang": "shell",
+"lines": 14,
+"summary": "Builds MyNotch.app and packs it into build/MyNotch.dmg (drag-to-Applications layout).",
+"symbols": []
+}
+]
+}

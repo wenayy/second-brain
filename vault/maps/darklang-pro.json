@@ -1,0 +1,68 @@
+{
+"file_count": 6,
+"raw_tokens": 7006,
+"files": [
+{
+"path": "content.js",
+"lang": "javascript",
+"lines": 478,
+"summary": "Multiple dark mode themes",
+"symbols": [
+"applyDarkTheme",
+"removeDarkMode",
+"getTextNodes",
+"translateText",
+"translatePage",
+"startDynamicTranslation",
+"stopDynamicTranslation",
+"applySavedSettings"
+]
+},
+{
+"path": "popup.html",
+"lang": "html",
+"lines": 226,
+"summary": "",
+"symbols": []
+},
+{
+"path": "popup.js",
+"lang": "javascript",
+"lines": 169,
+"summary": "Get current tab",
+"symbols": [
+"getCurrentTab",
+"showStatus",
+"loadSettings",
+"saveDarkMode",
+"changeTheme",
+"saveAutoEnable",
+"translatePage",
+"resetTranslation"
+]
+},
+{
+"path": "background.js",
+"lang": "javascript",
+"lines": 75,
+"summary": "Background service worker for the extension",
+"symbols": [
+"applySavedSettingsToTab"
+]
+},
+{
+"path": "manifest.json",
+"lang": "config",
+"lines": 27,
+"summary": "",
+"symbols": []
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 27,
+"summary": "",
+"symbols": []
+}
+]
+}

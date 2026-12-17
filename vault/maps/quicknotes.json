@@ -1,0 +1,69 @@
+{
+"file_count": 9,
+"raw_tokens": 27710,
+"files": [
+{
+"path": "index.html",
+"lang": "html",
+"lines": 1914,
+"summary": "",
+"symbols": []
+},
+{
+"path": "website/index.html",
+"lang": "html",
+"lines": 1466,
+"summary": "",
+"symbols": []
+},
+{
+"path": "main.js",
+"lang": "javascript",
+"lines": 128,
+"summary": "",
+"symbols": []
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 34,
+"summary": "",
+"symbols": []
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 53,
+"summary": "Quick Notes 🚀",
+"symbols": []
+},
+{
+"path": "install.sh",
+"lang": "shell",
+"lines": 47,
+"summary": "CacheTray Installation Script",
+"symbols": []
+},
+{
+"path": "forge.config.js",
+"lang": "javascript",
+"lines": 33,
+"summary": "",
+"symbols": []
+},
+{
+"path": "preload.js",
+"lang": "javascript",
+"lines": 12,
+"summary": "",
+"symbols": []
+},
+{
+"path": "bin/install.js",
+"lang": "javascript",
+"lines": 23,
+"summary": "",
+"symbols": []
+}
+]
+}

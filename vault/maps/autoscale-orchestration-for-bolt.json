@@ -1,0 +1,41 @@
+{
+"file_count": 5,
+"raw_tokens": 758,
+"files": [
+{
+"path": "tsconfig.json",
+"lang": "config",
+"lines": 45,
+"summary": "",
+"symbols": []
+},
+{
+"path": "src/index.ts",
+"lang": "typescript",
+"lines": 43,
+"summary": "",
+"symbols": []
+},
+{
+"path": "package.json",
+"lang": "config",
+"lines": 23,
+"summary": "",
+"symbols": []
+},
+{
+"path": "Dockerfile",
+"lang": "config",
+"lines": 18,
+"summary": "",
+"symbols": []
+},
+{
+"path": "README.md",
+"lang": "doc",
+"lines": 2,
+"summary": "",
+"symbols": []
+}
+]
+}

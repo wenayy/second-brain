@@ -10,7 +10,8 @@ last_commit: "2026-09-13"
 related: ["clip-pipeline-skill", "klip-cut"]
 fingerprint: "980d3fdcb952a49a"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:41"
+indexed_at: "2026-12-17T23:16:15"
+tags: ["project", "type/ai-agent", "status/paused", "stack/python", "stack/javascript", "topic/x-twitter", "topic/youtube", "topic/video-clips"]
 ---
 
 # KlipCut
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:41"
 > AI-powered platform that turns long-form videos into short, viral-ready clips with burned-in captions, titles, and customizable layouts.
 
 **Type:** AI, agents and RAG · **Status:** paused · **Repo:** https://github.com/wenayy/clipper_local2 · **Last commit:** 2026-09-13
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - AI- agents and RAG]] · [[Tech - python]] · [[Tech - javascript]] · [[Topic - X - Twitter]] · [[Topic - YouTube]] · [[Topic - video clips]] · code map: [[code/clipper-local2|clipper-local2 code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

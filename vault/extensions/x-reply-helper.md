@@ -10,7 +10,8 @@ last_commit: "2026-12-18"
 related: ["cachetray-v4", "pluck", "the-long-train", "tweetvault-3", "twitter-live-alert"]
 fingerprint: "8dd3658fbb2b4225"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:45"
+indexed_at: "2026-12-17T23:16:19"
+tags: ["project", "type/browser-extension", "status/active", "stack/javascript", "topic/claude-chatgpt", "topic/x-twitter"]
 ---
 
 # X Reply Helper
@@ -18,6 +19,10 @@ indexed_at: "2026-12-17T23:04:45"
 > Filter your X feed to the best accounts to reply to, and draft replies with Claude.
 
 **Type:** Browser extensions · **Status:** active · **Repo:** https://github.com/wenayy/x-reply-helper · **Last commit:** 2026-12-18
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Browser extensions]] · [[Tech - javascript]] · [[Topic - Claude - ChatGPT]] · [[Topic - X - Twitter]] · code map: [[code/x-reply-helper|x-reply-helper code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

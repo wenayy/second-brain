@@ -11,7 +11,8 @@ last_commit: "2026-04-24"
 related: ["cachetray-v4"]
 fingerprint: "c8925fd4409bdceb"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:43"
+indexed_at: "2026-12-17T23:16:17"
+tags: ["project", "type/notes", "status/learning", "stack/electron", "stack/javascript"]
 ---
 
 # Quick Notes 🚀
@@ -19,6 +20,10 @@ indexed_at: "2026-12-17T23:04:43"
 > CacheTray: An ephemeral, high-speed asset collector for professional workflows.
 
 **Type:** Notes, study and practice · **Status:** learning · **Repo:** https://github.com/wenayy/QuickNotes · **Last commit:** 2026-04-24
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Notes- study and practice]] · [[Tech - electron]] · [[Tech - javascript]] · code map: [[code/quicknotes|quicknotes code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

@@ -11,7 +11,8 @@ last_commit: "2026-08-23"
 related: ["codesync", "reimburser", "subycontacts-prod", "subycrm", "upskillr", "warmaps"]
 fingerprint: "11c1e75fed6099d4"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:43"
+indexed_at: "2026-12-17T23:16:17"
+tags: ["project", "type/web-app", "status/paused", "stack/prisma", "stack/next-js", "stack/react", "stack/websockets", "stack/tailwind", "stack/typescript", "stack/javascript", "stack/sql"]
 ---
 
 # Outbid
@@ -19,6 +20,10 @@ indexed_at: "2026-12-17T23:04:43"
 > A paid GitHub leaderboard built with Next.js, Prisma, Neon Postgres, and Polar.
 
 **Type:** Web apps · **Status:** paused · **Repo:** https://github.com/wenayy/outbid-2 · **Last commit:** 2026-08-23
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Web apps]] · [[Tech - prisma]] · [[Tech - next.js]] · [[Tech - react]] · [[Tech - websockets]] · [[Tech - tailwind]] · [[Tech - typescript]] · [[Tech - javascript]] · [[Tech - sql]] · code map: [[code/outbid-2|outbid-2 code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

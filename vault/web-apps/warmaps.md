@@ -11,7 +11,8 @@ last_commit: "2026-08-29"
 related: ["codesync", "outbid-2", "reimburser", "upskillr"]
 fingerprint: "a0884fc683a3eb9f"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:44"
+indexed_at: "2026-12-17T23:16:19"
+tags: ["project", "type/web-app", "status/paused", "stack/next-js", "stack/react", "stack/typescript", "stack/javascript", "stack/sql"]
 ---
 
 # MapWars 🗺️⚔️
@@ -19,6 +20,10 @@ indexed_at: "2026-12-17T23:04:44"
 > A warmap.lol-style board: bid real money to put your company on the world map.
 
 **Type:** Web apps · **Status:** paused · **Repo:** https://github.com/wenayy/warmaps · **Last commit:** 2026-08-29
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Web apps]] · [[Tech - next.js]] · [[Tech - react]] · [[Tech - typescript]] · [[Tech - javascript]] · [[Tech - sql]] · code map: [[code/warmaps|warmaps code map]]
+<!-- /brain:hubs -->
 
 ## What it is
 

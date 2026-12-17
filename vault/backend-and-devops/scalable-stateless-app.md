@@ -9,7 +9,8 @@ remote: "https://github.com/wenayy/scalable-stateless-app"
 last_commit: "2025-08-26"
 fingerprint: "0ef8423db3d9c59c"
 summary_source: "readme"
-indexed_at: "2026-12-17T23:04:43"
+indexed_at: "2026-12-17T23:16:18"
+tags: ["project", "type/backend", "status/paused", "stack/typescript"]
 ---
 
 # scalable-stateless-app
@@ -17,6 +18,10 @@ indexed_at: "2026-12-17T23:04:43"
 > scalable-stateless-app (typescript project).
 
 **Type:** Backend, infra and DevOps · **Status:** paused · **Repo:** https://github.com/wenayy/scalable-stateless-app · **Last commit:** 2025-08-26
+
+<!-- brain:hubs -->
+**In the brain:** [[Type - Backend- infra and DevOps]] · [[Tech - typescript]] · code map: [[code/scalable-stateless-app|scalable-stateless-app code map]]
+<!-- /brain:hubs -->
 
 ## Stack
 

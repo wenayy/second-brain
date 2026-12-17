@@ -1,0 +1,20 @@
+{
+"file_count": 2,
+"raw_tokens": 954,
+"files": [
+{
+"path": "index.md",
+"lang": "doc",
+"lines": 31,
+"summary": "",
+"symbols": []
+},
+{
+"path": "privacy.html",
+"lang": "html",
+"lines": 48,
+"summary": "",
+"symbols": []
+}
+]
+}
