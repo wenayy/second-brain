@@ -9,6 +9,7 @@ from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
 from .cards import dump_front, load_all, now_iso, render_card, slugify
+from .codemap import build_map, load_map, save_map
 from .classify import TYPES, classify, type_folder, type_label
 from .config import Config
 from .extract import extract, normalize_remote
@@ -62,10 +63,13 @@ def index_projects(cfg: Config, roots: Optional[List[Path]] = None, force: bool 
 
     existing: Dict[str, Tuple[Path, Dict[str, object], str, str]] = {}
     by_remote: Dict[str, str] = {}
+    by_fp: Dict[str, str] = {}
     for path, meta, body, notes in load_all(vault):
         existing[str(meta["id"])] = (path, meta, body, notes)
         if meta.get("remote"):
             by_remote[str(meta["remote"]).lower()] = str(meta["id"])
+        elif meta.get("fingerprint"):
+            by_fp[str(meta["fingerprint"])] = str(meta["id"])
 
     projects = find_projects(roots if roots is not None else cfg.root_paths(), cfg)
     if not quiet:
@@ -81,6 +85,12 @@ def index_projects(cfg: Config, roots: Optional[List[Path]] = None, force: bool 
             old = existing.get(pid)
 
         fp = fingerprint(project, cfg)
+        # A project's identity is its GitHub remote, never its folder path, so a
+        # deleted and re-cloned (or moved) folder finds its old card and notes.
+        # Folders without git are recognised by their content fingerprint.
+        if not remote and pid not in existing and fp in by_fp:
+            pid = by_fp[fp]
+            old = existing.get(pid)
         shown_path = pretty_path(project) if record_path else None
 
         if old and old[1].get("fingerprint") == fp and not force:
@@ -89,6 +99,8 @@ def index_projects(cfg: Config, roots: Optional[List[Path]] = None, force: bool 
             if record_path and meta.get("path") != shown_path:
                 meta["path"] = shown_path
                 path.write_text(dump_front(meta) + body + notes, encoding="utf-8")
+            if load_map(vault, pid) is None:
+                save_map(vault, pid, build_map(project, cfg))
             continue
 
         if not quiet:
@@ -121,6 +133,7 @@ def index_projects(cfg: Config, roots: Optional[List[Path]] = None, force: bool 
             "indexed_at": now_iso(),
         }
         notes = old[3] if old else ""
+        save_map(vault, pid, build_map(project, cfg))
         target = vault / type_folder(type_id) / f"{pid}.md"
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(render_card(meta, summary, facts, notes), encoding="utf-8")
@@ -137,6 +150,8 @@ def index_projects(cfg: Config, roots: Optional[List[Path]] = None, force: bool 
 
     apply_links(vault)
     write_index(vault)
+    from .publish import publish_all
+    publish_all(vault)
     if not quiet:
         print("Done: " + stats.line())
     return stats

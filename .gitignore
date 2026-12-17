@@ -4,3 +4,4 @@ __pycache__/
 scripts/com.secondbrain.refresh.plist
 .DS_Store
 .env
+vault/maps/_embeddings.json
