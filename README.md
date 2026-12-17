@@ -7,6 +7,7 @@
 ![No dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
 ![Obsidian vault](https://img.shields.io/badge/Obsidian-vault-7C3AED)
 ![MCP server](https://img.shields.io/badge/MCP-server-black)
+[![License: MIT](https://img.shields.io/badge/license-MIT-yellow)](LICENSE)
 
 ![Demo: search, context for a deleted project, token savings and the project graph](docs/demo.gif)
 
@@ -249,3 +250,7 @@ python3 scripts/make_demo.py      # runs the real commands and writes docs/demo.
 
 - Import study notes (Notion, Markdown) as notes linked to the projects they relate to.
 - A small menu bar app that shows the map and search.
+
+## License
+
+MIT. Anyone can use, change and share the code, as long as they keep the copyright notice. See [LICENSE](LICENSE).
