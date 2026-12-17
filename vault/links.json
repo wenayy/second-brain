@@ -1,0 +1,600 @@
+{
+ "agora-trading-floor": [
+  {
+   "id": "clipgenerator",
+   "reason": "same type, both use fastapi, openai",
+   "score": 3
+  },
+  {
+   "id": "groupmeal",
+   "reason": "both about MCP",
+   "score": 3
+  },
+  {
+   "id": "meridian-research",
+   "reason": "same type, both use fastapi, openai",
+   "score": 3
+  },
+  {
+   "id": "swiggy-broke-student",
+   "reason": "both about MCP",
+   "score": 3
+  },
+  {
+   "id": "verity-rag",
+   "reason": "same type, both use fastapi, openai",
+   "score": 3
+  }
+ ],
+ "ai-vinay": [],
+ "buy1minute": [],
+ "claudesign": [
+  {
+   "id": "cliffcut",
+   "reason": "both about Claude / ChatGPT",
+   "score": 3
+  },
+  {
+   "id": "clip-pipeline-skill",
+   "reason": "both about Claude / ChatGPT",
+   "score": 3
+  }
+ ],
+ "cliffcut": [
+  {
+   "id": "claudesign",
+   "reason": "both about Claude / ChatGPT",
+   "score": 3
+  },
+  {
+   "id": "clip-pipeline-skill",
+   "reason": "both about Claude / ChatGPT",
+   "score": 3
+  }
+ ],
+ "clip-pipeline-skill": [
+  {
+   "id": "clipper-local2",
+   "reason": "clip-pipeline-skill mentions clipper-local2; both about video clips",
+   "score": 7
+  },
+  {
+   "id": "claudesign",
+   "reason": "both about Claude / ChatGPT",
+   "score": 3
+  },
+  {
+   "id": "cliffcut",
+   "reason": "both about Claude / ChatGPT",
+   "score": 3
+  },
+  {
+   "id": "klip-cut",
+   "reason": "both about video clips",
+   "score": 3
+  }
+ ],
+ "clipgenerator": [
+  {
+   "id": "agora-trading-floor",
+   "reason": "same type, both use fastapi, openai",
+   "score": 3
+  },
+  {
+   "id": "meridian-research",
+   "reason": "same type, both use fastapi, openai",
+   "score": 3
+  },
+  {
+   "id": "verity-rag",
+   "reason": "same type, both use fastapi, openai",
+   "score": 3
+  }
+ ],
+ "clipper-local2": [
+  {
+   "id": "clip-pipeline-skill",
+   "reason": "clip-pipeline-skill mentions clipper-local2; both about video clips",
+   "score": 7
+  },
+  {
+   "id": "klip-cut",
+   "reason": "both about YouTube, video clips",
+   "score": 3
+  }
+ ],
+ "doccheck": [
+  {
+   "id": "subycontacts-prod",
+   "reason": "same type, both use next.js, react",
+   "score": 3
+  },
+  {
+   "id": "subycrm",
+   "reason": "same type, both use next.js, react",
+   "score": 3
+  }
+ ],
+ "groupmeal": [
+  {
+   "id": "agora-trading-floor",
+   "reason": "both about MCP",
+   "score": 3
+  },
+  {
+   "id": "swiggy-broke-student",
+   "reason": "both about MCP, Swiggy / food",
+   "score": 3
+  }
+ ],
+ "klip-cut": [
+  {
+   "id": "clip-pipeline-skill",
+   "reason": "both about video clips",
+   "score": 3
+  },
+  {
+   "id": "clipper-local2",
+   "reason": "both about YouTube, video clips",
+   "score": 3
+  }
+ ],
+ "meridian-research": [
+  {
+   "id": "agora-trading-floor",
+   "reason": "same type, both use fastapi, openai",
+   "score": 3
+  },
+  {
+   "id": "clipgenerator",
+   "reason": "same type, both use fastapi, openai",
+   "score": 3
+  },
+  {
+   "id": "verity-rag",
+   "reason": "same type, both use fastapi, openai",
+   "score": 3
+  }
+ ],
+ "minor": [
+  {
+   "id": "minor-project",
+   "reason": "same project family",
+   "score": 6
+  }
+ ],
+ "nova-invoice-audit": [],
+ "openai-compatibility": [],
+ "subycontacts-prod": [
+  {
+   "id": "subycrm",
+   "reason": "same type, both use express, next.js, openai",
+   "score": 4
+  },
+  {
+   "id": "doccheck",
+   "reason": "same type, both use next.js, react",
+   "score": 3
+  },
+  {
+   "id": "outbid-2",
+   "reason": "both use next.js, prisma, react",
+   "score": 3
+  }
+ ],
+ "subycrm": [
+  {
+   "id": "subycontacts-prod",
+   "reason": "same type, both use express, next.js, openai",
+   "score": 4
+  },
+  {
+   "id": "doccheck",
+   "reason": "same type, both use next.js, react",
+   "score": 3
+  },
+  {
+   "id": "outbid-2",
+   "reason": "both use next.js, prisma, react",
+   "score": 3
+  }
+ ],
+ "swiggy-broke-student": [
+  {
+   "id": "agora-trading-floor",
+   "reason": "both about MCP",
+   "score": 3
+  },
+  {
+   "id": "groupmeal",
+   "reason": "both about MCP, Swiggy / food",
+   "score": 3
+  }
+ ],
+ "verity-rag": [
+  {
+   "id": "agora-trading-floor",
+   "reason": "same type, both use fastapi, openai",
+   "score": 3
+  },
+  {
+   "id": "clipgenerator",
+   "reason": "same type, both use fastapi, openai",
+   "score": 3
+  },
+  {
+   "id": "meridian-research",
+   "reason": "same type, both use fastapi, openai",
+   "score": 3
+  }
+ ],
+ "autoscale-orchestration-for-bolt": [],
+ "ci-cd-monorepo": [],
+ "docker-compose": [],
+ "eslint-docker": [],
+ "prometheus-1": [],
+ "scalable-stateless-app": [],
+ "trpc-project": [],
+ "vitaminbot": [],
+ "creditlens": [],
+ "predictionmodel-by-fastapi": [],
+ "pricelab": [
+  {
+   "id": "sip-watch",
+   "reason": "both about trading and markets",
+   "score": 3
+  }
+ ],
+ "sip-watch": [
+  {
+   "id": "pricelab",
+   "reason": "both about trading and markets",
+   "score": 3
+  }
+ ],
+ "cachetray-v4": [
+  {
+   "id": "quicknotes",
+   "reason": "quicknotes mentions cachetray-v4",
+   "score": 4
+  },
+  {
+   "id": "x-reply-helper",
+   "reason": "both about Claude / ChatGPT",
+   "score": 3
+  }
+ ],
+ "darklang-pro": [],
+ "livekeep": [],
+ "pluck": [
+  {
+   "id": "the-long-train",
+   "reason": "both about X / Twitter",
+   "score": 3
+  },
+  {
+   "id": "tweetvault-3",
+   "reason": "both about X / Twitter",
+   "score": 3
+  },
+  {
+   "id": "twitter-live-alert",
+   "reason": "both about X / Twitter",
+   "score": 3
+  },
+  {
+   "id": "x-reply-helper",
+   "reason": "both about X / Twitter",
+   "score": 3
+  }
+ ],
+ "savechat": [],
+ "the-long-train": [
+  {
+   "id": "pluck",
+   "reason": "both about X / Twitter",
+   "score": 3
+  },
+  {
+   "id": "tweetvault-3",
+   "reason": "both about X / Twitter",
+   "score": 3
+  },
+  {
+   "id": "twitter-live-alert",
+   "reason": "both about X / Twitter",
+   "score": 3
+  },
+  {
+   "id": "x-reply-helper",
+   "reason": "both about X / Twitter",
+   "score": 3
+  }
+ ],
+ "tweetvault-3": [
+  {
+   "id": "pluck",
+   "reason": "both about X / Twitter",
+   "score": 3
+  },
+  {
+   "id": "the-long-train",
+   "reason": "both about X / Twitter",
+   "score": 3
+  },
+  {
+   "id": "twitter-live-alert",
+   "reason": "both about X / Twitter",
+   "score": 3
+  },
+  {
+   "id": "x-reply-helper",
+   "reason": "both about X / Twitter",
+   "score": 3
+  }
+ ],
+ "twitter-live-alert": [
+  {
+   "id": "pluck",
+   "reason": "both about X / Twitter",
+   "score": 3
+  },
+  {
+   "id": "the-long-train",
+   "reason": "both about X / Twitter",
+   "score": 3
+  },
+  {
+   "id": "tweetvault-3",
+   "reason": "both about X / Twitter",
+   "score": 3
+  },
+  {
+   "id": "x-reply-helper",
+   "reason": "both about X / Twitter",
+   "score": 3
+  }
+ ],
+ "x-reply-helper": [
+  {
+   "id": "cachetray-v4",
+   "reason": "both about Claude / ChatGPT",
+   "score": 3
+  },
+  {
+   "id": "pluck",
+   "reason": "both about X / Twitter",
+   "score": 3
+  },
+  {
+   "id": "the-long-train",
+   "reason": "both about X / Twitter",
+   "score": 3
+  },
+  {
+   "id": "tweetvault-3",
+   "reason": "both about X / Twitter",
+   "score": 3
+  },
+  {
+   "id": "twitter-live-alert",
+   "reason": "both about X / Twitter",
+   "score": 3
+  }
+ ],
+ "interview-copilot-v2": [
+  {
+   "id": "interview-copilot",
+   "reason": "same project family; both about interviews",
+   "score": 9
+  }
+ ],
+ "interview-copilot": [
+  {
+   "id": "interview-copilot-v2",
+   "reason": "same project family; both about interviews",
+   "score": 9
+  }
+ ],
+ "mynotch": [],
+ "mytoolbox": [],
+ "openthock": [],
+ "ai-engineering-notes": [],
+ "ivy-home-assignment": [],
+ "leetcode-solutions": [],
+ "quicknotes": [
+  {
+   "id": "cachetray-v4",
+   "reason": "quicknotes mentions cachetray-v4",
+   "score": 4
+  }
+ ],
+ "interviewie": [],
+ "local-food-pulse": [],
+ "savedrepliesprivacypolicy": [],
+ "wenayy": [],
+ "minor-project": [
+  {
+   "id": "minor",
+   "reason": "same project family",
+   "score": 6
+  }
+ ],
+ "rust": [],
+ "chatty-draft1": [
+  {
+   "id": "chatty",
+   "reason": "same project family",
+   "score": 7
+  }
+ ],
+ "chatty": [
+  {
+   "id": "chatty-draft1",
+   "reason": "same project family",
+   "score": 7
+  }
+ ],
+ "codesync": [
+  {
+   "id": "outbid-2",
+   "reason": "same type, both use next.js, react",
+   "score": 3
+  },
+  {
+   "id": "reimburser",
+   "reason": "same type, both use next.js, react",
+   "score": 3
+  },
+  {
+   "id": "upskillr",
+   "reason": "same type, both use next.js, react",
+   "score": 3
+  },
+  {
+   "id": "warmaps",
+   "reason": "same type, both use next.js, react",
+   "score": 3
+  }
+ ],
+ "custom-hooks": [],
+ "hotstar-rewind": [],
+ "jest-testing": [],
+ "outbid-2": [
+  {
+   "id": "codesync",
+   "reason": "same type, both use next.js, react",
+   "score": 3
+  },
+  {
+   "id": "reimburser",
+   "reason": "same type, both use next.js, react",
+   "score": 3
+  },
+  {
+   "id": "subycontacts-prod",
+   "reason": "both use next.js, prisma, react",
+   "score": 3
+  },
+  {
+   "id": "subycrm",
+   "reason": "both use next.js, prisma, react",
+   "score": 3
+  },
+  {
+   "id": "upskillr",
+   "reason": "same type, both use next.js, react",
+   "score": 3
+  },
+  {
+   "id": "warmaps",
+   "reason": "same type, both use next.js, react",
+   "score": 3
+  }
+ ],
+ "recoil-state-management": [],
+ "reimburser": [
+  {
+   "id": "codesync",
+   "reason": "same type, both use next.js, react",
+   "score": 3
+  },
+  {
+   "id": "outbid-2",
+   "reason": "same type, both use next.js, react",
+   "score": 3
+  },
+  {
+   "id": "upskillr",
+   "reason": "same type, both use next.js, react",
+   "score": 3
+  },
+  {
+   "id": "warmaps",
+   "reason": "same type, both use next.js, react",
+   "score": 3
+  }
+ ],
+ "supportloop": [],
+ "typescript": [],
+ "upskillr": [
+  {
+   "id": "codesync",
+   "reason": "same type, both use next.js, react",
+   "score": 3
+  },
+  {
+   "id": "outbid-2",
+   "reason": "same type, both use next.js, react",
+   "score": 3
+  },
+  {
+   "id": "reimburser",
+   "reason": "same type, both use next.js, react",
+   "score": 3
+  },
+  {
+   "id": "warmaps",
+   "reason": "same type, both use next.js, react",
+   "score": 3
+  }
+ ],
+ "warmaps": [
+  {
+   "id": "codesync",
+   "reason": "same type, both use next.js, react",
+   "score": 3
+  },
+  {
+   "id": "outbid-2",
+   "reason": "same type, both use next.js, react",
+   "score": 3
+  },
+  {
+   "id": "reimburser",
+   "reason": "same type, both use next.js, react",
+   "score": 3
+  },
+  {
+   "id": "upskillr",
+   "reason": "same type, both use next.js, react",
+   "score": 3
+  }
+ ],
+ "dapp": [
+  {
+   "id": "wallet-web",
+   "reason": "same type, both use react, solana",
+   "score": 3
+  },
+  {
+   "id": "web3-wallet-adapters",
+   "reason": "same type, both use react, solana",
+   "score": 3
+  }
+ ],
+ "wallet-web": [
+  {
+   "id": "dapp",
+   "reason": "same type, both use react, solana",
+   "score": 3
+  },
+  {
+   "id": "web3-wallet-adapters",
+   "reason": "same type, both use react, solana",
+   "score": 3
+  }
+ ],
+ "web3-wallet-adapters": [
+  {
+   "id": "dapp",
+   "reason": "same type, both use react, solana",
+   "score": 3
+  },
+  {
+   "id": "wallet-web",
+   "reason": "same type, both use react, solana",
+   "score": 3
+  }
+ ]
+}

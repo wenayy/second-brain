@@ -1,0 +1,1468 @@
+[
+ {
+  "id": "agora-trading-floor",
+  "title": "Agora",
+  "type": "ai-agent",
+  "status": "active",
+  "one_liner": "Agora: an autonomous paper-trading floor where LLM trader agents operate through MCP servers, with hard risk limits, a market simulator and a backtest harness.",
+  "languages": [
+   "python",
+   "typescript",
+   "html",
+   "css"
+  ],
+  "frameworks": [
+   "pydantic",
+   "openai",
+   "fastapi"
+  ],
+  "remote": "https://github.com/wenayy/agora-trading-floor",
+  "path": null,
+  "last_commit": "2026-11-19",
+  "related": [
+   "clipgenerator",
+   "groupmeal",
+   "meridian-research",
+   "swiggy-broke-student",
+   "verity-rag"
+  ],
+  "card": "ai-and-rag/agora-trading-floor.md"
+ },
+ {
+  "id": "ai-engineering-notes",
+  "title": "AI Engineering Notes",
+  "type": "notes",
+  "status": "learning",
+  "one_liner": "Study notes for two of Ed Donner's courses, written to understand how things really work and to remember what matters when building them: - Agentic AI Engineering (ed-donner/agents): the agent loop, frameworks and MCP.",
+  "languages": [
+   "python",
+   "typescript"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/ai-engineering-notes",
+  "path": null,
+  "last_commit": "2026-11-29",
+  "related": null,
+  "card": "notes-and-learning/ai-engineering-notes.md"
+ },
+ {
+  "id": "ai-vinay",
+  "title": "AI Vinay",
+  "type": "ai-agent",
+  "status": "paused",
+  "one_liner": "Local AI voice proxy and owner dashboard",
+  "languages": [
+   "python",
+   "javascript",
+   "html",
+   "css"
+  ],
+  "frameworks": [
+   "pydantic",
+   "fastapi"
+  ],
+  "remote": "https://github.com/wenayy/ai-vinay",
+  "path": null,
+  "last_commit": "2026-10-05",
+  "related": null,
+  "card": "ai-and-rag/ai-vinay.md"
+ },
+ {
+  "id": "autoscale-orchestration-for-bolt",
+  "title": "autoScale-orchestration-for-BOLT",
+  "type": "backend",
+  "status": "paused",
+  "one_liner": "Autoscale orchestration of the BOLT type app",
+  "languages": [
+   "typescript"
+  ],
+  "frameworks": [
+   "express"
+  ],
+  "remote": "https://github.com/wenayy/autoScale-orchestration-for-BOLT",
+  "path": null,
+  "last_commit": "2025-08-26",
+  "related": null,
+  "card": "backend-and-devops/autoscale-orchestration-for-bolt.md"
+ },
+ {
+  "id": "buy1minute",
+  "title": "vinext-starter",
+  "type": "ai-agent",
+  "status": "paused",
+  "one_liner": "A clean full-stack starter running on vinext, with optional Cloudflare D1 and Drizzle support.",
+  "languages": [
+   "typescript",
+   "javascript",
+   "sql",
+   "css"
+  ],
+  "frameworks": [
+   "react",
+   "tailwind"
+  ],
+  "remote": "https://github.com/wenayy/buy1minute",
+  "path": null,
+  "last_commit": "2026-08-30",
+  "related": null,
+  "card": "ai-and-rag/buy1minute.md"
+ },
+ {
+  "id": "cachetray-v4",
+  "title": "cachetray_v4",
+  "type": "browser-extension",
+  "status": "active",
+  "one_liner": "Copy screenshots, links and code — send them directly to Claude or ChatGPT in one click. Your clipboard for AI workflows.",
+  "languages": [
+   "javascript",
+   "html",
+   "sql",
+   "css"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/cachetray_v4",
+  "path": null,
+  "last_commit": "2026-11-30",
+  "related": [
+   "quicknotes",
+   "x-reply-helper"
+  ],
+  "card": "extensions/cachetray-v4.md"
+ },
+ {
+  "id": "chatty",
+  "title": "chatty",
+  "type": "web-app",
+  "status": "paused",
+  "one_liner": "chatty (javascript, css, html project).",
+  "languages": [
+   "javascript",
+   "css",
+   "html"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/chatty",
+  "path": null,
+  "last_commit": "2025-09-05",
+  "related": [
+   "chatty-draft1"
+  ],
+  "card": "web-apps/chatty.md"
+ },
+ {
+  "id": "chatty-draft1",
+  "title": "Full Stack Realtime Chat App ✨",
+  "type": "web-app",
+  "status": "paused",
+  "one_liner": "- 🌟 Tech stack: MERN + Socket.io + TailwindCSS + Daisy UI - 🎃 Authentication && Authorization with JWT - 👾 Real-time messaging with Socket.io - 🚀 Online user status - 👌 Global state management with Zu",
+  "languages": [
+   "javascript",
+   "html",
+   "css"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/Chatty--draft1",
+  "path": null,
+  "last_commit": "2025-07-18",
+  "related": [
+   "chatty"
+  ],
+  "card": "web-apps/chatty-draft1.md"
+ },
+ {
+  "id": "ci-cd-monorepo",
+  "title": "ci-cd-monorepo",
+  "type": "backend",
+  "status": "paused",
+  "one_liner": "ci-cd-monorepo (typescript, javascript, css, sql project).",
+  "languages": [
+   "typescript",
+   "javascript",
+   "css",
+   "sql"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/ci-cd-monorepo",
+  "path": null,
+  "last_commit": "2025-08-17",
+  "related": null,
+  "card": "backend-and-devops/ci-cd-monorepo.md"
+ },
+ {
+  "id": "claudesign",
+  "title": "claudesign",
+  "type": "ai-agent",
+  "status": "experiment",
+  "one_liner": "claudesign (code project).",
+  "languages": null,
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/claudesign",
+  "path": null,
+  "last_commit": null,
+  "related": [
+   "cliffcut",
+   "clip-pipeline-skill"
+  ],
+  "card": "ai-and-rag/claudesign.md"
+ },
+ {
+  "id": "cliffcut",
+  "title": "cliffcut",
+  "type": "ai-agent",
+  "status": "active",
+  "one_liner": "Finds the promos in a microdrama's scripts: the hook, the cliffhanger, and a clean cut.",
+  "languages": [
+   "python",
+   "typescript",
+   "html",
+   "css"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/cliffcut",
+  "path": null,
+  "last_commit": "2026-11-21",
+  "related": [
+   "claudesign",
+   "clip-pipeline-skill"
+  ],
+  "card": "ai-and-rag/cliffcut.md"
+ },
+ {
+  "id": "clip-pipeline-skill",
+  "title": "Clip Pipeline",
+  "type": "ai-agent",
+  "status": "active",
+  "one_liner": "A Claude skill that captures the full methodology behind a production AI video clipper: how a long talking-head video (podcast, interview, commentary) becomes several short, vertical (9:16), capti",
+  "languages": null,
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/clip-pipeline-skill",
+  "path": null,
+  "last_commit": "2026-10-23",
+  "related": [
+   "clipper-local2",
+   "claudesign",
+   "cliffcut",
+   "klip-cut"
+  ],
+  "card": "ai-and-rag/clip-pipeline-skill.md"
+ },
+ {
+  "id": "clipgenerator",
+  "title": "AI Video Lab",
+  "type": "ai-agent",
+  "status": "paused",
+  "one_liner": "An internal lab for generating short-form vertical videos from a topic.",
+  "languages": [
+   "python",
+   "html"
+  ],
+  "frameworks": [
+   "openai",
+   "fastapi"
+  ],
+  "remote": "https://github.com/wenayy/clipgenerator",
+  "path": null,
+  "last_commit": "2026-08-14",
+  "related": [
+   "agora-trading-floor",
+   "meridian-research",
+   "verity-rag"
+  ],
+  "card": "ai-and-rag/clipgenerator.md"
+ },
+ {
+  "id": "clipper-local2",
+  "title": "KlipCut",
+  "type": "ai-agent",
+  "status": "paused",
+  "one_liner": "AI-powered platform that turns long-form videos into short, viral-ready clips with burned-in captions, titles, and customizable layouts.",
+  "languages": [
+   "python",
+   "javascript",
+   "css",
+   "html"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/clipper_local2",
+  "path": null,
+  "last_commit": "2026-09-13",
+  "related": [
+   "clip-pipeline-skill",
+   "klip-cut"
+  ],
+  "card": "ai-and-rag/clipper-local2.md"
+ },
+ {
+  "id": "codesync",
+  "title": "CodeSync",
+  "type": "web-app",
+  "status": "paused",
+  "one_liner": "✨ Video Calling Interview Platform ✨ - 🚀 Tech stack: Next.js & TypeScript, Stream, Convex, Clerk - 🎥 Video Calls - 🖥️ Screen Sharing - 🎬 Screen Recording - 🔒 Authentication & Authorization - 💻 Server",
+  "languages": [
+   "typescript",
+   "javascript",
+   "css"
+  ],
+  "frameworks": [
+   "next.js",
+   "react",
+   "tailwind"
+  ],
+  "remote": "https://github.com/wenayy/CodeSync",
+  "path": null,
+  "last_commit": "2025-07-18",
+  "related": [
+   "outbid-2",
+   "reimburser",
+   "upskillr",
+   "warmaps"
+  ],
+  "card": "web-apps/codesync.md"
+ },
+ {
+  "id": "creditlens",
+  "title": "CreditLens",
+  "type": "data",
+  "status": "active",
+  "one_liner": "Loan default prediction pipeline for consumer lending, built on the Home Credit Default Risk dataset (307,511 applicants, 17.3M source rows).",
+  "languages": [
+   "python",
+   "sql"
+  ],
+  "frameworks": [
+   "pandas",
+   "numpy",
+   "scikit-learn",
+   "fastapi"
+  ],
+  "remote": "https://github.com/wenayy/creditlens",
+  "path": null,
+  "last_commit": "2026-10-30",
+  "related": null,
+  "card": "data-and-finance/creditlens.md"
+ },
+ {
+  "id": "custom-hooks",
+  "title": "custom-hooks",
+  "type": "web-app",
+  "status": "paused",
+  "one_liner": "custom-hooks (javascript, css, html project).",
+  "languages": [
+   "javascript",
+   "css",
+   "html"
+  ],
+  "frameworks": [
+   "react"
+  ],
+  "remote": "https://github.com/wenayy/custom-hooks",
+  "path": null,
+  "last_commit": "2025-09-02",
+  "related": null,
+  "card": "web-apps/custom-hooks.md"
+ },
+ {
+  "id": "dapp",
+  "title": "dapp",
+  "type": "web3",
+  "status": "paused",
+  "one_liner": "dapp (javascript, css, html project).",
+  "languages": [
+   "javascript",
+   "css",
+   "html"
+  ],
+  "frameworks": [
+   "solana",
+   "react",
+   "tailwind"
+  ],
+  "remote": "https://github.com/wenayy/dapp",
+  "path": null,
+  "last_commit": "2025-09-01",
+  "related": [
+   "wallet-web",
+   "web3-wallet-adapters"
+  ],
+  "card": "web3/dapp.md"
+ },
+ {
+  "id": "darklang-pro",
+  "title": "DarkLang-Pro",
+  "type": "browser-extension",
+  "status": "paused",
+  "one_liner": "Auto dark mode and translate websites to Indian regional languages",
+  "languages": [
+   "javascript",
+   "html"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/DarkLang-Pro",
+  "path": null,
+  "last_commit": "2025-11-29",
+  "related": null,
+  "card": "extensions/darklang-pro.md"
+ },
+ {
+  "id": "doccheck",
+  "title": "DocCheck",
+  "type": "ai-agent",
+  "status": "active",
+  "one_liner": "AI pre-disbursal document verification for loan applications. Upload KYC and income documents.",
+  "languages": [
+   "typescript",
+   "javascript",
+   "css"
+  ],
+  "frameworks": [
+   "next.js",
+   "react",
+   "tailwind"
+  ],
+  "remote": "https://github.com/wenayy/doccheck",
+  "path": null,
+  "last_commit": "2026-10-30",
+  "related": [
+   "subycontacts-prod",
+   "subycrm"
+  ],
+  "card": "ai-and-rag/doccheck.md"
+ },
+ {
+  "id": "docker-compose",
+  "title": "docker-compose",
+  "type": "backend",
+  "status": "paused",
+  "one_liner": "docker-compose (sql, typescript project).",
+  "languages": [
+   "sql",
+   "typescript"
+  ],
+  "frameworks": [
+   "prisma",
+   "express"
+  ],
+  "remote": "https://github.com/wenayy/docker-compose",
+  "path": null,
+  "last_commit": "2025-08-26",
+  "related": null,
+  "card": "backend-and-devops/docker-compose.md"
+ },
+ {
+  "id": "eslint-docker",
+  "title": "eslint_Docker",
+  "type": "backend",
+  "status": "paused",
+  "one_liner": "eslintDocker (typescript, javascript, css, html project).",
+  "languages": [
+   "typescript",
+   "javascript",
+   "css",
+   "html"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/eslint_Docker",
+  "path": null,
+  "last_commit": "2025-08-19",
+  "related": null,
+  "card": "backend-and-devops/eslint-docker.md"
+ },
+ {
+  "id": "groupmeal",
+  "title": "GroupMeal",
+  "type": "ai-agent",
+  "status": "paused",
+  "one_liner": "A Telegram bot that collects your group's food preferences in plain language and resolves them into one clean Swiggy order — built on Swiggy's MCP APIs.",
+  "languages": null,
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/GroupMeal",
+  "path": null,
+  "last_commit": "2026-04-24",
+  "related": [
+   "agora-trading-floor",
+   "swiggy-broke-student"
+  ],
+  "card": "ai-and-rag/groupmeal.md"
+ },
+ {
+  "id": "hotstar-rewind",
+  "title": "hotstar-rewind",
+  "type": "web-app",
+  "status": "paused",
+  "one_liner": "hotstar-rewind (html project).",
+  "languages": [
+   "html"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/hotstar-rewind",
+  "path": null,
+  "last_commit": "2026-05-11",
+  "related": null,
+  "card": "web-apps/hotstar-rewind.md"
+ },
+ {
+  "id": "interview-copilot",
+  "title": "Interview Copilot for macOS",
+  "type": "macos-app",
+  "status": "paused",
+  "one_liner": "A native macOS interview assistant that helps you during live interviews by listening to the conversation, detecting questions, and giving you fast AI-generated answer suggestions in real time.",
+  "languages": [
+   "swift",
+   "shell"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/Interview_Copilot",
+  "path": null,
+  "last_commit": "2026-08-15",
+  "related": [
+   "interview-copilot-v2"
+  ],
+  "card": "mac-apps/interview-copilot.md"
+ },
+ {
+  "id": "interview-copilot-v2",
+  "title": "Interview Copilot for macOS",
+  "type": "macos-app",
+  "status": "active",
+  "one_liner": "A native macOS interview assistant that helps you during live interviews by listening to the conversation, detecting questions, and giving you fast AI-generated answer suggestions in real time.",
+  "languages": [
+   "swift",
+   "shell"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/interview-copilot-v2",
+  "path": null,
+  "last_commit": "2026-11-05",
+  "related": [
+   "interview-copilot"
+  ],
+  "card": "mac-apps/interview-copilot-v2.md"
+ },
+ {
+  "id": "interviewie",
+  "title": "interviewie",
+  "type": "other",
+  "status": "experiment",
+  "one_liner": "interviewie (code project).",
+  "languages": null,
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/interviewie",
+  "path": null,
+  "last_commit": null,
+  "related": null,
+  "card": "other/interviewie.md"
+ },
+ {
+  "id": "ivy-home-assignment",
+  "title": "Ivy Lens",
+  "type": "notes",
+  "status": "learning",
+  "one_liner": "Ivy Lens is a production-style Bangalore property browser built for the Ivy Homes internship challenge.",
+  "languages": [
+   "javascript",
+   "css"
+  ],
+  "frameworks": [
+   "next.js",
+   "react",
+   "tailwind"
+  ],
+  "remote": "https://github.com/wenayy/ivy_home_assignment",
+  "path": null,
+  "last_commit": "2026-09-12",
+  "related": null,
+  "card": "notes-and-learning/ivy-home-assignment.md"
+ },
+ {
+  "id": "jest-testing",
+  "title": "jest-testing",
+  "type": "web-app",
+  "status": "paused",
+  "one_liner": "jest-testing (typescript, javascript project).",
+  "languages": [
+   "typescript",
+   "javascript"
+  ],
+  "frameworks": [
+   "jest"
+  ],
+  "remote": "https://github.com/wenayy/jest-testing",
+  "path": null,
+  "last_commit": "2025-08-30",
+  "related": null,
+  "card": "web-apps/jest-testing.md"
+ },
+ {
+  "id": "klip-cut",
+  "title": "KlipCut",
+  "type": "ai-agent",
+  "status": "active",
+  "one_liner": "AI-powered platform that turns long-form videos into short, viral-ready clips with burned-in captions, titles, and customizable layouts.",
+  "languages": [
+   "python",
+   "javascript",
+   "css",
+   "shell"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/Klip-Cut",
+  "path": null,
+  "last_commit": "2026-11-14",
+  "related": [
+   "clip-pipeline-skill",
+   "clipper-local2"
+  ],
+  "card": "ai-and-rag/klip-cut.md"
+ },
+ {
+  "id": "leetcode-solutions",
+  "title": "leetcode-solutions",
+  "type": "notes",
+  "status": "learning",
+  "one_liner": "leetcode-solutions (c++, sql project).",
+  "languages": [
+   "c++",
+   "sql"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/leetcode-solutions",
+  "path": null,
+  "last_commit": "2026-09-14",
+  "related": null,
+  "card": "notes-and-learning/leetcode-solutions.md"
+ },
+ {
+  "id": "livekeep",
+  "title": "LiveKeep",
+  "type": "browser-extension",
+  "status": "paused",
+  "one_liner": "One click records the livestream you're watching and saves it to your Google Drive or your computer as it goes.",
+  "languages": [
+   "javascript",
+   "html",
+   "css"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/livekeep",
+  "path": null,
+  "last_commit": "2026-10-15",
+  "related": null,
+  "card": "extensions/livekeep.md"
+ },
+ {
+  "id": "local-food-pulse",
+  "title": "Local Food Pulse",
+  "type": "other",
+  "status": "paused",
+  "one_liner": "A real-time, locality-level food trend dashboard built on Swiggy's MCP APIs — hyperlocal food intelligence for the streets you actually live on.",
+  "languages": null,
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/local-food-pulse",
+  "path": null,
+  "last_commit": "2026-04-24",
+  "related": null,
+  "card": "other/local-food-pulse.md"
+ },
+ {
+  "id": "meridian-research",
+  "title": "Meridian",
+  "type": "ai-agent",
+  "status": "active",
+  "one_liner": "Meridian: an autonomous deep-research multi-agent system that produces cited, fact-checked reports.",
+  "languages": [
+   "python",
+   "html"
+  ],
+  "frameworks": [
+   "pydantic",
+   "openai",
+   "fastapi"
+  ],
+  "remote": "https://github.com/wenayy/meridian-research",
+  "path": null,
+  "last_commit": "2026-11-19",
+  "related": [
+   "agora-trading-floor",
+   "clipgenerator",
+   "verity-rag"
+  ],
+  "card": "ai-and-rag/meridian-research.md"
+ },
+ {
+  "id": "minor",
+  "title": "Minor Project",
+  "type": "ai-agent",
+  "status": "paused",
+  "one_liner": "A small collection of AI/ML-driven solutions to engineering design questions.",
+  "languages": [
+   "python"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/minor",
+  "path": null,
+  "last_commit": "2026-09-02",
+  "related": [
+   "minor-project"
+  ],
+  "card": "ai-and-rag/minor.md"
+ },
+ {
+  "id": "minor-project",
+  "title": "minor_project",
+  "type": "cli-tool",
+  "status": "paused",
+  "one_liner": "minorproject (python project).",
+  "languages": [
+   "python"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/minor_project",
+  "path": null,
+  "last_commit": "2026-09-02",
+  "related": [
+   "minor"
+  ],
+  "card": "tools-and-libraries/minor-project.md"
+ },
+ {
+  "id": "mynotch",
+  "title": "mynotch",
+  "type": "macos-app",
+  "status": "active",
+  "one_liner": "Your MacBook notch, turned into a command center.",
+  "languages": [
+   "swift",
+   "shell",
+   "objective-c"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/mynotch",
+  "path": null,
+  "last_commit": "2026-12-18",
+  "related": null,
+  "card": "mac-apps/mynotch.md"
+ },
+ {
+  "id": "mytoolbox",
+  "title": "MyToolbox",
+  "type": "macos-app",
+  "status": "active",
+  "one_liner": "97 everyday tools in one native Mac app.",
+  "languages": [
+   "swift",
+   "shell"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/MyToolbox",
+  "path": null,
+  "last_commit": "2026-11-07",
+  "related": null,
+  "card": "mac-apps/mytoolbox.md"
+ },
+ {
+  "id": "nova-invoice-audit",
+  "title": "Nova",
+  "type": "ai-agent",
+  "status": "active",
+  "one_liner": "A multi-agent harness for accounts payable.",
+  "languages": [
+   "python"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/nova-invoice-audit",
+  "path": null,
+  "last_commit": "2026-11-18",
+  "related": null,
+  "card": "ai-and-rag/nova-invoice-audit.md"
+ },
+ {
+  "id": "openai-compatibility",
+  "title": "openAI-compatibility",
+  "type": "ai-agent",
+  "status": "paused",
+  "one_liner": "openAI-compatibility (javascript project).",
+  "languages": [
+   "javascript"
+  ],
+  "frameworks": [
+   "openai"
+  ],
+  "remote": "https://github.com/wenayy/openAI-compatibility",
+  "path": null,
+  "last_commit": "2025-10-06",
+  "related": null,
+  "card": "ai-and-rag/openai-compatibility.md"
+ },
+ {
+  "id": "openthock",
+  "title": "OpenThock",
+  "type": "macos-app",
+  "status": "active",
+  "one_liner": "Satisfying mechanical keyboard sounds for every keystroke on your Mac.",
+  "languages": [
+   "swift",
+   "c",
+   "shell",
+   "python"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/OpenThock",
+  "path": null,
+  "last_commit": "2026-10-27",
+  "related": null,
+  "card": "mac-apps/openthock.md"
+ },
+ {
+  "id": "outbid-2",
+  "title": "Outbid",
+  "type": "web-app",
+  "status": "paused",
+  "one_liner": "A paid GitHub leaderboard built with Next.js, Prisma, Neon Postgres, and Polar.",
+  "languages": [
+   "typescript",
+   "javascript",
+   "sql",
+   "css"
+  ],
+  "frameworks": [
+   "prisma",
+   "next.js",
+   "react",
+   "websockets",
+   "tailwind"
+  ],
+  "remote": "https://github.com/wenayy/outbid-2",
+  "path": null,
+  "last_commit": "2026-08-23",
+  "related": [
+   "codesync",
+   "reimburser",
+   "subycontacts-prod",
+   "subycrm",
+   "upskillr",
+   "warmaps"
+  ],
+  "card": "web-apps/outbid-2.md"
+ },
+ {
+  "id": "pluck",
+  "title": "Pluck",
+  "type": "browser-extension",
+  "status": "active",
+  "one_liner": "One-click media saver browser extension for Instagram, Threads, X and LinkedIn.",
+  "languages": [
+   "javascript",
+   "html",
+   "css",
+   "python"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/Pluck",
+  "path": null,
+  "last_commit": "2026-12-05",
+  "related": [
+   "the-long-train",
+   "tweetvault-3",
+   "twitter-live-alert",
+   "x-reply-helper"
+  ],
+  "card": "extensions/pluck.md"
+ },
+ {
+  "id": "predictionmodel-by-fastapi",
+  "title": "Integrated Healthcare Management System",
+  "type": "data",
+  "status": "paused",
+  "one_liner": "A comprehensive healthcare solution with insurance premium prediction and patient management.",
+  "languages": [
+   "python",
+   "shell",
+   "jupyter"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/PredictionModel-by-fastapi",
+  "path": null,
+  "last_commit": "2026-04-11",
+  "related": null,
+  "card": "data-and-finance/predictionmodel-by-fastapi.md"
+ },
+ {
+  "id": "pricelab",
+  "title": "PriceLab",
+  "type": "data",
+  "status": "paused",
+  "one_liner": "A small research project I built to test a simple idea: the price gap between WTI and Brent crude tends to pull back toward its recent average, and I wanted to see whether trading that pullback surviv",
+  "languages": [
+   "python",
+   "jupyter"
+  ],
+  "frameworks": [
+   "numpy",
+   "pandas",
+   "matplotlib"
+  ],
+  "remote": "https://github.com/wenayy/pricelab",
+  "path": null,
+  "last_commit": "2026-08-24",
+  "related": [
+   "sip-watch"
+  ],
+  "card": "data-and-finance/pricelab.md"
+ },
+ {
+  "id": "prometheus-1",
+  "title": "Prometheus-1",
+  "type": "backend",
+  "status": "paused",
+  "one_liner": "Prometheus-1 (typescript project).",
+  "languages": [
+   "typescript"
+  ],
+  "frameworks": [
+   "express"
+  ],
+  "remote": "https://github.com/wenayy/Prometheus-1",
+  "path": null,
+  "last_commit": "2025-09-07",
+  "related": null,
+  "card": "backend-and-devops/prometheus-1.md"
+ },
+ {
+  "id": "quicknotes",
+  "title": "Quick Notes 🚀",
+  "type": "notes",
+  "status": "learning",
+  "one_liner": "CacheTray: An ephemeral, high-speed asset collector for professional workflows.",
+  "languages": [
+   "javascript",
+   "html",
+   "shell"
+  ],
+  "frameworks": [
+   "electron"
+  ],
+  "remote": "https://github.com/wenayy/QuickNotes",
+  "path": null,
+  "last_commit": "2026-04-24",
+  "related": [
+   "cachetray-v4"
+  ],
+  "card": "notes-and-learning/quicknotes.md"
+ },
+ {
+  "id": "recoil-state-management",
+  "title": "Recoil-state-management",
+  "type": "web-app",
+  "status": "paused",
+  "one_liner": "Recoil-state-management (javascript, css, html project).",
+  "languages": [
+   "javascript",
+   "css",
+   "html"
+  ],
+  "frameworks": [
+   "react",
+   "recoil"
+  ],
+  "remote": "https://github.com/wenayy/Recoil-state-management",
+  "path": null,
+  "last_commit": "2025-09-02",
+  "related": null,
+  "card": "web-apps/recoil-state-management.md"
+ },
+ {
+  "id": "reimburser",
+  "title": "Reimburser",
+  "type": "web-app",
+  "status": "paused",
+  "one_liner": "Creators share daily expenses transparently; supporters voluntarily cover them by paying the creator directly (UPI, PayPal, Wise, Amazon.in gift cards, crypto).",
+  "languages": [
+   "typescript",
+   "kotlin",
+   "javascript",
+   "css"
+  ],
+  "frameworks": [
+   "next.js",
+   "react",
+   "tailwind"
+  ],
+  "remote": "https://github.com/wenayy/reimburser",
+  "path": null,
+  "last_commit": "2026-08-14",
+  "related": [
+   "codesync",
+   "outbid-2",
+   "upskillr",
+   "warmaps"
+  ],
+  "card": "web-apps/reimburser.md"
+ },
+ {
+  "id": "rust",
+  "title": "Rust",
+  "type": "cli-tool",
+  "status": "paused",
+  "one_liner": "Rust (rust project).",
+  "languages": [
+   "rust"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/Rust",
+  "path": null,
+  "last_commit": "2025-08-02",
+  "related": null,
+  "card": "tools-and-libraries/rust.md"
+ },
+ {
+  "id": "savechat",
+  "title": "Saved Replies for AI Chats",
+  "type": "browser-extension",
+  "status": "paused",
+  "one_liner": "Save important AI responses, jump back to them later, and show only saved moments in long chats.",
+  "languages": [
+   "javascript",
+   "css",
+   "html"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/SaveChat",
+  "path": null,
+  "last_commit": "2026-04-28",
+  "related": null,
+  "card": "extensions/savechat.md"
+ },
+ {
+  "id": "savedrepliesprivacypolicy",
+  "title": "SavedRepliesPrivacyPolicy",
+  "type": "other",
+  "status": "paused",
+  "one_liner": "SavedRepliesPrivacyPolicy (code project).",
+  "languages": null,
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/SavedRepliesPrivacyPolicy",
+  "path": null,
+  "last_commit": "2026-05-11",
+  "related": null,
+  "card": "other/savedrepliesprivacypolicy.md"
+ },
+ {
+  "id": "scalable-stateless-app",
+  "title": "scalable-stateless-app",
+  "type": "backend",
+  "status": "paused",
+  "one_liner": "scalable-stateless-app (typescript project).",
+  "languages": [
+   "typescript"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/scalable-stateless-app",
+  "path": null,
+  "last_commit": "2025-08-26",
+  "related": null,
+  "card": "backend-and-devops/scalable-stateless-app.md"
+ },
+ {
+  "id": "sip-watch",
+  "title": "SIP Watch worker",
+  "type": "data",
+  "status": "active",
+  "one_liner": "Free nightly mail for three SIPs.",
+  "languages": [
+   "typescript"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/sip-watch",
+  "path": null,
+  "last_commit": "2026-11-16",
+  "related": [
+   "pricelab"
+  ],
+  "card": "data-and-finance/sip-watch.md"
+ },
+ {
+  "id": "subycontacts-prod",
+  "title": "subyContacts_prod",
+  "type": "ai-agent",
+  "status": "paused",
+  "one_liner": "subyContactsprod (typescript, html, shell, javascript project).",
+  "languages": [
+   "typescript",
+   "html",
+   "shell",
+   "javascript"
+  ],
+  "frameworks": [
+   "prisma",
+   "express",
+   "next.js",
+   "openai",
+   "react",
+   "tailwind"
+  ],
+  "remote": "https://github.com/wenayy/subyContacts_prod",
+  "path": null,
+  "last_commit": "2026-06-12",
+  "related": [
+   "subycrm",
+   "doccheck",
+   "outbid-2"
+  ],
+  "card": "ai-and-rag/subycontacts-prod.md"
+ },
+ {
+  "id": "subycrm",
+  "title": "subyCRM",
+  "type": "ai-agent",
+  "status": "paused",
+  "one_liner": "subyCRM (typescript, html, shell, javascript project).",
+  "languages": [
+   "typescript",
+   "html",
+   "shell",
+   "javascript"
+  ],
+  "frameworks": [
+   "anthropic",
+   "prisma",
+   "discord",
+   "express",
+   "next.js",
+   "openai",
+   "react",
+   "tailwind"
+  ],
+  "remote": "https://github.com/wenayy/subyCRM",
+  "path": null,
+  "last_commit": "2026-06-12",
+  "related": [
+   "subycontacts-prod",
+   "doccheck",
+   "outbid-2"
+  ],
+  "card": "ai-and-rag/subycrm.md"
+ },
+ {
+  "id": "supportloop",
+  "title": "supportloop",
+  "type": "web-app",
+  "status": "paused",
+  "one_liner": "supportloop (javascript, python, css, html project).",
+  "languages": [
+   "javascript",
+   "python",
+   "css",
+   "html"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/supportloop",
+  "path": null,
+  "last_commit": "2026-04-09",
+  "related": null,
+  "card": "web-apps/supportloop.md"
+ },
+ {
+  "id": "swiggy-broke-student",
+  "title": "Broke Student Optimizer",
+  "type": "ai-agent",
+  "status": "paused",
+  "one_liner": "A budget-aware food ordering agent built on Swiggy's MCP APIs — designed by a college student, for college students.",
+  "languages": null,
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/swiggy-broke-student",
+  "path": null,
+  "last_commit": "2026-04-24",
+  "related": [
+   "agora-trading-floor",
+   "groupmeal"
+  ],
+  "card": "ai-and-rag/swiggy-broke-student.md"
+ },
+ {
+  "id": "the-long-train",
+  "title": "The Long Train",
+  "type": "browser-extension",
+  "status": "active",
+  "one_liner": "Scrolls an X followers/following page you have open and exports what it shows to CSV, plus profile pictures.",
+  "languages": [
+   "javascript",
+   "html",
+   "css"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/the-long-train",
+  "path": null,
+  "last_commit": "2026-12-12",
+  "related": [
+   "pluck",
+   "tweetvault-3",
+   "twitter-live-alert",
+   "x-reply-helper"
+  ],
+  "card": "extensions/the-long-train.md"
+ },
+ {
+  "id": "trpc-project",
+  "title": "tRPC-project",
+  "type": "backend",
+  "status": "paused",
+  "one_liner": "tRPC-project (typescript project).",
+  "languages": [
+   "typescript"
+  ],
+  "frameworks": [
+   "trpc"
+  ],
+  "remote": "https://github.com/wenayy/tRPC-project",
+  "path": null,
+  "last_commit": "2025-09-08",
+  "related": null,
+  "card": "backend-and-devops/trpc-project.md"
+ },
+ {
+  "id": "tweetvault-3",
+  "title": "TweetVault",
+  "type": "browser-extension",
+  "status": "paused",
+  "one_liner": "See anyone's real tweets sorted oldest→newest, by year, or top posts. Works while you browse X.com — no API key needed.",
+  "languages": [
+   "javascript",
+   "css",
+   "html"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/tweetvault-3",
+  "path": null,
+  "last_commit": "2026-03-13",
+  "related": [
+   "pluck",
+   "the-long-train",
+   "twitter-live-alert",
+   "x-reply-helper"
+  ],
+  "card": "extensions/tweetvault-3.md"
+ },
+ {
+  "id": "twitter-live-alert",
+  "title": "X Space Alert",
+  "type": "browser-extension",
+  "status": "active",
+  "one_liner": "Email + notification when someone you follow on X starts or joins a Space.",
+  "languages": [
+   "javascript",
+   "html"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/twitter-live-alert",
+  "path": null,
+  "last_commit": "2026-11-05",
+  "related": [
+   "pluck",
+   "the-long-train",
+   "tweetvault-3",
+   "x-reply-helper"
+  ],
+  "card": "extensions/twitter-live-alert.md"
+ },
+ {
+  "id": "typescript",
+  "title": "typescript",
+  "type": "web-app",
+  "status": "paused",
+  "one_liner": "typescript (typescript, javascript project).",
+  "languages": [
+   "typescript",
+   "javascript"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/typescript",
+  "path": null,
+  "last_commit": "2025-08-06",
+  "related": null,
+  "card": "web-apps/typescript.md"
+ },
+ {
+  "id": "upskillr",
+  "title": "upSkillr",
+  "type": "web-app",
+  "status": "paused",
+  "one_liner": "upSkillr (typescript, javascript, css project).",
+  "languages": [
+   "typescript",
+   "javascript",
+   "css"
+  ],
+  "frameworks": [
+   "next.js",
+   "react",
+   "tailwind"
+  ],
+  "remote": "https://github.com/wenayy/upSkillr",
+  "path": null,
+  "last_commit": "2025-07-18",
+  "related": [
+   "codesync",
+   "outbid-2",
+   "reimburser",
+   "warmaps"
+  ],
+  "card": "web-apps/upskillr.md"
+ },
+ {
+  "id": "verity-rag",
+  "title": "Verity",
+  "type": "ai-agent",
+  "status": "active",
+  "one_liner": "Verity: a self-verifying agentic RAG engine with hybrid retrieval, corrective retrieval loop and an evaluation harness.",
+  "languages": [
+   "python",
+   "html"
+  ],
+  "frameworks": [
+   "numpy",
+   "scikit-learn",
+   "pydantic",
+   "openai",
+   "fastapi"
+  ],
+  "remote": "https://github.com/wenayy/verity-rag",
+  "path": null,
+  "last_commit": "2026-11-19",
+  "related": [
+   "agora-trading-floor",
+   "clipgenerator",
+   "meridian-research"
+  ],
+  "card": "ai-and-rag/verity-rag.md"
+ },
+ {
+  "id": "vitaminbot",
+  "title": "vitaminbot",
+  "type": "automation",
+  "status": "paused",
+  "one_liner": "vitaminbot (javascript project).",
+  "languages": [
+   "javascript"
+  ],
+  "frameworks": [
+   "express"
+  ],
+  "remote": "https://github.com/wenayy/vitaminbot",
+  "path": null,
+  "last_commit": "2026-04-04",
+  "related": null,
+  "card": "bots-and-automation/vitaminbot.md"
+ },
+ {
+  "id": "wallet-web",
+  "title": "wallet-web",
+  "type": "web3",
+  "status": "paused",
+  "one_liner": "wallet-web (javascript, css, html project).",
+  "languages": [
+   "javascript",
+   "css",
+   "html"
+  ],
+  "frameworks": [
+   "solana",
+   "react",
+   "tailwind"
+  ],
+  "remote": "https://github.com/wenayy/wallet-web",
+  "path": null,
+  "last_commit": "2026-03-14",
+  "related": [
+   "dapp",
+   "web3-wallet-adapters"
+  ],
+  "card": "web3/wallet-web.md"
+ },
+ {
+  "id": "warmaps",
+  "title": "MapWars 🗺️⚔️",
+  "type": "web-app",
+  "status": "paused",
+  "one_liner": "A warmap.lol-style board: bid real money to put your company on the world map.",
+  "languages": [
+   "typescript",
+   "javascript",
+   "sql",
+   "css"
+  ],
+  "frameworks": [
+   "next.js",
+   "react"
+  ],
+  "remote": "https://github.com/wenayy/warmaps",
+  "path": null,
+  "last_commit": "2026-08-29",
+  "related": [
+   "codesync",
+   "outbid-2",
+   "reimburser",
+   "upskillr"
+  ],
+  "card": "web-apps/warmaps.md"
+ },
+ {
+  "id": "web3-wallet-adapters",
+  "title": "web3-wallet-adapters",
+  "type": "web3",
+  "status": "paused",
+  "one_liner": "web3-wallet-adapters (javascript, css, html project).",
+  "languages": [
+   "javascript",
+   "css",
+   "html"
+  ],
+  "frameworks": [
+   "solana",
+   "react"
+  ],
+  "remote": "https://github.com/wenayy/web3-wallet-adapters",
+  "path": null,
+  "last_commit": "2025-08-01",
+  "related": [
+   "dapp",
+   "wallet-web"
+  ],
+  "card": "web3/web3-wallet-adapters.md"
+ },
+ {
+  "id": "wenayy",
+  "title": "wenayy",
+  "type": "other",
+  "status": "active",
+  "one_liner": "Hi, I'm Vinay Joshi 👋 I build AI tools, backends and products that people actually use.",
+  "languages": null,
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/wenayy",
+  "path": null,
+  "last_commit": "2026-11-19",
+  "related": null,
+  "card": "other/wenayy.md"
+ },
+ {
+  "id": "x-reply-helper",
+  "title": "X Reply Helper",
+  "type": "browser-extension",
+  "status": "active",
+  "one_liner": "Filter your X feed to the best accounts to reply to, and draft replies with Claude.",
+  "languages": [
+   "javascript"
+  ],
+  "frameworks": null,
+  "remote": "https://github.com/wenayy/x-reply-helper",
+  "path": null,
+  "last_commit": "2026-12-18",
+  "related": [
+   "cachetray-v4",
+   "pluck",
+   "the-long-train",
+   "tweetvault-3",
+   "twitter-live-alert"
+  ],
+  "card": "extensions/x-reply-helper.md"
+ }
+]
