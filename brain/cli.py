@@ -63,6 +63,23 @@ def main(argv: Optional[List[str]] = None) -> int:
     s.add_argument("project")
     s.add_argument("--to", type=Path, help="parent folder (default: first root in the config)")
 
+    s = sub.add_parser("context", help="print the compact AI context for one project (card + code map)")
+    s.add_argument("project")
+
+    s = sub.add_parser("files", help="find files across all projects, e.g. 'payment webhook'")
+    s.add_argument("query", nargs="+")
+
+    s = sub.add_parser("query", help="walk the knowledge graph from a project, tech or topic")
+    s.add_argument("start")
+    s.add_argument("--depth", type=int, default=2)
+
+    sub.add_parser("export", help="rewrite CONTEXT.md, STACK.md, Obsidian hubs and the knowledge graph")
+    sub.add_parser("bench", help="show how many tokens the brain saves compared with reading the code")
+    sub.add_parser("mcp", help="run the MCP server (AI apps start this for you)")
+
+    s = sub.add_parser("watch", help="keep the brain up to date: re-index every few minutes")
+    s.add_argument("--every", type=float, default=10, help="minutes between checks (default 10)")
+
     sub.add_parser("status", help="which projects are on this Mac and which only live in the brain")
     sub.add_parser("schedule", help="write a weekly auto-refresh job for macOS (you load it yourself)")
 
@@ -121,6 +138,41 @@ def main(argv: Optional[List[str]] = None) -> int:
             parent.expanduser().mkdir(parents=True, exist_ok=True)
             print(f"Cloning {meta['remote']} into {dest} …")
             return subprocess.call(["git", "clone", str(meta["remote"]) + ".git", str(dest)])
+    elif args.cmd == "context":
+        from .publish import project_context
+        out = project_context(vault, args.project.lower())
+        if out is None:
+            print(f"No card called '{args.project}'.")
+            return 1
+        print(out)
+    elif args.cmd == "files":
+        from .search import search_files
+        for score, meta, f in search_files(vault, " ".join(args.query)):
+            print(f"{meta['id']}: {f}  ({score})")
+    elif args.cmd == "query":
+        from .kgraph import neighbourhood
+        print(neighbourhood(vault, args.start, depth=args.depth))
+    elif args.cmd == "export":
+        from .publish import publish_all
+        publish_all(vault)
+        print(f"Updated CONTEXT.md, STACK.md, AI_GUIDE.md, HOME.md, hubs/, code/, GRAPH_REPORT.md in {vault}")
+    elif args.cmd == "bench":
+        from .bench import bench
+        print(bench(vault))
+    elif args.cmd == "mcp":
+        from .mcp import serve
+        serve(vault)
+    elif args.cmd == "watch":
+        import time
+        print(f"Watching {', '.join(str(r) for r in cfg.root_paths())} every {args.every:g} min. Ctrl+C to stop.")
+        try:
+            while True:
+                st = index_projects(cfg, quiet=True)
+                if st.new or st.updated:
+                    print(time.strftime("%H:%M") + "  " + st.line())
+                time.sleep(max(args.every, 0.1) * 60)
+        except KeyboardInterrupt:
+            print("Stopped.")
     elif args.cmd == "status":
         on, off, never = [], [], []
         for _, meta, _, _ in load_all(vault):
