@@ -1,56 +1,96 @@
-# Second brain for my projects
+# Second Brain
 
-One small card for every project I build, kept in this repo forever.
+**A memory for every coding project you build.** It reads each project once, writes a short linked note about it, and keeps those notes on GitHub. Delete the folder, clone it back months later, and you (or your AI assistant) know what it was, how it works and where you stopped, without reading the code again.
 
-I often delete project folders from my Mac to free up disk space, and clone them back from GitHub later. Each time, I (or an AI assistant) had to read the whole codebase again to remember what it was, how it works and where I stopped. This tool fixes that: it reads each project **once**, writes a short card about it, and keeps the cards here. The folder can be gone; the memory stays.
+[![Tests](https://github.com/wenayy/second-brain/actions/workflows/tests.yml/badge.svg)](https://github.com/wenayy/second-brain/actions/workflows/tests.yml)
+![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue)
+![No dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
+![Obsidian vault](https://img.shields.io/badge/Obsidian-vault-7C3AED)
+![MCP server](https://img.shields.io/badge/MCP-server-black)
+
+![Demo: search, context for a deleted project, token savings and the project graph](docs/demo.gif)
 
 > **Second brain** (plain meaning): a notebook outside your head that remembers things for you, so your real brain can stay free.
 
-## What you get
+## Why
 
-- **A card per project** (a markdown file) with: what it is, the stack, how to run it, status, TODOs found in the code, related projects, and a ready-made prompt to resume work.
-- **A code map per project**: every important file with a one-line summary, the functions and classes inside it, and which files it imports. An AI reads the map, then opens only the one or two files it needs.
-- **Grouped by type** in folders, like shelves: `extensions/`, `mac-apps/`, `ai-and-rag/`, `web-apps/`, `data-and-finance/`, and more.
-- **A real Obsidian vault**: open `vault/` in [Obsidian](https://obsidian.md) and you get linked notes, tags, a home page and a coloured graph view (one colour per type). Hub notes for every type, technology and topic pull related projects together.
-- **A knowledge graph** (`vault/knowledge-graph.json` and `vault/GRAPH_REPORT.md`): projects, technologies, topics and files as dots, with labelled lines between them, and groups of projects that belong together.
-- **AI-ready context**: `vault/CONTEXT.md` (every project in one page, about 3,000 tokens), `vault/AI_GUIDE.md` (tells any AI how to read the brain), and an **MCP server** so Claude, Cursor and other AI apps can ask the brain directly.
-- **Smart search**: ranked keyword search over cards and code, plus meaning-based search if you run Ollama.
-- **A visual map**: `vault/graph.html`. Double-click it. Click a dot to see the card and copy a resume prompt.
-- **A "My notes" part in every card** that the tool never overwrites. Write your decisions and ideas there.
-- **It never forgets a deleted project.** A card is tied to the project's GitHub address, not to its folder. Delete the folder, clone it back anywhere under any name, and it reconnects to its old card and notes.
+Laptop disks fill up, so old project folders get deleted and cloned back later. Each time, the context is gone. Asking an AI to "read the repo and remind me" burns hundreds of thousands of tokens per project, again and again.
 
-## How much it saves
+Second Brain keeps that context as small, linked notes:
 
-Measured on 71 of my GitHub projects (`python3 -m brain bench`):
+| Without it | With it |
+|---|---|
+| The AI reads all the code to understand a project (klip-cut: ~403,000 tokens) | The AI reads the card and code map (~1,300 tokens) |
+| Projects live in your head and in scattered folders | Every project is a note, grouped by type and linked to related projects |
+| Deleting a folder deletes what you knew about it | The note stays, tied to the GitHub address, and reattaches when you clone it back |
+
+## Numbers
+
+Measured on 71 real projects (`python3 -m brain bench`):
 
 | What the AI reads | Tokens |
 |---|---|
 | All the code of all 71 projects | about 3,380,000 |
-| The brain context (card + code map) for all 71 | about 41,000 (82x less) |
-| One line per project for all 71 (`CONTEXT.md`) | about 2,900 |
+| Brain context (card + code map) for all 71 | about 41,000 (**82x less**) |
+| One page about every project (`vault/CONTEXT.md`) | about 2,900 |
 
-For one big project like `klip-cut`: about 403,000 tokens of code, or about 1,300 tokens of brain context.
+> **Token** (plain meaning): the unit AI models read and charge for, roughly 4 characters of text. Fewer tokens means cheaper, faster answers and more room for the real work.
 
-> **Token** (plain meaning): the unit AI models read and charge for. Roughly 4 characters of text. Fewer tokens means cheaper, faster answers and more room for the actual work.
+## What you get
 
-## Quick start (on your Mac)
+- **A card per project** (a markdown note): what it is, stack, how to run it, status, TODOs found in the code, related projects, and a ready-made prompt to resume work.
+- **A code map per project**: important files with a one-line summary, the functions inside, and which files import which. An AI reads the map, then opens only the one or two files it needs.
+- **An Obsidian vault**: open `vault/` in [Obsidian](https://obsidian.md) for linked notes, tags, a home page, hub notes for every type, technology and topic, and a coloured graph view.
+- **A knowledge graph** (`vault/knowledge-graph.json`, `vault/GRAPH_REPORT.md`), in the style of Graphify: projects, technologies, topics and files as nodes, labelled links marked as *extracted* (read from files) or *inferred* (worked out), and groups of projects that belong together.
+- **AI entry points**: `vault/AI_GUIDE.md` tells any AI to read the card first, then the code map, and only then the code. `CLAUDE.md` and `AGENTS.md` point there.
+- **An MCP server** with 10 read-only tools, so Claude, Cursor and other AI apps can ask the brain directly.
+- **Search**: ranked keyword search over cards and code, plus meaning-based search if you run Ollama locally.
+- **A "My notes" section** in every card that the tool never overwrites.
+- **Stable identity**: a card is tied to the project's git remote (or, without git, to a fingerprint of its content). Move it, rename it, delete it and clone it back: it reconnects to the same card and keeps your notes. This is covered by tests.
+
+## How it works
+
+```mermaid
+flowchart LR
+    A[Project folders] --> B[Scanner<br/>finds projects,<br/>skips secrets]
+    B --> C[Extract<br/>README, manifests,<br/>git, TODOs]
+    C --> D[Classify<br/>type and topics]
+    C --> E[Code map<br/>files, functions,<br/>imports]
+    D --> F[Card<br/>markdown note]
+    E --> F
+    F --> G[Obsidian vault<br/>hubs, tags, links]
+    F --> H[Knowledge graph<br/>+ communities]
+    F --> I[CONTEXT.md<br/>AI_GUIDE.md]
+    G & H & I --> J[MCP server<br/>Claude, Cursor, any AI]
+```
+
+Unchanged projects are skipped by fingerprint (git HEAD plus changed files), so re-running costs almost nothing. More detail in [ARCHITECTURE.md](ARCHITECTURE.md).
+
+## Quick start
 
 You need Python 3.9 or newer (macOS already has `python3`). Nothing to install.
 
 ```bash
 git clone https://github.com/wenayy/second-brain.git ~/second-brain
 cd ~/second-brain
-python3 -m brain index ~/Developer      # use the folder where your projects live
-open vault/graph.html
+python3 -m brain index ~/Developer      # the folder where your projects live
+open vault/graph.html                   # or open vault/ in Obsidian
 ```
 
-The first run reads every project. Later runs only touch projects that changed, so they are fast and free.
-
-Then save the new cards to GitHub:
+To make it your own: fork the repo, delete the example `vault/`, and point it at your folders. To scan, commit and push in one step:
 
 ```bash
-git add vault && git commit -m "Index projects" && git push
+bash scripts/mac-scan.sh                # uses the folders in brain.config.json
+bash scripts/mac-scan.sh ~/Work         # or name the folders
 ```
+
+To pull in every repo from a GitHub account (needs the `gh` CLI):
+
+```bash
+python3 -m brain seed-github <your-github-username>
+```
+
+The `vault/` in this repo is a real example: the brain of 71 of my own public projects.
 
 ## Better summaries with Claude (optional)
 
@@ -147,7 +187,7 @@ You can change all of this in `brain.config.json`.
 
 ```json
 {
-  "roots": ["~/Developer", "~/Projects", "~/Documents/GitHub"],
+  "roots": ["~/Developer", "~/Projects", "~/code", "~/Documents", "~/Desktop"],
   "vault": "vault",
   "max_depth": 3,
   "model": "claude-haiku-5-5",
@@ -198,7 +238,14 @@ your folders ──► scanner ──► extract facts ──► classify type �
 python3 -m unittest discover tests
 ```
 
+## Make the demo GIF
+
+```bash
+pip install pillow
+python3 scripts/make_demo.py      # runs the real commands and writes docs/demo.gif
+```
+
 ## Ideas for next versions
 
-- Add the Notion study notes (DesignGurus, system design) as notes in the vault.
+- Import study notes (Notion, Markdown) as notes linked to the projects they relate to.
 - A small menu bar app that shows the map and search.
