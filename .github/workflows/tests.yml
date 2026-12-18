@@ -9,11 +9,16 @@ jobs:
   test:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
-        python: ["3.9", "3.12"]
+        # 3.9 is the oldest Python the brain supports (the one macOS ships).
+        # GitHub's own Python builds no longer cover 3.9 on current Ubuntu
+        # runners, so uv installs a standalone build instead.
+        python: ["3.9", "3.13"]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: ${{ matrix.python }}
-      - run: python -m unittest discover tests -v
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
+      - name: Run tests
+        env:
+          BRAIN_NO_EMBEDDINGS: "1"
+        run: uv run --no-project --python ${{ matrix.python }} python -m unittest discover tests -v
